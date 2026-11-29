@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T18:00:01+08:00",
+  "generated_at": "2026-11-29T08:00:01+08:00",
   "observed_at": "2026-11-27",
   "mode": "official_eod",
   "stocks": [
@@ -26591,7 +26591,7 @@
       "id": "companies",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
       "rows": 1098,
-      "sha256": "4a7795b94f64a0418d810be5b1845e7e548aaae6738590a0a4de78829dc90233",
+      "sha256": "dd362b2ba640562f53f6a1b8c971468413f8c47b4f67b7fbef18828a4d2e3e28",
       "status": "ready"
     }
   ],
