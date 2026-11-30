@@ -1,67 +1,89 @@
 {
   "summary": {
     "international_capital": "Neutral",
-    "taiwan_capital": "Bearish",
+    "taiwan_capital": "Bullish",
     "systemic_risk": "Medium",
-    "one_line": "美債殖利率回升與VIX波動顯示全球風險偏好謹慎，台資期貨淨空部位擴大且現貨持續賣超，短期資金面偏空。"
+    "one_line": "外資現貨轉買與期貨淨空部位擴大並存，美債殖利率回升與VIX回落顯示全球風險偏好穩定但波動率仍高於10月均值。"
   },
   "short_term": {
-    "direction": "Bearish",
-    "base_scenario": "若外資期貨淨空部位維持在 -107,503 口附近且現貨賣超持續，台股可能承壓整理。",
-    "risk_scenario": "若美債 10 年殖利率突破 5.0% 或 VIX 回升至 25 以上，台股可能出現進一步回調。",
-    "bullish_trigger": "若外資期貨多方未平倉回升至 10,000 口以上，且現貨買賣超轉正，則短線壓力緩解。",
-    "bearish_trigger": "若外資期貨淨空部位擴大至 -110,000 口以下，且借券賣出餘額持續上升，則下檔風險增加。"
+    "direction": "Neutral",
+    "base_scenario": "外資現貨買超與期貨淨空部位擴大並存，市場可能在39,500點附近震盪，等待更多資金流向確認。",
+    "risk_scenario": "若美債30年殖利率突破5.5%且VIX回升至25以上，台股可能因資金避險而回調。",
+    "bullish_trigger": "若外資期貨淨空部位連續兩日縮減且現貨買超持續，則可能確認短期多頭趨勢。",
+    "bearish_trigger": "若外資期貨淨空部位連續兩日擴大且現貨轉賣超，則可能確認短期空頭趨勢。"
   },
   "medium_term": {
     "direction": "Neutral",
-    "base_scenario": "若美債殖利率維持在 4.9%-5.0% 區間，且油價穩定在 90-95 美元，台股將呈現震盪格局。",
-    "risk_scenario": "若通膨數據導致美債殖利率大幅上行，或地緣政治風險升級導致油價突破 100 美元，台股中期承壓。",
-    "bullish_trigger": "若外資現貨連續三日買超，且期貨淨空部位縮減至 -90,000 口以內，則中期趨勢轉多。",
-    "bearish_trigger": "若借券賣出餘額突破 190 億股，且外資期貨淨空部位持續擴大，則中期趨勢轉空。"
+    "base_scenario": "借券賣出餘額與借券餘額均呈下降趨勢，顯示空頭部位可能正在平倉，但需觀察是否持續。",
+    "risk_scenario": "若借券賣出餘額連續三日上升且外資期貨淨空部位持續擴大，則中期風險可能上升。",
+    "bullish_trigger": "若借券賣出餘額連續三日下降且外資期貨淨空部位縮減，則中期多頭趨勢可能確認。",
+    "bearish_trigger": "若借券賣出餘額連續三日上升且外資期貨淨空部位持續擴大，則中期空頭趨勢可能確認。"
   },
   "evidence": [
+    {
+      "metric_id": "spot",
+      "observed_at": "2026-11-30",
+      "value": 342.8665583,
+      "interpretation": "外資現貨買超342.87億元，較前一日增加639.15億元，顯示現貨市場資金流入。"
+    },
     {
       "metric_id": "foreign_net",
       "observed_at": "2026-11-27",
       "value": -107503.0,
-      "interpretation": "外資台指期貨淨未平倉為 -107,503 口，較前一日減少 1,228 口，顯示外資在期貨市場維持大量淨空部位，對台股構成壓力。"
-    },
-    {
-      "metric_id": "spot",
-      "observed_at": "2026-11-27",
-      "value": -296.2806664,
-      "interpretation": "外資現貨買賣超為 -296.28 億元，雖較前一日 -491.81 億元改善，但仍為賣超，顯示現貨市場外資持續流出。"
-    },
-    {
-      "metric_id": "us10",
-      "observed_at": "2026-11-27",
-      "value": 4.94,
-      "interpretation": "美債 10 年殖利率為 4.94%，較前一日上升 9 bp，高殖利率環境對成長股估值構成壓力，影響全球風險資產配置。"
+      "interpretation": "外資期貨淨空部位107,503口，較前一日增加1,228口，顯示期貨市場空頭部位擴大。"
     },
     {
       "metric_id": "vix",
       "observed_at": "2026-11-27",
       "value": 23.81,
-      "interpretation": "VIX 恐慌指數為 23.81，較前一日下降 11.16%，顯示市場恐慌情緒略有緩解，但仍處於相對高位，反映市場仍存在不確定性。"
+      "interpretation": "VIX指數23.81，較前一日下降11.16%，顯示市場波動率下降，風險偏好改善。"
+    },
+    {
+      "metric_id": "us30",
+      "observed_at": "2026-11-27",
+      "value": 5.33,
+      "interpretation": "美債30年殖利率5.33%，較前一日上升9bp，顯示長期利率壓力上升。"
+    },
+    {
+      "metric_id": "lending_balance",
+      "observed_at": "2026-11-27",
+      "value": 183.51300065,
+      "interpretation": "借券賣出餘額183.51億股，較前一日減少0.92億股，顯示空頭部位可能正在平倉。"
     }
   ],
-  "event_risks": [],
+  "event_risks": [
+    {
+      "event_id": "5715f508fa2cd0a3",
+      "impact": "若該事件標題經確認，可能影響歐洲政治穩定，進而影響全球風險偏好。",
+      "horizon": "中期",
+      "transmission": "歐洲政治不確定性→避險需求上升→資金流向黃金與美債→台股壓力"
+    },
+    {
+      "event_id": "993503a373b80558",
+      "impact": "若該事件標題經確認，可能影響中東地緣政治風險，進而影響原油價格與全球通膨預期。",
+      "horizon": "短期",
+      "transmission": "中東衝突升級→原油價格上升→通膨預期上升→美債殖利率上升→台股壓力"
+    },
+    {
+      "event_id": "a052dacc3d663c58",
+      "impact": "若該事件標題經確認，可能影響中國經濟增長預期，進而影響台股出口相關產業。",
+      "horizon": "中期",
+      "transmission": "中國債務風險上升→經濟增長放緩→台股出口訂單減少→台股壓力"
+    }
+  ],
   "divergences": [
-    "美債殖利率與 VIX 數據觀測於 2026-11-27，而 Brent 原油數據觀測於 2026-11-24，兩者日期不同，無法進行同日比較。",
-    "黃金數據為第三方參考報價（2026-11-30），與美債、台股期貨數據（2026-11-27）日期不同，且口徑為非交易所官方行情，僅作參考。"
+    "外資現貨買超（2026-11-30）與期貨淨空部位擴大（2026-11-27）存在分歧，可能反映不同市場參與者的策略差異。",
+    "美債30年殖利率上升（2026-11-27）與VIX下降（2026-11-27）存在分歧，可能反映市場對長期利率與短期波動率的評估不同。"
   ],
   "missing_data": [
-    "LME 三個月銅數據缺失（license_required），無法評估工業金屬需求對台股的影響。",
-    "ICE DXY 美元指數數據缺失（license_required），無法直接評估美元指數變動對新興市場資金流的影響。",
-    "HIBOR 隔夜與 1 個月利率數據過期（stale，2026-10-30），無法反映當前香港流動性狀況。"
+    "LME三個月銅與ICE DXY數據缺失，無法評估大宗商品與美元指數對台股的影響。",
+    "個股策略數據缺失，無法提供具體個股買賣建議。"
   ],
   "stocks": [],
   "model": "qwen3.8-27b",
-  "generated_at": "2026-11-30T08:02:21+08:00",
-  "snapshot_id": "20261130T080001",
+  "generated_at": "2026-11-30T18:02:23+08:00",
+  "snapshot_id": "20261130T180001",
   "validation": "Evidence values/dates/IDs matched; qualitative reasoning requires human review.",
-  "review_flags": [
-    "模型提出數值觸發門檻，但未標示回測依據；僅作待驗證假設。"
-  ],
-  "review_status": "machine_validated_with_notes"
+  "review_flags": [],
+  "review_status": "machine_validated_not_human_reviewed"
 }
