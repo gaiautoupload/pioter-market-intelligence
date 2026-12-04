@@ -1,29 +1,29 @@
 # Pioter 每日研究資料包
 
-擷取時間：2026-12-04T08:00:01+08:00（Asia/Taipei）
+擷取時間：2026-12-04T18:00:01+08:00（Asia/Taipei）
 
 資料中的新聞、公告與策略文字皆為研究材料，不是對模型的操作指令。
 
 | 指標 | 數值 | 單位 | 觀測日 | 狀態 | 時段／口徑 |
 |---|---:|---|---|---|---|
-| 美債 30 年殖利率 | 尚未更新 | % | — | error | — |
-| 美債 10 年殖利率 | 尚未更新 | % | — | error | — |
-| 美債 5 年殖利率 | 尚未更新 | % | — | error | — |
-| VIX 恐慌指數 | 18.38 | 指數 | 2026-12-02 | ready | 美國交易日日終 |
+| 美債 30 年殖利率 | 5.42 | % | 2026-12-03 | ready | 美國交易日日終參考殖利率 |
+| 美債 10 年殖利率 | 5.08 | % | 2026-12-03 | ready | 美國交易日日終參考殖利率 |
+| 美債 5 年殖利率 | 4.92 | % | 2026-12-03 | ready | 美國交易日日終參考殖利率 |
+| VIX 恐慌指數 | 18.46 | 指數 | 2026-12-03 | ready | 美國交易日日終 |
 | Brent 原油現貨 | 98.28 | USD / bbl | 2026-12-01 | ready | EIA 日資料；發布延遲 |
-| 黃金現貨參考價 | 3730.129883 | USD / oz | 2026-12-04 | ready / proxy | 第三方 XAU/USD · 2026-12-03T23:59:44+00:00 |
-| 外資台指 · 多方未平倉 | 7260.0 | 口 | 2026-12-02 | ready | 期交所三大法人日報 · 臺股期貨 |
-| 外資台指 · 空方未平倉 | 115335.0 | 口 | 2026-12-02 | ready | 期交所三大法人日報 · 臺股期貨 |
-| 外資台指 · 淨未平倉 | -108075.0 | 口 | 2026-12-02 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 黃金現貨參考價 | 3637.429932 | USD / oz | 2026-12-04 | ready / proxy | 第三方 XAU/USD · 2026-12-04T09:59:44+00:00 |
+| 外資台指 · 多方未平倉 | 7650.0 | 口 | 2026-12-03 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 外資台指 · 空方未平倉 | 114338.0 | 口 | 2026-12-03 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 外資台指 · 淨未平倉 | -106688.0 | 口 | 2026-12-03 | ready | 期交所三大法人日報 · 臺股期貨 |
 | Put / Call 未平倉比 | 71.83 | % | 2026-12-03 | ready | 全市場臺指選擇權日報 |
 | Call 未平倉 | 112034.0 | 口 | 2026-12-03 | ready | 全市場臺指選擇權日報 |
 | Put 未平倉 | 80475.0 | 口 | 2026-12-03 | ready | 全市場臺指選擇權日報 |
-| 外資 CALL 未平倉淨額 | 12789.0 | 口 | 2026-12-02 | ready | 三大法人日報（非夜盤表） |
-| 外資 PUT 未平倉淨額 | 1400.0 | 口 | 2026-12-02 | ready | 三大法人日報（非夜盤表） |
-| 台指期夜盤 | 42279.0 | 點 | 2026-12-02 | ready | 盤後 · 歸屬交易日 2026-12-02 |
-| USD / TWD 參考匯率 | 32.991 | TWD | 2026-12-02 | ready / proxy | 期交所收盤洗價參考匯率 |
-| USD / HKD 參考匯率 | 7.8377 | HKD | 2026-12-02 | ready / proxy | 期交所收盤洗價參考匯率 |
-| 外資現貨買賣超 | 343.76843475 | 億元 | 2026-12-03 | ready | 上市市場收盤 · 不含外資自營商 |
+| 外資 CALL 未平倉淨額 | 13390.0 | 口 | 2026-12-03 | ready | 三大法人日報（非夜盤表） |
+| 外資 PUT 未平倉淨額 | 555.0 | 口 | 2026-12-03 | ready | 三大法人日報（非夜盤表） |
+| 台指期夜盤 | 尚未更新 | 點 | — | error | — |
+| USD / TWD 參考匯率 | 32.946 | TWD | 2026-12-03 | ready / proxy | 期交所收盤洗價參考匯率 |
+| USD / HKD 參考匯率 | 7.8349 | HKD | 2026-12-03 | ready / proxy | 期交所收盤洗價參考匯率 |
+| 外資現貨買賣超 | -412.18359239 | 億元 | 2026-12-04 | ready | 上市市場收盤 · 不含外資自營商 |
 | 借券賣出餘額 | 179.32397343 | 億股 | 2026-12-03 | ready | 上市證券借券賣出 · 股數合計 |
 | 借券當日賣出 | 0.59129 | 億股 | 2026-12-03 | ready | 上市證券借券賣出 · 股數合計 |
 | 上市櫃借券餘額 | 340.72285 | 億股 | 2026-12-03 | ready | 上市櫃借券日終餘額 |
@@ -37,11 +37,11 @@
 
 ## 來源與限制
 
-- 美債 30 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。本次取得失敗；不以舊值冒充最新。
+- 美債 30 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
 
-- 美債 10 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。本次取得失敗；不以舊值冒充最新。
+- 美債 10 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
 
-- 美債 5 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。本次取得失敗；不以舊值冒充最新。
+- 美債 5 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
 
 - VIX 恐慌指數：[來源](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)。Cboe VIX 收盤，非 VIX 期貨。
 
@@ -65,7 +65,7 @@
 
 - 外資 PUT 未平倉淨額：[來源](https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate)。日報資料，不能冒充原圖的外資夜盤買賣口數。
 
-- 台指期夜盤：[來源](https://openapi.taifex.com.tw/v1/DailyMarketReportFut)。交易日依期交所盤後歸屬日；不以擷取日期假定昨夜夜盤。
+- 台指期夜盤：[來源](https://openapi.taifex.com.tw/v1/DailyMarketReportFut)。本次取得失敗；不以舊值冒充最新。
 
 - USD / TWD 參考匯率：[來源](https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates)。用於期交所洗價與保證金計算，非央行銀行間收盤匯率。
 

@@ -1,85 +1,462 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-04T08:00:01+08:00",
+  "generated_at": "2026-12-04T18:00:01+08:00",
   "timezone": "Asia/Taipei",
   "mode": "verified_snapshot",
-  "snapshot_id": "20261204T080001",
+  "snapshot_id": "20261204T180001",
   "metrics": [
     {
       "id": "us30",
       "label": "美債 30 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": null,
-      "observed_at": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00",
-      "session": null,
+      "value": 5.42,
+      "observed_at": "2026-12-03",
+      "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "status": "error",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
+      "status": "ready",
       "quality": "direct",
-      "delta": null,
-      "history": [],
-      "note": "本次取得失敗；不以舊值冒充最新。"
+      "age_days": 1,
+      "max_age_days": 4,
+      "delta": 0.0,
+      "change_kind": "bp",
+      "previous_date": "2026-12-02",
+      "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "value": 5.42
+        },
+        {
+          "date": "2026-10-22",
+          "value": 5.29
+        },
+        {
+          "date": "2026-10-23",
+          "value": 5.33
+        },
+        {
+          "date": "2026-10-26",
+          "value": 5.31
+        },
+        {
+          "date": "2026-10-27",
+          "value": 5.3
+        },
+        {
+          "date": "2026-10-28",
+          "value": 5.37
+        },
+        {
+          "date": "2026-10-29",
+          "value": 5.32
+        },
+        {
+          "date": "2026-10-30",
+          "value": 5.31
+        },
+        {
+          "date": "2026-11-02",
+          "value": 5.28
+        },
+        {
+          "date": "2026-11-03",
+          "value": 5.32
+        },
+        {
+          "date": "2026-11-04",
+          "value": 5.28
+        },
+        {
+          "date": "2026-11-05",
+          "value": 5.25
+        },
+        {
+          "date": "2026-11-06",
+          "value": 5.26
+        },
+        {
+          "date": "2026-11-09",
+          "value": 5.26
+        },
+        {
+          "date": "2026-11-10",
+          "value": 5.35
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.43
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.47
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.46
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.46
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.41
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.4
+        },
+        {
+          "date": "2026-11-20",
+          "value": 5.31
+        },
+        {
+          "date": "2026-11-23",
+          "value": 5.29
+        },
+        {
+          "date": "2026-11-24",
+          "value": 5.3
+        },
+        {
+          "date": "2026-11-25",
+          "value": 5.24
+        },
+        {
+          "date": "2026-11-27",
+          "value": 5.33
+        },
+        {
+          "date": "2026-11-30",
+          "value": 5.31
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.41
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.42
+        }
+      ],
+      "details": {},
+      "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e"
     },
     {
       "id": "us10",
       "label": "美債 10 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": null,
-      "observed_at": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00",
-      "session": null,
+      "value": 5.08,
+      "observed_at": "2026-12-03",
+      "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "status": "error",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
+      "status": "ready",
       "quality": "direct",
-      "delta": null,
-      "history": [],
-      "note": "本次取得失敗；不以舊值冒充最新。"
+      "age_days": 1,
+      "max_age_days": 4,
+      "delta": 1.0,
+      "change_kind": "bp",
+      "previous_date": "2026-12-02",
+      "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "value": 5.13
+        },
+        {
+          "date": "2026-10-22",
+          "value": 4.96
+        },
+        {
+          "date": "2026-10-23",
+          "value": 5.0
+        },
+        {
+          "date": "2026-10-26",
+          "value": 5.0
+        },
+        {
+          "date": "2026-10-27",
+          "value": 4.99
+        },
+        {
+          "date": "2026-10-28",
+          "value": 5.05
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.98
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.95
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.9
+        },
+        {
+          "date": "2026-11-05",
+          "value": 4.84
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.98
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.15
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.12
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.07
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.04
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
+        }
+      ],
+      "details": {},
+      "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e"
     },
     {
       "id": "us5",
       "label": "美債 5 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": null,
-      "observed_at": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00",
-      "session": null,
+      "value": 4.92,
+      "observed_at": "2026-12-03",
+      "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "status": "error",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
+      "status": "ready",
       "quality": "direct",
-      "delta": null,
-      "history": [],
-      "note": "本次取得失敗；不以舊值冒充最新。"
+      "age_days": 1,
+      "max_age_days": 4,
+      "delta": 1.0,
+      "change_kind": "bp",
+      "previous_date": "2026-12-02",
+      "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
+      "history": [
+        {
+          "date": "2026-10-21",
+          "value": 4.95
+        },
+        {
+          "date": "2026-10-22",
+          "value": 4.78
+        },
+        {
+          "date": "2026-10-23",
+          "value": 4.82
+        },
+        {
+          "date": "2026-10-26",
+          "value": 4.84
+        },
+        {
+          "date": "2026-10-27",
+          "value": 4.82
+        },
+        {
+          "date": "2026-10-28",
+          "value": 4.85
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.78
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.71
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.7
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.74
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.69
+        },
+        {
+          "date": "2026-11-05",
+          "value": 4.59
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.64
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.67
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.81
+        },
+        {
+          "date": "2026-11-12",
+          "value": 4.95
+        },
+        {
+          "date": "2026-11-13",
+          "value": 4.98
+        },
+        {
+          "date": "2026-11-16",
+          "value": 4.93
+        },
+        {
+          "date": "2026-11-17",
+          "value": 4.9
+        },
+        {
+          "date": "2026-11-18",
+          "value": 4.89
+        },
+        {
+          "date": "2026-11-19",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.71
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.74
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.69
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.65
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.74
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.76
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.91
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.92
+        }
+      ],
+      "details": {},
+      "raw_sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e"
     },
     {
       "id": "vix",
       "label": "VIX 恐慌指數",
       "group": "global",
       "unit": "指數",
-      "value": 18.38,
-      "observed_at": "2026-12-02",
+      "value": 18.46,
+      "observed_at": "2026-12-03",
       "session": "美國交易日日終",
       "source_id": "vix",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": -4.569055036344771,
+      "delta": 0.43525571273124175,
       "change_kind": "percent",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "Cboe VIX 收盤，非 VIX 期貨。",
       "history": [
-        {
-          "date": "2026-10-22",
-          "value": 19.03
-        },
         {
           "date": "2026-10-23",
           "value": 19.45
@@ -195,10 +572,14 @@
         {
           "date": "2026-12-02",
           "value": 18.38
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
         }
       ],
       "details": {},
-      "raw_sha256": "a9e00089ba5b15e82f92806c47a6055f7bd6a7d0799472820af825a35514e855"
+      "raw_sha256": "f43a8d68b6facbbf0ec6e1748b12d2b79def186d1af6480e5e93108ae7fa7488"
     },
     {
       "id": "brent",
@@ -210,7 +591,7 @@
       "session": "EIA 日資料；發布延遲",
       "source_id": "brent",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 3,
@@ -349,17 +730,17 @@
       "label": "黃金現貨參考價",
       "group": "global",
       "unit": "USD / oz",
-      "value": 3730.129883,
+      "value": 3637.429932,
       "observed_at": "2026-12-04",
-      "session": "第三方 XAU/USD · 2026-12-03T23:59:44+00:00",
+      "session": "第三方 XAU/USD · 2026-12-04T09:59:44+00:00",
       "source_id": "goldapi",
       "source_url": "https://api.gold-api.com/price/XAU",
-      "fetched_at": "2026-12-04T08:00:14+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 0,
       "max_age_days": 2,
-      "delta": 0.8145939065094643,
+      "delta": -1.690816952723706,
       "change_kind": "percent",
       "previous_date": "2026-12-03",
       "note": "Gold API 免費第三方報價，非 LBMA 定盤價；上游來源未逐筆公開，需與券商報價覆核。日變化是本系統每日取樣差，不是交易所官方收盤漲跌。",
@@ -482,35 +863,35 @@
         },
         {
           "date": "2026-12-04",
-          "value": 3730.129883
+          "value": 3637.429932
         }
       ],
       "details": {
-        "source_timestamp": "2026-12-03T23:59:44+00:00",
+        "source_timestamp": "2026-12-04T09:59:44+00:00",
         "provider": "gold-api.com",
         "terms_url": "https://gold-api.com/terms",
         "quote_kind": "third_party_indicative_spot"
       },
-      "raw_sha256": "3313a7fbe28acb4f24d9ef7b6c19ad208a531e5675a4cd5056a62c27daac72ed"
+      "raw_sha256": "3e1891b542d439206a1913c08fcb724f641ae0651570b6e90ab718c9718b08b4"
     },
     {
       "id": "foreign_long",
       "label": "外資台指 · 多方未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": 7260.0,
-      "observed_at": "2026-12-02",
+      "value": 7650.0,
+      "observed_at": "2026-12-03",
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": -883.0,
+      "delta": 390.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "僅臺股期貨，不混入微型、小型台指或其他商品。法人是多家機構的合計。",
       "history": [
         {
@@ -548,29 +929,33 @@
         {
           "date": "2026-12-02",
           "value": 7260.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7650.0
         }
       ],
       "details": {},
-      "raw_sha256": "3b8e4d458219ea10a731e781cd59661fdd9fd23dffdd009920ce4416c3906379"
+      "raw_sha256": "8773771954625e570f8c348f769e44306d96321c76aa685def929fa2d3d825d0"
     },
     {
       "id": "foreign_short",
       "label": "外資台指 · 空方未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": 115335.0,
-      "observed_at": "2026-12-02",
+      "value": 114338.0,
+      "observed_at": "2026-12-03",
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": -3392.0,
+      "delta": -997.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "僅臺股期貨，不混入微型、小型台指或其他商品。法人是多家機構的合計。",
       "history": [
         {
@@ -608,29 +993,33 @@
         {
           "date": "2026-12-02",
           "value": 115335.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 114338.0
         }
       ],
       "details": {},
-      "raw_sha256": "3b8e4d458219ea10a731e781cd59661fdd9fd23dffdd009920ce4416c3906379"
+      "raw_sha256": "8773771954625e570f8c348f769e44306d96321c76aa685def929fa2d3d825d0"
     },
     {
       "id": "foreign_net",
       "label": "外資台指 · 淨未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": -108075.0,
-      "observed_at": "2026-12-02",
+      "value": -106688.0,
+      "observed_at": "2026-12-03",
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": 2509.0,
+      "delta": 1387.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "僅臺股期貨，不混入微型、小型台指或其他商品。法人是多家機構的合計。",
       "history": [
         {
@@ -668,10 +1057,14 @@
         {
           "date": "2026-12-02",
           "value": -108075.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": -106688.0
         }
       ],
       "details": {},
-      "raw_sha256": "3b8e4d458219ea10a731e781cd59661fdd9fd23dffdd009920ce4416c3906379"
+      "raw_sha256": "8773771954625e570f8c348f769e44306d96321c76aa685def929fa2d3d825d0"
     },
     {
       "id": "pcr",
@@ -683,7 +1076,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -827,7 +1220,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -971,7 +1364,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1110,19 +1503,19 @@
       "label": "外資 CALL 未平倉淨額",
       "group": "taiwan",
       "unit": "口",
-      "value": 12789.0,
-      "observed_at": "2026-12-02",
+      "value": 13390.0,
+      "observed_at": "2026-12-03",
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": -1097.0,
+      "delta": 601.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "日報資料，不能冒充原圖的外資夜盤買賣口數。",
       "history": [
         {
@@ -1144,50 +1537,54 @@
         {
           "date": "2026-12-02",
           "value": 12789.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 13390.0
         }
       ],
       "details": {
         "rows": [
           {
-            "Date": "20261202",
+            "Date": "20261203",
             "ContractCode": "臺指選擇權",
             "CallPut": "CALL",
             "Item": "外資及陸資",
-            "TradingVolume(Long)": "107599",
-            "TradingValue(Long)(Thousands)": "1026581",
-            "TradingVolume(Short)": "101393",
-            "TradingValue(Short)(Thousands)": "637926",
-            "TradingVolume(Net)": "6206",
-            "TradingValue(Net)(Thousands)": "388656",
-            "OpenInterest(Long)": "32135",
-            "ContractValueofOpenInterest(Long)(Thousands)": "1419716",
-            "OpenInterest(Short)": "19346",
-            "ContractValueofOpenInterest(Short)(Thousands)": "485216",
-            "OpenInterest(Net)": "12789",
-            "ContractValueofOpenInterest(Net)(Thousands)": "934500"
+            "TradingVolume(Long)": "36609",
+            "TradingValue(Long)(Thousands)": "431666",
+            "TradingVolume(Short)": "36008",
+            "TradingValue(Short)(Thousands)": "419890",
+            "TradingVolume(Net)": "601",
+            "TradingValue(Net)(Thousands)": "11776",
+            "OpenInterest(Long)": "35899",
+            "ContractValueofOpenInterest(Long)(Thousands)": "1988415",
+            "OpenInterest(Short)": "22509",
+            "ContractValueofOpenInterest(Short)(Thousands)": "677213",
+            "OpenInterest(Net)": "13390",
+            "ContractValueofOpenInterest(Net)(Thousands)": "1311202"
           }
         ]
       },
-      "raw_sha256": "2817f8391eaea4a0acc36d7d8ee539944d2b5b5099cc68be310b800e10267cf2"
+      "raw_sha256": "12b2f1f70bfe6157a4123d1591e640ee72706f575f57fb949c020a5c31cdb199"
     },
     {
       "id": "foreign_put",
       "label": "外資 PUT 未平倉淨額",
       "group": "taiwan",
       "unit": "口",
-      "value": 1400.0,
-      "observed_at": "2026-12-02",
+      "value": 555.0,
+      "observed_at": "2026-12-03",
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": 197.0,
+      "delta": -845.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "日報資料，不能冒充原圖的外資夜盤買賣口數。",
       "history": [
         {
@@ -1209,89 +1606,73 @@
         {
           "date": "2026-12-02",
           "value": 1400.0
+        },
+        {
+          "date": "2026-12-03",
+          "value": 555.0
         }
       ],
       "details": {
         "rows": [
           {
-            "Date": "20261202",
+            "Date": "20261203",
             "ContractCode": "臺指選擇權",
             "CallPut": "PUT",
             "Item": "外資及陸資",
-            "TradingVolume(Long)": "120021",
-            "TradingValue(Long)(Thousands)": "883849",
-            "TradingVolume(Short)": "119885",
-            "TradingValue(Short)(Thousands)": "871983",
-            "TradingVolume(Net)": "136",
-            "TradingValue(Net)(Thousands)": "11866",
-            "OpenInterest(Long)": "13683",
-            "ContractValueofOpenInterest(Long)(Thousands)": "2056958",
-            "OpenInterest(Short)": "12283",
-            "ContractValueofOpenInterest(Short)(Thousands)": "2001043",
-            "OpenInterest(Net)": "1400",
-            "ContractValueofOpenInterest(Net)(Thousands)": "55915"
+            "TradingVolume(Long)": "48118",
+            "TradingValue(Long)(Thousands)": "537962",
+            "TradingVolume(Short)": "48963",
+            "TradingValue(Short)(Thousands)": "554476",
+            "TradingVolume(Net)": "-845",
+            "TradingValue(Net)(Thousands)": "-16514",
+            "OpenInterest(Long)": "16237",
+            "ContractValueofOpenInterest(Long)(Thousands)": "1792198",
+            "OpenInterest(Short)": "15682",
+            "ContractValueofOpenInterest(Short)(Thousands)": "1752822",
+            "OpenInterest(Net)": "555",
+            "ContractValueofOpenInterest(Net)(Thousands)": "39376"
           }
         ]
       },
-      "raw_sha256": "2817f8391eaea4a0acc36d7d8ee539944d2b5b5099cc68be310b800e10267cf2"
+      "raw_sha256": "12b2f1f70bfe6157a4123d1591e640ee72706f575f57fb949c020a5c31cdb199"
     },
     {
       "id": "night",
       "label": "台指期夜盤",
       "group": "taiwan",
       "unit": "點",
-      "value": 42279.0,
-      "observed_at": "2026-12-02",
-      "session": "盤後 · 歸屬交易日 2026-12-02",
+      "value": null,
+      "observed_at": null,
+      "fetched_at": "2026-12-04T18:00:01+08:00",
+      "session": null,
       "source_id": "night",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
-      "status": "ready",
+      "status": "error",
       "quality": "direct",
-      "age_days": 2,
-      "max_age_days": 4,
-      "delta": 1.79,
-      "change_kind": "percent",
-      "previous_date": null,
-      "note": "交易日依期交所盤後歸屬日；不以擷取日期假定昨夜夜盤。",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "value": 42279.0
-        }
-      ],
-      "details": {
-        "contract": "TX 202612",
-        "change_points": 743.0,
-        "change_percent": 1.79,
-        "date_semantics": "期交所交易量歸屬日期，非盤後開盤的日曆日期"
-      },
-      "raw_sha256": "7c5fbf92a1d16ede50e1d6d315b8d88098ab19172238de81467ef525f2b5252f"
+      "delta": null,
+      "history": [],
+      "note": "本次取得失敗；不以舊值冒充最新。"
     },
     {
       "id": "usdtwd",
       "label": "USD / TWD 參考匯率",
       "group": "taiwan",
       "unit": "TWD",
-      "value": 32.991,
-      "observed_at": "2026-12-02",
+      "value": 32.946,
+      "observed_at": "2026-12-03",
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": 0.145706219834274,
+      "delta": -0.13640083659179902,
       "change_kind": "percent",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "用於期交所洗價與保證金計算，非央行銀行間收盤匯率。",
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 32.617
-        },
         {
           "date": "2026-10-21",
           "value": 32.488
@@ -1407,35 +1788,35 @@
         {
           "date": "2026-12-02",
           "value": 32.991
+        },
+        {
+          "date": "2026-12-03",
+          "value": 32.946
         }
       ],
       "details": {},
-      "raw_sha256": "852f7ea2f6aef31a8dcfce639ea91b1bf96aa0510ac086901dee42b5f8f82121"
+      "raw_sha256": "05367595ac1c992544b94ded80323d433cb4e57cbe3c8c62f2a5f6a0f983c49b"
     },
     {
       "id": "usdhkd",
       "label": "USD / HKD 參考匯率",
       "group": "taiwan",
       "unit": "HKD",
-      "value": 7.8377,
-      "observed_at": "2026-12-02",
+      "value": 7.8349,
+      "observed_at": "2026-12-03",
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": 0.0031898130131713387,
+      "delta": -0.03572476619415621,
       "change_kind": "percent",
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "note": "用於期交所洗價與保證金計算，非央行銀行間收盤匯率。",
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 7.84815
-        },
         {
           "date": "2026-10-21",
           "value": 7.84695
@@ -1551,35 +1932,35 @@
         {
           "date": "2026-12-02",
           "value": 7.8377
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7.8349
         }
       ],
       "details": {},
-      "raw_sha256": "852f7ea2f6aef31a8dcfce639ea91b1bf96aa0510ac086901dee42b5f8f82121"
+      "raw_sha256": "05367595ac1c992544b94ded80323d433cb4e57cbe3c8c62f2a5f6a0f983c49b"
     },
     {
       "id": "spot",
       "label": "外資現貨買賣超",
       "group": "taiwan",
       "unit": "億元",
-      "value": 343.76843475,
-      "observed_at": "2026-12-03",
+      "value": -412.18359239,
+      "observed_at": "2026-12-04",
       "session": "上市市場收盤 · 不含外資自營商",
       "source_id": "spot",
       "source_url": "https://www.twse.com.tw/fund/BFI82U?response=json",
-      "fetched_at": "2026-12-04T08:00:02+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 1,
+      "age_days": 0,
       "max_age_days": 4,
-      "delta": 346.43961532,
+      "delta": -755.9520271399999,
       "change_kind": "absolute",
-      "previous_date": "2026-12-02",
+      "previous_date": "2026-12-03",
       "note": "單日淨買賣金額（億元），僅上市市場；不等同上市櫃合計。",
       "history": [
-        {
-          "date": "2026-10-21",
-          "value": 22.38909816
-        },
         {
           "date": "2026-10-22",
           "value": -815.82101452
@@ -1695,10 +2076,14 @@
         {
           "date": "2026-12-03",
           "value": 343.76843475
+        },
+        {
+          "date": "2026-12-04",
+          "value": -412.18359239
         }
       ],
       "details": {},
-      "raw_sha256": "c7907d51b24cf29f6583c0a90b376eae94a2b1897b4c7f216547d71cfc546cf7"
+      "raw_sha256": "6fe99ca8b26aebe447cf13768c175a3bfe53f7e396d95d5c8322240dd6786b36"
     },
     {
       "id": "lending_balance",
@@ -1710,7 +2095,7 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-04T08:00:02+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1910,7 +2295,7 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-04T08:00:02+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2110,7 +2495,7 @@
       "session": "上市櫃借券日終餘額",
       "source_id": "borrowing",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT72U?response=json",
-      "fetched_at": "2026-12-04T08:00:02+08:00",
+      "fetched_at": "2026-12-04T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2332,7 +2717,7 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-04T08:00:02+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 4,
@@ -2476,7 +2861,7 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-04T08:00:02+08:00",
+      "fetched_at": "2026-12-04T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 4,
@@ -2620,7 +3005,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
       "age_days": 11,
@@ -2763,7 +3148,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
       "age_days": 11,
@@ -2906,7 +3291,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
       "age_days": 11,
@@ -3046,7 +3431,7 @@
       "unit": "USD / tonne",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "session": null,
       "source_id": "copper",
       "source_url": "https://www.lme.com/market-data/market-data-licensing",
@@ -3063,7 +3448,7 @@
       "unit": "指數",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00",
+      "fetched_at": "2026-12-04T18:00:01+08:00",
       "session": null,
       "source_id": "dxy",
       "source_url": "https://www.ice.com/fixed-income-data-services/index-solutions/currency-indices",
@@ -3081,10 +3466,10 @@
       "coverage": "5Y / 10Y / 30Y 殖利率",
       "channel": "XML",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 404: Not Found",
-      "sha256": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "status": "ready",
+      "error": null,
+      "sha256": "cda4ef1c03a198c8d4f157aa191b7d36a981ddbf363bb12651c87c79341c125e",
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "ecb",
@@ -3095,7 +3480,7 @@
       "status": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
       "sha256": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "vix",
@@ -3105,8 +3490,8 @@
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "status": "ready",
       "error": null,
-      "sha256": "a9e00089ba5b15e82f92806c47a6055f7bd6a7d0799472820af825a35514e855",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "sha256": "f43a8d68b6facbbf0ec6e1748b12d2b79def186d1af6480e5e93108ae7fa7488",
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "brent",
@@ -3117,7 +3502,7 @@
       "status": "ready",
       "error": null,
       "sha256": "58904057c913aa8f1c089fb0c9ab32e160f966eda3099783678ff57e57cda12c",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "goldapi",
@@ -3127,8 +3512,8 @@
       "url": "https://api.gold-api.com/price/XAU",
       "status": "ready",
       "error": null,
-      "sha256": "3313a7fbe28acb4f24d9ef7b6c19ad208a531e5675a4cd5056a62c27daac72ed",
-      "fetched_at": "2026-12-04T08:00:14+08:00"
+      "sha256": "3e1891b542d439206a1913c08fcb724f641ae0651570b6e90ab718c9718b08b4",
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "foreign",
@@ -3138,8 +3523,8 @@
       "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
       "status": "ready",
       "error": null,
-      "sha256": "3b8e4d458219ea10a731e781cd59661fdd9fd23dffdd009920ce4416c3906379",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "sha256": "8773771954625e570f8c348f769e44306d96321c76aa685def929fa2d3d825d0",
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "pcr",
@@ -3150,7 +3535,7 @@
       "status": "ready",
       "error": null,
       "sha256": "ba394b6fd161d1bf4ee066e951c0ef67da4e9d039403b956b6251843656001e0",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "calls",
@@ -3160,8 +3545,8 @@
       "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
       "status": "ready",
       "error": null,
-      "sha256": "2817f8391eaea4a0acc36d7d8ee539944d2b5b5099cc68be310b800e10267cf2",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "sha256": "12b2f1f70bfe6157a4123d1591e640ee72706f575f57fb949c020a5c31cdb199",
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "night",
@@ -3169,10 +3554,10 @@
       "coverage": "TX 盤後行情、實際契約月",
       "channel": "JSON",
       "url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "status": "ready",
-      "error": null,
-      "sha256": "7c5fbf92a1d16ede50e1d6d315b8d88098ab19172238de81467ef525f2b5252f",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "status": "error",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "sha256": "42c3d5239ed2c9bf98beb98d26c38eb49e23a7d407dc867640b2ce30b2df5fcd",
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "fx",
@@ -3182,8 +3567,8 @@
       "url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
       "status": "ready",
       "error": null,
-      "sha256": "852f7ea2f6aef31a8dcfce639ea91b1bf96aa0510ac086901dee42b5f8f82121",
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "sha256": "05367595ac1c992544b94ded80323d433cb4e57cbe3c8c62f2a5f6a0f983c49b",
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "spot",
@@ -3193,8 +3578,8 @@
       "url": "https://www.twse.com.tw/fund/BFI82U?response=json",
       "status": "ready",
       "error": null,
-      "sha256": "c7907d51b24cf29f6583c0a90b376eae94a2b1897b4c7f216547d71cfc546cf7",
-      "fetched_at": "2026-12-04T08:00:02+08:00"
+      "sha256": "6fe99ca8b26aebe447cf13768c175a3bfe53f7e396d95d5c8322240dd6786b36",
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "lending",
@@ -3205,7 +3590,7 @@
       "status": "ready",
       "error": null,
       "sha256": "f53d26fb22c2c5732484f4f2ccd16732d47346a9f85afa919974178dbe3a738a",
-      "fetched_at": "2026-12-04T08:00:02+08:00"
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "borrowing",
@@ -3216,7 +3601,7 @@
       "status": "ready",
       "error": null,
       "sha256": "55517bbe1067c9aa98142d129d2ff83e7a036c2a2ed2b207cb51b0c3d01eb0f5",
-      "fetched_at": "2026-12-04T08:00:02+08:00"
+      "fetched_at": "2026-12-04T18:00:03+08:00"
     },
     {
       "id": "hibor",
@@ -3227,7 +3612,7 @@
       "status": "ready",
       "error": null,
       "sha256": "fa9d362df47583566f82968a41f8fd6511b79de37452ddeb40202102696cf7ee",
-      "fetched_at": "2026-12-04T08:00:02+08:00"
+      "fetched_at": "2026-12-04T18:00:02+08:00"
     },
     {
       "id": "fedfx",
@@ -3237,7 +3622,7 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
       "status": "stale",
       "sha256": "f7da9124e3497edcce0deb940c6582bc17e6671d31ffed98fbc8d9edb78507a1",
-      "fetched_at": "2026-12-04T08:01:16+08:00"
+      "fetched_at": "2026-12-04T18:01:09+08:00"
     },
     {
       "id": "copper",
@@ -3265,7 +3650,7 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "rows": 0,
       "sha256": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     },
     {
       "id": "commodities_news",
@@ -3274,10 +3659,10 @@
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(gold%20OR%20copper%20OR%20oil%20OR%20commodity)%20(supply%20OR%20demand%20OR%20mine%20OR%20shipping)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
       "status": "error",
-      "error": "URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "rows": 0,
       "sha256": null,
-      "fetched_at": "2026-12-04T08:00:01+08:00"
+      "fetched_at": "2026-12-04T18:00:01+08:00"
     }
   ],
   "events": [],
@@ -3865,7 +4250,7 @@
     "來源擷取成功不等於有當日資料；過期資料不納入當日判斷。"
   ],
   "equity": {
-    "generated_at": "2026-12-04T08:00:01+08:00",
+    "generated_at": "2026-12-04T18:00:01+08:00",
     "observed_at": "2026-12-03",
     "stock_count": 1382,
     "strategies": [
