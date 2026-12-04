@@ -1,67 +1,72 @@
 {
   "summary": {
-    "international_capital": "Neutral",
-    "taiwan_capital": "Bullish",
+    "international_capital": "Unknown",
+    "taiwan_capital": "Neutral",
     "systemic_risk": "Medium",
-    "one_line": "外資現貨轉為大幅買超且期貨淨空部位縮減，但美債殖利率缺失導致全球風控評估受限。"
+    "one_line": "美債利率數據缺失導致全球風控不明，台股期貨外資淨空倉微幅收縮但現貨買超，市場處於高波動後的震盪整理期。"
   },
   "short_term": {
-    "direction": "Bullish",
-    "base_scenario": "若外資現貨買超趨勢（12/3 +363億）持續，且VIX維持在18-19區間，台股短期動能偏多。",
-    "risk_scenario": "若美債殖利率數據恢復後顯示大幅上升，或VIX突破20，可能引發避險賣壓，抵消現貨買盤。",
-    "bullish_trigger": "外資現貨連續兩日買超超過200億，且期貨淨空部位進一步縮減。",
-    "bearish_trigger": "外資現貨轉為賣超，或借券賣出餘額單日增加超過5億股。"
+    "direction": "Neutral",
+    "base_scenario": "VIX 回落至 18.38 顯示恐慌情緒緩解，但外資期貨淨空倉仍達 -108,075 口，顯示機構部位尚未完全翻多；現貨買超 343.77 億元與期貨空單並存，可能反映避險與投機部位分歧。",
+    "risk_scenario": "若美債利率數據恢復顯示殖利率大幅上升，或 VIX 重新突破 20，則外資可能加速減碼，導致台股承壓。",
+    "bullish_trigger": "若外資期貨淨空倉連續兩日收縮超過 5,000 口，且現貨買超維持在 200 億元以上，則短期多頭結構增強。",
+    "bearish_trigger": "若 VIX 單日漲幅超過 10%，或外資現貨轉為賣超超過 500 億元，則短期風險升級。"
   },
   "medium_term": {
     "direction": "Neutral",
-    "base_scenario": "若油價維持在98美元附近且黃金回穩，台股中期走勢將取決於個股財報與產業輪動，而非單一資金流向。",
-    "risk_scenario": "若油價因供給中斷回升至110美元以上，通膨預期上升可能導致全球流動性收緊，壓抑台股估值。",
-    "bullish_trigger": "外資期貨淨空部位轉為淨多，且現貨買超金額累計超過1000億。",
-    "bearish_trigger": "外資期貨淨空部位擴大超過12萬口，且現貨連續三日賣超。"
+    "base_scenario": "借券賣出餘額連續三日下降（182.26 -> 181.19 -> 180.19 -> 179.32 億股），顯示空頭部位正在平倉，但絕對水準仍高於 10 月平均；HIBOR 隔夜利率升至 4.20% 顯示流動性成本上升，對估值形成壓制。",
+    "risk_scenario": "若 HIBOR 持續高於 4% 且美債利率數據顯示殖利率曲線陡峭化，則台股估值修正壓力將在中期内持續。",
+    "bullish_trigger": "若借券賣出餘額跌破 175 億股，且外資期貨淨空倉收縮至 -100,000 口以內，則中期多頭趨勢確認。",
+    "bearish_trigger": "若借券賣出餘額回升至 185 億股以上，且外資期貨淨空倉擴大至 -115,000 口以上，則中期風險升級。"
   },
   "evidence": [
     {
-      "metric_id": "spot",
-      "observed_at": "2026-12-03",
-      "value": 363.20693475,
-      "interpretation": "外資現貨單日買超363.21億元，較前一日（-2.67億）大幅轉正，顯示現貨市場資金流入。"
+      "metric_id": "vix",
+      "observed_at": "2026-12-02",
+      "value": 18.38,
+      "interpretation": "VIX 較前一日 19.26 下降 4.57%，顯示市場波動率預期降低，但 18.38 仍高於 10 月平均約 18.5 的水準，未完全回到低波動狀態。"
     },
     {
       "metric_id": "foreign_net",
       "observed_at": "2026-12-02",
       "value": -108075.0,
-      "interpretation": "外資期貨淨空部位為-108,075口，較前一日（-110,584口）縮減2,509口，顯示避險部位略有減少，但整體仍為淨空。"
+      "interpretation": "外資台指期貨淨未平倉為 -108,075 口，較前一日 -110,584 口收縮 2,509 口，顯示空頭部位微幅平倉，但整體仍處於深度淨空狀態。"
     },
     {
-      "metric_id": "vix",
-      "observed_at": "2026-12-02",
-      "value": 18.38,
-      "interpretation": "VIX收盤18.38，較前一日（19.26）下降4.57%，顯示市場恐慌情緒緩解，但未回到10月低點（16.61），風險偏好尚未完全恢復。"
+      "metric_id": "spot",
+      "observed_at": "2026-12-03",
+      "value": 343.76843475,
+      "interpretation": "外資現貨買賣超為 +343.77 億元，較前一日 -2.67 億元大幅轉正，顯示現貨市場買盤增強，與期貨空單形成分歧。"
     },
     {
-      "metric_id": "brent",
-      "observed_at": "2026-12-01",
-      "value": 98.28,
-      "interpretation": "Brent原油現貨98.28美元，較前一日（99.13美元）微跌0.86%，油價從10月高點（128.30美元）回落後維持在90-100區間，對通膨壓力有所緩解。"
+      "metric_id": "lending_balance",
+      "observed_at": "2026-12-03",
+      "value": 179.32397343,
+      "interpretation": "借券賣出餘額為 179.32 億股，連續三日下降，顯示空頭部位正在平倉，但絕對水準仍高於 10 月平均約 167 億股。"
+    },
+    {
+      "metric_id": "hibor_on",
+      "observed_at": "2026-11-30",
+      "value": 4.20214,
+      "interpretation": "HIBOR 隔夜利率為 4.20%，較前一日 3.82% 上升 38bp，顯示香港市場流動性成本上升，可能對台股估值形成壓制。"
     }
   ],
   "event_risks": [],
   "divergences": [
-    "美債殖利率（us30, us10, us5）狀態為error，無法評估全球利率環境對台股的影響，系統性風險評估受限。",
-    "黃金價格（gold）為第三方參考報價（2026-12-03），非交易所官方收盤，且與原油（2026-12-01）日期不同，無法進行同日避險資產比較。",
-    "外資期貨數據（2026-12-02）與現貨數據（2026-12-03）日期不同，無法嚴格視為同一交易日的資金流向。"
+    "美債 30 年、10 年、5 年殖利率數據狀態為 error，無法作為全球風控依據，只能以 VIX 與 HIBOR 作為替代指標。",
+    "USD/TWD 匯率為期交所洗價參考匯率（32.991），非央行銀行間收盤匯率，與市場實際交易匯率可能存在差異。",
+    "黃金價格為第三方參考報價（3730.13 USD/oz），非 LBMA 定盤價，與交易所官方行情可能存在差異。",
+    "VIX 數據日期為 2026-12-02，而外資現貨買賣超日期為 2026-12-03，兩者非同日數據，無法嚴格作同日比較。"
   ],
   "missing_data": [
-    "美債 30 年、10 年、5 年殖利率（status: error）",
-    "LME 三個月銅（status: license_required）",
-    "美元指數 DXY（status: license_required）",
-    "HIBOR 隔夜、1個月（status: stale, age_days: 34）",
-    "EUR/USD, USD/JPY, USD/KRW（status: stale, age_days: 10）"
+    "美債 30 年、10 年、5 年殖利率數據缺失，無法評估全球利率環境對台股的影響。",
+    "LME 三個月銅與 ICE DXY 數據需授權，無法評估商品與美元指數對台股的影響。",
+    "EUR/USD、USD/JPY、USD/KRW 匯率數據狀態為 stale（11 天前），無法作為當日證據。"
   ],
   "stocks": [],
   "model": "qwen3.8-27b",
-  "generated_at": "2026-12-03T18:02:01+08:00",
-  "snapshot_id": "20261203T180001",
+  "generated_at": "2026-12-04T08:02:19+08:00",
+  "snapshot_id": "20261204T080001",
   "validation": "Evidence values/dates/IDs matched; qualitative reasoning requires human review.",
   "review_flags": [
     "模型提出數值觸發門檻，但未標示回測依據；僅作待驗證假設。"
