@@ -1,79 +1,77 @@
 {
   "summary": {
-    "international_capital": "Bearish",
+    "international_capital": "Neutral",
     "taiwan_capital": "Bearish",
-    "systemic_risk": "High",
-    "one_line": "VIX 單日急漲 26.5% 且外資現貨大幅賣超，全球避險情緒升溫，台股短期承壓。"
+    "systemic_risk": "Medium",
+    "one_line": "美債殖利率回落但VIX上升，外資期貨淨空倉減幅有限，現貨持續賣超，台股短線承壓。"
   },
   "short_term": {
     "direction": "Bearish",
-    "base_scenario": "VIX 維持高檔波動，外資現貨持續淨賣出，台股指數在 39,695 點附近震盪整理，個股分化加劇。",
-    "risk_scenario": "若 VIX 突破 30 且外資現貨賣超金額擴大至 -600 億元以上，則台股可能出現系統性回調，避險資金流入黃金與美債。",
-    "bullish_trigger": "若 VIX 回落至 22 以下，且外資現貨轉為淨買入或賣超幅度縮小至 -100 億元以內，則台股有望止跌回升。",
-    "bearish_trigger": "若 VIX 持續高於 25 且外資期貨淨空部位進一步擴大，或 Brent 原油價格突破 105 USD/bbl，則台股下行風險升級。"
+    "base_scenario": "若美債殖利率維持在5.26%附近且VIX維持高檔，外資現貨持續賣超，台股將維持震盪偏弱格局。",
+    "risk_scenario": "若VIX進一步突破前高或外資現貨賣超金額擴大，台股可能出現加速下跌。",
+    "bullish_trigger": "若外資現貨轉為買超且期貨淨空倉顯著減少，台股可能出現反彈。",
+    "bearish_trigger": "若美債殖利率反彈或VIX持續上升，台股可能進一步下跌。"
   },
   "medium_term": {
     "direction": "Neutral",
-    "base_scenario": "美債殖利率維持在 4.9%-5.3% 區間，台股在 39,000-40,000 點區間震盪，等待經濟數據與政策方向明朗化。",
-    "risk_scenario": "若美債 10 年殖利率突破 5.1% 且 VIX 維持高檔，則台股估值承壓，中期趨勢轉弱。",
-    "bullish_trigger": "若美債殖利率回落至 4.8% 以下，且外資期貨淨空部位顯著減少，則台股中期趨勢轉強。",
-    "bearish_trigger": "若美債 30 年殖利率突破 5.5% 且 VIX 持續高於 28，則台股中期趨勢轉弱。"
+    "base_scenario": "若美債殖利率維持在5.26%附近且VIX維持高檔，外資現貨持續賣超，台股將維持震盪格局。",
+    "risk_scenario": "若美債殖利率反彈或VIX持續上升，台股可能出現加速下跌。",
+    "bullish_trigger": "若外資現貨轉為買超且期貨淨空倉顯著減少，台股可能出現反彈。",
+    "bearish_trigger": "若美債殖利率反彈或VIX持續上升，台股可能進一步下跌。"
   },
   "evidence": [
+    {
+      "metric_id": "us30",
+      "observed_at": "2026-12-11",
+      "value": 5.26,
+      "interpretation": "美債30年殖利率回落4bp，顯示長端利率壓力略有緩解，但整體仍處於高檔。"
+    },
     {
       "metric_id": "vix",
       "observed_at": "2026-12-10",
       "value": 26.23,
-      "interpretation": "VIX 單日漲幅 26.53%，顯示市場避險情緒上升，短期波動率風險顯著增加。"
+      "interpretation": "VIX恐慌指數上升26.53%，顯示市場避險情緒升溫，對台股短線構成壓力。"
+    },
+    {
+      "metric_id": "foreign_net",
+      "observed_at": "2026-12-11",
+      "value": -96653.0,
+      "interpretation": "外資台指淨未平倉為-96653口，雖較前一日減少3348口，但仍處於淨空倉狀態，顯示外資對台股態度偏空。"
     },
     {
       "metric_id": "spot",
       "observed_at": "2026-12-11",
       "value": -501.87919204,
-      "interpretation": "外資現貨單日賣超 501.88 億元，較前一日 -82.98 億元大幅擴大，顯示外資短期看空台股。"
-    },
-    {
-      "metric_id": "us10",
-      "observed_at": "2026-12-10",
-      "value": 4.93,
-      "interpretation": "美債 10 年殖利率 4.93%，較前一日 4.92% 微幅上升，顯示全球利率環境仍偏緊，對台股估值形成壓力。"
-    },
-    {
-      "metric_id": "foreign_net",
-      "observed_at": "2026-12-10",
-      "value": -100001.0,
-      "interpretation": "外資期貨淨空部位 100,001 口，較前一日 -97,463 口增加 2,538 口，顯示外資在期貨市場持續加碼空頭部位。"
+      "interpretation": "外資現貨買賣超為-501.88億元，顯示外資在現貨市場持續賣超，對台股構成壓力。"
     }
   ],
   "event_risks": [
     {
       "event_id": "8675051fca422ad8",
-      "impact": "若該事件標題經確認，烏克蘭戰爭持續，可能影響能源價格與全球避險情緒。",
-      "horizon": "短期",
-      "transmission": "地緣政治風險 → 能源價格上漲 → 通膨預期上升 → 美債殖利率上升 → 台股估值承壓。"
+      "impact": "若該事件標題經確認，烏克蘭戰爭持續，可能影響全球能源價格與避險情緒。",
+      "horizon": "中期",
+      "transmission": "戰爭→能源價格上升→避險情緒升溫→台股下跌"
     },
     {
       "event_id": "d5310d3e14cbd276",
       "impact": "若該事件標題經確認，中國中央經濟工作會議召開，可能影響中國經濟政策與全球供應鏈。",
       "horizon": "中期",
-      "transmission": "中國政策調整 → 全球供應鏈變化 → 台股出口型產業受影響 → 台股表現波動。"
+      "transmission": "中國政策→全球供應鏈調整→台股相關產業受影響"
     }
   ],
   "divergences": [
-    "Brent 原油數據觀測日期為 2026-12-08，與 VIX、美債等 2026-12-10 數據不同日，無法進行同日比較。",
-    "黃金數據為第三方參考報價，非交易所官方行情，且觀測日期為 2026-12-11，與其他指標不同日。"
+    "美債殖利率數據為2026-12-11，VIX數據為2026-12-10，兩者日期不同，無法嚴格作同日比較。",
+    "外資期貨與現貨數據均為2026-12-11，但期貨淨空倉與現貨賣超可能反映不同市場參與者的行為，需綜合判斷。"
   ],
   "missing_data": [
-    "LME 三個月銅數據缺失，無法評估工業金屬需求。",
-    "ICE DXY 數據缺失，無法評估美元指數變動。"
+    "LME三個月銅與ICE DXY數據缺失，無法評估大宗商品與美元指數對台股的影響。",
+    "個股策略資料缺失，無法提供具體個股買賣建議。"
   ],
   "stocks": [],
   "model": "qwen3.8-27b",
-  "generated_at": "2026-12-11T18:02:26+08:00",
-  "snapshot_id": "20261211T180001",
+  "generated_at": "2026-12-12T08:02:14+08:00",
+  "snapshot_id": "20261212T080001",
   "validation": "Evidence values/dates/IDs matched; qualitative reasoning requires human review.",
-  "review_flags": [
-    "模型提出數值觸發門檻，但未標示回測依據；僅作待驗證假設。"
-  ],
-  "review_status": "machine_validated_with_notes"
+  "review_flags": [],
+  "review_status": "machine_validated_not_human_reviewed"
 }
