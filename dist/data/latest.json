@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-15T08:00:01+08:00",
+  "generated_at": "2026-12-15T18:00:01+08:00",
   "timezone": "Asia/Taipei",
   "mode": "verified_snapshot",
-  "snapshot_id": "20261215T080001",
+  "snapshot_id": "20261215T180001",
   "metrics": [
     {
       "id": "us30",
@@ -15,7 +15,7 @@
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -159,7 +159,7 @@
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -303,7 +303,7 @@
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -442,25 +442,21 @@
       "label": "VIX 恐慌指數",
       "group": "global",
       "unit": "指數",
-      "value": 23.25,
-      "observed_at": "2026-12-11",
+      "value": 24.61,
+      "observed_at": "2026-12-14",
       "session": "美國交易日日終",
       "source_id": "vix",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 4,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": -11.361036980556616,
+      "delta": 5.849462365591385,
       "change_kind": "percent",
-      "previous_date": "2026-12-10",
+      "previous_date": "2026-12-11",
       "note": "Cboe VIX 收盤，非 VIX 期貨。",
       "history": [
-        {
-          "date": "2026-11-02",
-          "value": 21.15
-        },
         {
           "date": "2026-11-03",
           "value": 20.83
@@ -576,10 +572,14 @@
         {
           "date": "2026-12-11",
           "value": 23.25
+        },
+        {
+          "date": "2026-12-14",
+          "value": 24.61
         }
       ],
       "details": {},
-      "raw_sha256": "78d57dbee431ece410b33312b85854152107f072e2ccf743a3a12abe3112eb06"
+      "raw_sha256": "ef29b9d4ead0c64ba0455f533ae6e57c2a49115a3c2698030f9c385465cee487"
     },
     {
       "id": "brent",
@@ -591,7 +591,7 @@
       "session": "EIA 日資料；發布延遲",
       "source_id": "brent",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 7,
@@ -730,17 +730,17 @@
       "label": "黃金現貨參考價",
       "group": "global",
       "unit": "USD / oz",
-      "value": 3663.26001,
+      "value": 3704.820068,
       "observed_at": "2026-12-15",
-      "session": "第三方 XAU/USD · 2026-12-15T00:00:03+00:00",
+      "session": "第三方 XAU/USD · 2026-12-15T10:00:03+00:00",
       "source_id": "goldapi",
       "source_url": "https://api.gold-api.com/price/XAU",
-      "fetched_at": "2026-12-15T08:00:07+08:00",
+      "fetched_at": "2026-12-15T18:00:03+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 0,
       "max_age_days": 2,
-      "delta": -0.8415577077232395,
+      "delta": 0.2834049216306811,
       "change_kind": "percent",
       "previous_date": "2026-12-14",
       "note": "Gold API 免費第三方報價，非 LBMA 定盤價；上游來源未逐筆公開，需與券商報價覆核。日變化是本系統每日取樣差，不是交易所官方收盤漲跌。",
@@ -863,16 +863,16 @@
         },
         {
           "date": "2026-12-15",
-          "value": 3663.26001
+          "value": 3704.820068
         }
       ],
       "details": {
-        "source_timestamp": "2026-12-15T00:00:03+00:00",
+        "source_timestamp": "2026-12-15T10:00:03+00:00",
         "provider": "gold-api.com",
         "terms_url": "https://gold-api.com/terms",
         "quote_kind": "third_party_indicative_spot"
       },
-      "raw_sha256": "d0bb5589ad906387d6c059ccfd9dce3862aed5be78209faabcef2bbb2c3c9fd8"
+      "raw_sha256": "bfd60df8c023aa71f9dbba1d555343ae76dacc4eba96d92cd6d451981a52220d"
     },
     {
       "id": "foreign_long",
@@ -884,7 +884,7 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -976,7 +976,7 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1068,7 +1068,7 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1160,7 +1160,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1304,7 +1304,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1448,7 +1448,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1592,7 +1592,7 @@
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1653,7 +1653,7 @@
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1714,7 +1714,7 @@
       "session": "盤後 · 歸屬交易日 2026-12-14",
       "source_id": "night",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1747,7 +1747,7 @@
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 1,
@@ -1891,7 +1891,7 @@
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 1,
@@ -2030,25 +2030,21 @@
       "label": "外資現貨買賣超",
       "group": "taiwan",
       "unit": "億元",
-      "value": 249.07277963,
-      "observed_at": "2026-12-14",
+      "value": -89.76774451,
+      "observed_at": "2026-12-15",
       "session": "上市市場收盤 · 不含外資自營商",
       "source_id": "spot",
       "source_url": "https://www.twse.com.tw/fund/BFI82U?response=json",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 1,
+      "age_days": 0,
       "max_age_days": 4,
-      "delta": 750.95197167,
+      "delta": -338.84052414,
       "change_kind": "absolute",
-      "previous_date": "2026-12-11",
+      "previous_date": "2026-12-14",
       "note": "單日淨買賣金額（億元），僅上市市場；不等同上市櫃合計。",
       "history": [
-        {
-          "date": "2026-11-03",
-          "value": -1073.06720357
-        },
         {
           "date": "2026-11-04",
           "value": -1498.99834076
@@ -2164,10 +2160,14 @@
         {
           "date": "2026-12-14",
           "value": 249.07277963
+        },
+        {
+          "date": "2026-12-15",
+          "value": -89.76774451
         }
       ],
       "details": {},
-      "raw_sha256": "c44d7f2f45ea08445db44a9b6865f50cfbf8b023560e098b4a1cb1b400356f19"
+      "raw_sha256": "50a12ee0228cf62bd36273725f5179461358910720e39be60e641eddc6babe61"
     },
     {
       "id": "lending_balance",
@@ -2179,7 +2179,7 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2379,7 +2379,7 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2579,7 +2579,7 @@
       "session": "上市櫃借券日終餘額",
       "source_id": "borrowing",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT72U?response=json",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2801,7 +2801,7 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
       "age_days": 15,
@@ -2945,7 +2945,7 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-15T08:00:02+08:00",
+      "fetched_at": "2026-12-15T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
       "age_days": 15,
@@ -3089,7 +3089,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:01+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 4,
@@ -3232,7 +3232,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:01+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 4,
@@ -3375,7 +3375,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:01+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 4,
@@ -3515,7 +3515,7 @@
       "unit": "USD / tonne",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:01+08:00",
       "session": null,
       "source_id": "copper",
       "source_url": "https://www.lme.com/market-data/market-data-licensing",
@@ -3532,7 +3532,7 @@
       "unit": "指數",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-15T08:00:01+08:00",
+      "fetched_at": "2026-12-15T18:00:01+08:00",
       "session": null,
       "source_id": "dxy",
       "source_url": "https://www.ice.com/fixed-income-data-services/index-solutions/currency-indices",
@@ -3553,7 +3553,7 @@
       "status": "ready",
       "error": null,
       "sha256": "c7159a87e3bd211f9947c094baabf32cf7763d9fc76ee8eb0342e2a885dd7497",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "ecb",
@@ -3564,7 +3564,7 @@
       "status": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
       "sha256": null,
-      "fetched_at": "2026-12-15T08:00:01+08:00"
+      "fetched_at": "2026-12-15T18:00:01+08:00"
     },
     {
       "id": "vix",
@@ -3574,8 +3574,8 @@
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "status": "ready",
       "error": null,
-      "sha256": "78d57dbee431ece410b33312b85854152107f072e2ccf743a3a12abe3112eb06",
-      "fetched_at": "2026-12-15T08:00:01+08:00"
+      "sha256": "ef29b9d4ead0c64ba0455f533ae6e57c2a49115a3c2698030f9c385465cee487",
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "brent",
@@ -3586,7 +3586,7 @@
       "status": "ready",
       "error": null,
       "sha256": "382aad216be76e478fe62edf376d99a28ec19d6e8078e19e60b05abe1b0ad616",
-      "fetched_at": "2026-12-15T08:00:01+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "goldapi",
@@ -3596,8 +3596,8 @@
       "url": "https://api.gold-api.com/price/XAU",
       "status": "ready",
       "error": null,
-      "sha256": "d0bb5589ad906387d6c059ccfd9dce3862aed5be78209faabcef2bbb2c3c9fd8",
-      "fetched_at": "2026-12-15T08:00:07+08:00"
+      "sha256": "bfd60df8c023aa71f9dbba1d555343ae76dacc4eba96d92cd6d451981a52220d",
+      "fetched_at": "2026-12-15T18:00:03+08:00"
     },
     {
       "id": "foreign",
@@ -3608,7 +3608,7 @@
       "status": "ready",
       "error": null,
       "sha256": "917184d428029940032cb69fd1d04b5f4e1a5d7e4d26445662934c1baadbbe7d",
-      "fetched_at": "2026-12-15T08:00:01+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "pcr",
@@ -3619,7 +3619,7 @@
       "status": "ready",
       "error": null,
       "sha256": "fab0cb29536c27ad986ab1cb27acbd3d53d91d98b39706b5523194dbc249d887",
-      "fetched_at": "2026-12-15T08:00:01+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "calls",
@@ -3630,7 +3630,7 @@
       "status": "ready",
       "error": null,
       "sha256": "63919f16f09ec433331607d5c230db499199e2487d2e3c25181353bf35b4b1f3",
-      "fetched_at": "2026-12-15T08:00:01+08:00"
+      "fetched_at": "2026-12-15T18:00:03+08:00"
     },
     {
       "id": "night",
@@ -3641,7 +3641,7 @@
       "status": "ready",
       "error": null,
       "sha256": "20706d357e92b6a52e5a0d0c87153e4d33f187bb1490a024d2d8dd340e92b513",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "fx",
@@ -3652,7 +3652,7 @@
       "status": "ready",
       "error": null,
       "sha256": "36da45a704436cd8e0a8fe8cdf3539d9fe159fce15ac0e2ce4081159073f3cd5",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "spot",
@@ -3662,8 +3662,8 @@
       "url": "https://www.twse.com.tw/fund/BFI82U?response=json",
       "status": "ready",
       "error": null,
-      "sha256": "c44d7f2f45ea08445db44a9b6865f50cfbf8b023560e098b4a1cb1b400356f19",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "sha256": "50a12ee0228cf62bd36273725f5179461358910720e39be60e641eddc6babe61",
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "lending",
@@ -3674,7 +3674,7 @@
       "status": "ready",
       "error": null,
       "sha256": "b8a3827c23659091a0aa5a1bf191ec92d786d530bd6399dfbbf34a3687eb2084",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "borrowing",
@@ -3685,7 +3685,7 @@
       "status": "ready",
       "error": null,
       "sha256": "019b51c105b77c77efdd71a574aa13ad4887d960ff5435a07d49239f6ebd3541",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "hibor",
@@ -3696,7 +3696,7 @@
       "status": "stale",
       "error": null,
       "sha256": "fa9d362df47583566f82968a41f8fd6511b79de37452ddeb40202102696cf7ee",
-      "fetched_at": "2026-12-15T08:00:02+08:00"
+      "fetched_at": "2026-12-15T18:00:02+08:00"
     },
     {
       "id": "fedfx",
@@ -3706,7 +3706,7 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
       "status": "ready",
       "sha256": "0943a51b0387e6e53999c7af83bd569406e03f0338e8265863b1b7481e81953b",
-      "fetched_at": "2026-12-15T08:01:23+08:00"
+      "fetched_at": "2026-12-15T18:01:20+08:00"
     },
     {
       "id": "copper",
@@ -3730,11 +3730,11 @@
       "coverage": "戰爭、制裁、關稅、選舉與央行事件",
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20conflict%20OR%20sanctions%20OR%20tariff%20OR%20election%20OR%20central%20bank)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
-      "status": "ready",
-      "error": null,
-      "rows": 12,
-      "sha256": "01965d07d60b1edbf6589ae2bf2d2a0dd9b2852ff8cb45a38285e8c4e88e81d9",
-      "fetched_at": "2026-12-15T08:00:40+08:00"
+      "status": "error",
+      "error": "URLError: <urlopen error _ssl.c:993: The handshake operation timed out>",
+      "rows": 0,
+      "sha256": null,
+      "fetched_at": "2026-12-15T18:00:01+08:00"
     },
     {
       "id": "commodities_news",
@@ -3742,303 +3742,14 @@
       "coverage": "黃金、銅、原油與供應鏈事件",
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(gold%20OR%20copper%20OR%20oil%20OR%20commodity)%20(supply%20OR%20demand%20OR%20mine%20OR%20shipping)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
-      "status": "ready",
-      "error": null,
-      "rows": 12,
-      "sha256": "561a4aac187e8c154cb78ad00c9e43a4833bd8014fe9ca94f9022fc5b5820baa",
-      "fetched_at": "2026-12-15T08:01:18+08:00"
+      "status": "error",
+      "error": "URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
+      "rows": 0,
+      "sha256": null,
+      "fetched_at": "2026-12-15T18:00:01+08:00"
     }
   ],
-  "events": [
-    {
-      "id": "5879d04e6a1eecd5",
-      "category": "政經與衝突",
-      "title": "Super El Nino - Powered Storm To Affect Millions",
-      "url": "https://590kqnt.iheart.com/content/2026-12-14-super-el-nino-powered-storm-to-affect-millions/",
-      "domain": "590kqnt.iheart.com",
-      "source_country": "United States",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "4a180b7ec6b34f86",
-      "category": "政經與衝突",
-      "title": "Billionaire Warren Buffett will sets aside money for all the longtime employees at his HQ",
-      "url": "https://www.news4jax.com/business/2026/12/14/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq/",
-      "domain": "news4jax.com",
-      "source_country": "United States",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "c5f07ac7b436c4b5",
-      "category": "政經與衝突",
-      "title": "Примирие на фронта между Русия и Украйна за Коледа и Нова година",
-      "url": "https://duma.bg/primirie-na-fronta-mezhdu-rusiya-i-ukrayna-za-koleda-i-nova-godina-n331443",
-      "domain": "duma.bg",
-      "source_country": "Bulgaria",
-      "language": "Bulgarian",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "a84a28263d271dab",
-      "category": "政經與衝突",
-      "title": "Billionaire Warren Buffett will sets aside money for long - time employees at HQ",
-      "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26817570.billionaire-warren-buffetts-will-sets-aside-money-long-time-employees-hq/",
-      "domain": "bromsgroveadvertiser.co.uk",
-      "source_country": "United Kingdom",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "fefa8c8a1a99f5e5",
-      "category": "政經與衝突",
-      "title": "منطقة بني سويف الأزهرية تشارك كلية الدراسات الإسلامية احتفالها باللغة العربية",
-      "url": "https://www.vetogate.com/5791299",
-      "domain": "vetogate.com",
-      "source_country": "Egypt",
-      "language": "Arabic",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "bbd0856625b7e78e",
-      "category": "政經與衝突",
-      "title": "Μ . Χρυσοχοΐδης : Μείωση 10 % σε κλοπές και διαρρήξεις το 2026 – Τι ανακοίνωσε για την οδική ασφάλεια και την εγκληματικότητα",
-      "url": "https://rodiaki.gr/article/558500/m-xrysoxoidhs-meiwsh-10-se-klopes-kai-diarrhxeis-to-2026-ti-anakoinwse-gia-thn-odikh-asfaleia-kai-thn-egklhmatikothta",
-      "domain": "rodiaki.gr",
-      "source_country": "Greece",
-      "language": "Greek",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "502dbca739b42b40",
-      "category": "政經與衝突",
-      "title": "Golden Boy : Pau Cubarsí voit déjà Ayyoub Bouaddi lui succéder",
-      "url": "https://www.footmercato.net/a8915626221592749192-golden-boy-pau-cubarsi-voit-deja-ayyoub-bouaddi-lui-succeder",
-      "domain": "footmercato.net",
-      "source_country": "France",
-      "language": "French",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "e8219261f56b022a",
-      "category": "政經與衝突",
-      "title": "Indian Railways rolls out 6 special train services on key routes ; Ashwini Vaishnaw shares schedule",
-      "url": "http://www.israelherald.com/news/279503027/indian-railways-rolls-out-6-special-train-services-on-key-routes-ashwini-vaishnaw-shares-schedule",
-      "domain": "israelherald.com",
-      "source_country": "Israel",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "a43f90632df69fde",
-      "category": "政經與衝突",
-      "title": "Arsenal très chaud sur Yanis Messaoudi",
-      "url": "https://www.footmercato.net/a6737353968531098766-arsenal-tres-chaud-sur-yanis-messaoudi",
-      "domain": "footmercato.net",
-      "source_country": "France",
-      "language": "French",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "4ff4c95323656c02",
-      "category": "政經與衝突",
-      "title": "Putin per Video bei G20 - Gipfel , Trump will über Handel , Krieg und Frieden – vor allem Frieden sprechen",
-      "url": "https://www.derstandard.at/consent/tcf/story/3000000354065/pg20-gipfel-zu-gast-beim-goldenen-donald-in-miami",
-      "domain": "derstandard.at",
-      "source_country": "Austria",
-      "language": "German",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "96afefd03e66f4f0",
-      "category": "政經與衝突",
-      "title": "Krvava pucnjava na Filipinima : Poginuli policajac i pripadnik obezbjeđenja",
-      "url": "https://www.glassrpske.com/lat/novosti/svijet/rusija-ukrajina-prekid-vatre-praznici-vojska-moskva/666612",
-      "domain": "glassrpske.com",
-      "source_country": "",
-      "language": "Bosnian",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "780074a41ffd15fa",
-      "category": "政經與衝突",
-      "title": "Το μήνυμα Μητσοτάκη για τις κάλπες του 2027 με φόντο τις υποκλοπές - The Press Project - Ειδήσεις , Αναλύσεις , Ραδιόφωνο , Τηλεόραση",
-      "url": "https://thepressproject.gr/to-minyma-mitsotaki-gia-tis-kalpes-tou-2027-me-fonto-tis-ypoklopes/",
-      "domain": "thepressproject.gr",
-      "source_country": "Greece",
-      "language": "Greek",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:00:40+08:00",
-      "source_id": "geopolitics"
-    },
-    {
-      "id": "7e43c84f7daa2ab1",
-      "category": "原物料與供應鏈",
-      "title": "Las campeonas de inferiores : el fútbol femenino rosarino sigue creciendo y los clubes apostando",
-      "url": "https://elciudadanoweb.com/las-campeonas-de-inferiores-el-futbol-femenino-rosarino-sigue-creciendo-y-los-clubes-apostando/",
-      "domain": "elciudadanoweb.com",
-      "source_country": "Argentina",
-      "language": "Spanish",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "1685895e4af70d5b",
-      "category": "原物料與供應鏈",
-      "title": "Nigerian Palm Oil Firm Profits Diverge",
-      "url": "https://www.riotimesonline.com/nigeria-palm-oil-presco-okomu-profits-diverge/",
-      "domain": "riotimesonline.com",
-      "source_country": "Brazil",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "d70582198cfa7146",
-      "category": "原物料與供應鏈",
-      "title": "Επιδότηση στα καύσιμα : Ανακοινώθηκε παράταση , μέχρι πότε οι μειώσεις στις τιμές",
-      "url": "https://www.tovima.gr/2026/12/14/finance/epidotisi-sta-kaysima-anakoinothike-paratasi-mexri-pote-oi-meioseis-stis-times/",
-      "domain": "tovima.gr",
-      "source_country": "Greece",
-      "language": "Greek",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "c17d4b1bd1c855bd",
-      "category": "原物料與供應鏈",
-      "title": "The Latest : World leaders begin first session of G20 summit",
-      "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/",
-      "domain": "news4jax.com",
-      "source_country": "United States",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "f21212236ef92a91",
-      "category": "原物料與供應鏈",
-      "title": "福井新聞 ・ 女性の集い 「 ささら 」",
-      "url": "https://www.fukuishimbun.co.jp/feature/sasara",
-      "domain": "fukuishimbun.co.jp",
-      "source_country": "Japan",
-      "language": "Japanese",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "1656d765b2a27f59",
-      "category": "原物料與供應鏈",
-      "title": "Pelindo Offers a Number of Strategic Partnerships at New Asia Forum 2026",
-      "url": "http://www.neworleanssun.com/news/279502989/pelindo-offers-a-number-of-strategic-partnerships-at-new-asia-forum-2026",
-      "domain": "neworleanssun.com",
-      "source_country": "United States",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "b4e87a62efb57662",
-      "category": "原物料與供應鏈",
-      "title": "香港学生宿舍床位短缺超7万个 ， 机构预测2027年住宅租金再涨6 %",
-      "url": "https://www.163.com/dy/article/LE5DE9UO05199NPP.html",
-      "domain": "163.com",
-      "source_country": "China",
-      "language": "Chinese",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "9fc2cdcb3a26e9cd",
-      "category": "原物料與供應鏈",
-      "title": "खदान रेस्क्यू : पहले भी जीती है मजदूरों ने जंग",
-      "url": "https://www.prabhatkhabar.com/national/world-india-9-major-mine-rescue-operations-chinakuri-asansol-explosion-dhanbad-jharkhand",
-      "domain": "prabhatkhabar.com",
-      "source_country": "India",
-      "language": "Hindi",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "4be1e472d66baeb6",
-      "category": "原物料與供應鏈",
-      "title": "Holiday shipping costs rise as free delivery minimums climb",
-      "url": "https://www.ktiv.com/2026/12/14/why-online-shoppers-may-have-spend-more-free-shipping-this-holiday-season/",
-      "domain": "ktiv.com",
-      "source_country": "United States",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "b060ff3f7a4f25eb",
-      "category": "原物料與供應鏈",
-      "title": "Наследный принц Саудовской Аравии призвал восстановить судоходство в Ормузе :: Новости дня / ВЗГЛЯД",
-      "url": "https://vz.ru/news/2026/12/14/1488956.html",
-      "domain": "vz.ru",
-      "source_country": "Russia",
-      "language": "Russian",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "318b1b0c6c2508a2",
-      "category": "原物料與供應鏈",
-      "title": "Figueroa recorrió las obras de la EPET 23 que dejará atrás los tráileres",
-      "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/14/150604-figueroa-recorrio-las-obras-de-la-epet-23-que-dejara-atras-los-traileres",
-      "domain": "neuquenalinstante.com.ar",
-      "source_country": "Argentina",
-      "language": "Spanish",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    },
-    {
-      "id": "bde08154bac3189c",
-      "category": "原物料與供應鏈",
-      "title": "UAE $1 . 4 trillion US investment deal has exceeded first - year targets , says Yousef Al Otaiba",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/14/uaes-14-trillion-us-investment-deal-has-exceeded-first-year-targets-says-yousef-al-otaiba/",
-      "domain": "thenationalnews.com",
-      "source_country": "",
-      "language": "English",
-      "observed_at": "2026-12-14",
-      "fetched_at": "2026-12-15T08:01:18+08:00",
-      "source_id": "commodities_news"
-    }
-  ],
+  "events": [],
   "strategies": [
     {
       "id": "momentum",
@@ -4623,7 +4334,7 @@
     "來源擷取成功不等於有當日資料；過期資料不納入當日判斷。"
   ],
   "equity": {
-    "generated_at": "2026-12-15T08:00:01+08:00",
+    "generated_at": "2026-12-15T18:00:01+08:00",
     "observed_at": "2026-12-14",
     "stock_count": 1377,
     "strategies": [
