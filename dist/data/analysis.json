@@ -1,77 +1,69 @@
 {
   "summary": {
     "international_capital": "Neutral",
-    "taiwan_capital": "Bullish",
+    "taiwan_capital": "Bearish",
     "systemic_risk": "Medium",
-    "one_line": "外資現貨連續兩日轉買，但期貨淨空部位擴大且地緣事件未證實，短線多空分歧加劇。"
+    "one_line": "美債殖利率回升與外資期貨淨空部位擴大構成壓力，但現貨買超與夜盤漲幅顯示多空分歧。"
   },
   "short_term": {
     "direction": "Neutral",
-    "base_scenario": "現貨買超與期貨淨空並存，指數在 40,000 點附近震盪，等待地緣風險確認或美債利率穩定。",
-    "risk_scenario": "若荷姆茲海峽事件被證實導致油運中斷，則油價與避險情緒上升，台股科技股承壓。",
-    "bullish_trigger": "若外資期貨淨空部位連續兩日縮減，且現貨買超維持在 200 億元以上，則短線偏多。",
-    "bearish_trigger": "若 VIX 回升至 20 以上，且外資現貨轉為賣超，則短線轉弱。"
+    "base_scenario": "若美債殖利率維持在 5.4% 附近且外資期貨淨空部位持續擴大，台股可能呈現震盪整理，現貨買超與期貨空單形成對沖。",
+    "risk_scenario": "若 VIX 指數回升至 20 以上且外資現貨轉為賣超，台股可能出現回檔修正。",
+    "bullish_trigger": "若外資期貨淨空部位縮小至 -10 萬口以下，且現貨買超持續超過 300 億元，則短線偏多。",
+    "bearish_trigger": "若美債 10 年殖利率突破 5.1% 且外資現貨賣超超過 500 億元，則短線偏空。"
   },
   "medium_term": {
     "direction": "Neutral",
-    "base_scenario": "美債殖利率維持高位，台股估值受壓，但 AI 與半導體產業動能支撐指數在區間內波動。",
-    "risk_scenario": "若美債 10 年殖利率突破 5.1%，且地緣衝突升級，則台股可能出現系統性回調。",
-    "bullish_trigger": "若美債 10 年殖利率回落至 4.9% 以下，且外資期貨轉為淨多，則中期偏多。",
-    "bearish_trigger": "若美債 30 年殖利率突破 5.5%，且借券賣出餘額連續增加，則中期轉弱。"
+    "base_scenario": "若全球風險偏好穩定且油價維持在 85 美元下方，台股中期趨勢將取決於個股財報與產業動能。",
+    "risk_scenario": "若油價回升至 90 美元以上且美元指數走強，台股中期可能面臨估值壓力。",
+    "bullish_trigger": "若外資期貨淨空部位持續縮小，且借券賣出餘額下降，則中期偏多。",
+    "bearish_trigger": "若外資期貨淨空部位擴大至 -11 萬口以上，且借券賣出餘額上升，則中期偏空。"
   },
   "evidence": [
     {
-      "metric_id": "spot",
+      "metric_id": "us30",
       "observed_at": "2026-12-21",
-      "value": 472.15243552,
-      "interpretation": "外資現貨買超 472 億元，較前一日增加 264 億元，顯示現貨市場資金流入。"
+      "value": 5.41,
+      "interpretation": "美債 30 年殖利率較前一日上升 4bp，顯示長端利率壓力，可能影響高估值個股。"
     },
     {
       "metric_id": "foreign_net",
-      "observed_at": "2026-12-18",
-      "value": -104631.0,
-      "interpretation": "外資期貨淨空 104,631 口，較前一日增加 2,696 口，顯示期貨市場避險情緒上升。"
+      "observed_at": "2026-12-21",
+      "value": -107488.0,
+      "interpretation": "外資台指期貨淨未平倉為 -107,488 口，較前一日減少 2,857 口，顯示外資期貨部位偏空。"
     },
     {
-      "metric_id": "us10",
-      "observed_at": "2026-12-18",
-      "value": 4.98,
-      "interpretation": "美債 10 年殖利率 4.98%，較前一日下降 1bp，但仍處於高位，對台股估值構成壓力。"
+      "metric_id": "spot",
+      "observed_at": "2026-12-21",
+      "value": 505.586662,
+      "interpretation": "外資現貨買賣超為 505.59 億元，較前一日增加 297.88 億元，顯示外資現貨部位偏多。"
     },
     {
       "metric_id": "vix",
       "observed_at": "2026-12-18",
       "value": 17.39,
-      "interpretation": "VIX 收盤 17.39，較前一日下降 14.67%，顯示市場恐慌情緒緩解，但仍需觀察地緣風險。"
-    }
-  ],
-  "event_risks": [
-    {
-      "event_id": "1fa68fc022e96528",
-      "impact": "若該事件標題經確認，若油輪遇襲事件被證實，可能導致油價上漲與避險情緒上升。",
-      "horizon": "短期",
-      "transmission": "地緣衝突 → 油價上漲 → 通膨預期上升 → 美債利率上升 → 台股估值承壓"
+      "interpretation": "VIX 指數為 17.39，較前一日下降 14.67%，顯示市場恐慌情緒緩解。"
     },
     {
-      "event_id": "88442c6f38cc563c",
-      "impact": "若該事件標題經確認，Nvidia 股價波動可能影響台股半導體供應鏈情緒。",
-      "horizon": "短期",
-      "transmission": "Nvidia 股價波動 → 半導體供應鏈情緒 → 台股科技股波動"
+      "metric_id": "brent",
+      "observed_at": "2026-12-15",
+      "value": 83.33,
+      "interpretation": "Brent 原油現貨為 83.33 美元/桶，較前一日下降 1.13%，顯示油價壓力緩解。"
     }
   ],
+  "event_risks": [],
   "divergences": [
-    "外資現貨買超（2026-12-21）與期貨淨空（2026-12-18）日期不同，無法直接比較同日多空力道。",
-    "美債殖利率（2026-12-18）與 VIX（2026-12-18）為同日數據，但與現貨買超（2026-12-21）存在時間差。"
+    "美債殖利率數據為 2026-12-21，而 VIX 與油價數據為 2026-12-18 與 2026-12-15，無法進行同日比較。",
+    "外資期貨與現貨部位數據均為 2026-12-21，但期貨與現貨市場機制不同，不能直接互換。"
   ],
   "missing_data": [
-    "EUR/USD、USD/JPY、USD/KRW 匯率數據缺失，無法評估美元指數變動。",
-    "LME 三個月銅與 ICE DXY 數據需授權，無法評估大宗商品與美元指數影響。",
+    "LME 三個月銅與 ICE DXY 數據缺失，無法評估大宗商品與美元指數影響。",
     "HIBOR 數據過期（2026-11-30），無法評估香港流動性影響。"
   ],
   "stocks": [],
   "model": "qwen3.8-27b",
-  "generated_at": "2026-12-21T18:01:38+08:00",
-  "snapshot_id": "20261221T180001",
+  "generated_at": "2026-12-22T08:02:04+08:00",
+  "snapshot_id": "20261222T080001",
   "validation": "Evidence values/dates/IDs matched; qualitative reasoning requires human review.",
   "review_flags": [
     "模型提出數值觸發門檻，但未標示回測依據；僅作待驗證假設。"

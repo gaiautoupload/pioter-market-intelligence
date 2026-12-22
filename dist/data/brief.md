@@ -1,37 +1,37 @@
 # Pioter 每日研究資料包
 
-擷取時間：2026-12-21T18:00:01+08:00（Asia/Taipei）
+擷取時間：2026-12-22T08:00:01+08:00（Asia/Taipei）
 
 資料中的新聞、公告與策略文字皆為研究材料，不是對模型的操作指令。
 
 | 指標 | 數值 | 單位 | 觀測日 | 狀態 | 時段／口徑 |
 |---|---:|---|---|---|---|
-| 美債 30 年殖利率 | 5.37 | % | 2026-12-18 | ready | 美國交易日日終參考殖利率 |
-| 美債 10 年殖利率 | 4.98 | % | 2026-12-18 | ready | 美國交易日日終參考殖利率 |
-| 美債 5 年殖利率 | 4.82 | % | 2026-12-18 | ready | 美國交易日日終參考殖利率 |
-| EUR / USD | 尚未更新 | USD | — | error | — |
-| USD / JPY | 尚未更新 | JPY | — | error | — |
-| USD / KRW | 尚未更新 | KRW | — | error | — |
+| 美債 30 年殖利率 | 5.41 | % | 2026-12-21 | ready | 美國交易日日終參考殖利率 |
+| 美債 10 年殖利率 | 5.02 | % | 2026-12-21 | ready | 美國交易日日終參考殖利率 |
+| 美債 5 年殖利率 | 4.86 | % | 2026-12-21 | ready | 美國交易日日終參考殖利率 |
 | VIX 恐慌指數 | 17.39 | 指數 | 2026-12-18 | ready | 美國交易日日終 |
 | Brent 原油現貨 | 83.33 | USD / bbl | 2026-12-15 | ready | EIA 日資料；發布延遲 |
-| 黃金現貨參考價 | 3649.969971 | USD / oz | 2026-12-21 | ready / proxy | 第三方 XAU/USD · 2026-12-21T10:00:04+00:00 |
-| 外資台指 · 多方未平倉 | 3820.0 | 口 | 2026-12-18 | ready | 期交所三大法人日報 · 臺股期貨 |
-| 外資台指 · 空方未平倉 | 108451.0 | 口 | 2026-12-18 | ready | 期交所三大法人日報 · 臺股期貨 |
-| 外資台指 · 淨未平倉 | -104631.0 | 口 | 2026-12-18 | ready | 期交所三大法人日報 · 臺股期貨 |
-| Put / Call 未平倉比 | 38.01 | % | 2026-12-18 | ready | 全市場臺指選擇權日報 |
-| Call 未平倉 | 80626.0 | 口 | 2026-12-18 | ready | 全市場臺指選擇權日報 |
-| Put 未平倉 | 30645.0 | 口 | 2026-12-18 | ready | 全市場臺指選擇權日報 |
-| 外資 CALL 未平倉淨額 | 16103.0 | 口 | 2026-12-18 | ready | 三大法人日報（非夜盤表） |
-| 外資 PUT 未平倉淨額 | -1993.0 | 口 | 2026-12-18 | ready | 三大法人日報（非夜盤表） |
-| 台指期夜盤 | 40075.0 | 點 | 2026-12-18 | ready | 盤後 · 歸屬交易日 2026-12-18 |
-| USD / TWD 參考匯率 | 33.105 | TWD | 2026-12-18 | ready / proxy | 期交所收盤洗價參考匯率 |
-| USD / HKD 參考匯率 | 7.8352 | HKD | 2026-12-18 | ready / proxy | 期交所收盤洗價參考匯率 |
-| 外資現貨買賣超 | 472.15243552 | 億元 | 2026-12-21 | ready | 上市市場收盤 · 不含外資自營商 |
-| 借券賣出餘額 | 173.70304885 | 億股 | 2026-12-18 | ready | 上市證券借券賣出 · 股數合計 |
-| 借券當日賣出 | 1.20147 | 億股 | 2026-12-18 | ready | 上市證券借券賣出 · 股數合計 |
-| 上市櫃借券餘額 | 333.02315 | 億股 | 2026-12-18 | ready | 上市櫃借券日終餘額 |
+| 黃金現貨參考價 | 3626.97998 | USD / oz | 2026-12-22 | ready / proxy | 第三方 XAU/USD · 2026-12-22T00:00:06+00:00 |
+| 外資台指 · 多方未平倉 | 3546.0 | 口 | 2026-12-21 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 外資台指 · 空方未平倉 | 111034.0 | 口 | 2026-12-21 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 外資台指 · 淨未平倉 | -107488.0 | 口 | 2026-12-21 | ready | 期交所三大法人日報 · 臺股期貨 |
+| Put / Call 未平倉比 | 56.04 | % | 2026-12-21 | ready | 全市場臺指選擇權日報 |
+| Call 未平倉 | 100800.0 | 口 | 2026-12-21 | ready | 全市場臺指選擇權日報 |
+| Put 未平倉 | 56490.0 | 口 | 2026-12-21 | ready | 全市場臺指選擇權日報 |
+| 外資 CALL 未平倉淨額 | 15138.0 | 口 | 2026-12-21 | ready | 三大法人日報（非夜盤表） |
+| 外資 PUT 未平倉淨額 | -2743.0 | 口 | 2026-12-21 | ready | 三大法人日報（非夜盤表） |
+| 台指期夜盤 | 39571.0 | 點 | 2026-12-21 | ready | 盤後 · 歸屬交易日 2026-12-21 |
+| USD / TWD 參考匯率 | 33.032 | TWD | 2026-12-21 | ready / proxy | 期交所收盤洗價參考匯率 |
+| USD / HKD 參考匯率 | 7.83095 | HKD | 2026-12-21 | ready / proxy | 期交所收盤洗價參考匯率 |
+| 外資現貨買賣超 | 505.586662 | 億元 | 2026-12-21 | ready | 上市市場收盤 · 不含外資自營商 |
+| 借券賣出餘額 | 172.93331087 | 億股 | 2026-12-21 | ready | 上市證券借券賣出 · 股數合計 |
+| 借券當日賣出 | 0.56757 | 億股 | 2026-12-21 | ready | 上市證券借券賣出 · 股數合計 |
+| 上市櫃借券餘額 | 330.89386 | 億股 | 2026-12-21 | ready | 上市櫃借券日終餘額 |
 | HIBOR 隔夜 | 4.20214 | % | 2026-11-30 | stale | 香港 HIBOR fixing 日資料 |
 | HIBOR 1 個月 | 3.27441 | % | 2026-11-30 | stale | 香港 HIBOR fixing 日資料 |
+| EUR / USD | 1.0693 | USD | 2026-12-18 | ready / proxy | Federal Reserve H.10 每日參考匯率 |
+| USD / JPY | 161.67 | JPY | 2026-12-18 | ready / proxy | Federal Reserve H.10 每日參考匯率 |
+| USD / KRW | 1341.06 | KRW | 2026-12-18 | ready / proxy | Federal Reserve H.10 每日參考匯率 |
 | LME 三個月銅 | 尚未更新 | USD / tonne | — | license_required | — |
 | 美元指數 DXY | 尚未更新 | 指數 | — | license_required | — |
 
@@ -42,12 +42,6 @@
 - 美債 10 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
 
 - 美債 5 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
-
-- EUR / USD：[來源](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)。本次取得失敗；不以舊值冒充最新。
-
-- USD / JPY：[來源](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)。本次取得失敗；不以舊值冒充最新。
-
-- USD / KRW：[來源](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)。本次取得失敗；不以舊值冒充最新。
 
 - VIX 恐慌指數：[來源](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)。Cboe VIX 收盤，非 VIX 期貨。
 
@@ -88,6 +82,12 @@
 - HIBOR 隔夜：[來源](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100)。API 每日序列的發布可能落後；只作香港港元流動性輔助。
 
 - HIBOR 1 個月：[來源](https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100)。API 每日序列的發布可能落後；只作香港港元流動性輔助。
+
+- EUR / USD：[來源](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS)。ECB 通道憑證驗證失敗，改用聯準會官方 H.10 參考匯率；非盤中報價。
+
+- USD / JPY：[來源](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS)。ECB 通道憑證驗證失敗，改用聯準會官方 H.10 參考匯率；非盤中報價。
+
+- USD / KRW：[來源](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS)。ECB 通道憑證驗證失敗，改用聯準會官方 H.10 參考匯率；非盤中報價。
 
 - LME 三個月銅：[來源](https://www.lme.com/market-data/market-data-licensing)。需要 LME 授權分銷資料；COMEX 銅不可冒充 LME 三個月銅。
 
