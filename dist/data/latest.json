@@ -1,466 +1,81 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-23T08:00:01+08:00",
+  "generated_at": "2026-12-23T18:00:01+08:00",
   "timezone": "Asia/Taipei",
   "mode": "verified_snapshot",
-  "snapshot_id": "20261223T080001",
+  "snapshot_id": "20261223T180001",
   "metrics": [
     {
       "id": "us30",
       "label": "美債 30 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": 5.41,
-      "observed_at": "2026-12-22",
-      "session": "美國交易日日終參考殖利率",
+      "value": null,
+      "observed_at": null,
+      "fetched_at": "2026-12-23T18:00:01+08:00",
+      "session": null,
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
-      "status": "ready",
+      "status": "error",
       "quality": "direct",
-      "age_days": 1,
-      "max_age_days": 4,
-      "delta": 0.0,
-      "change_kind": "bp",
-      "previous_date": "2026-12-21",
-      "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
-      "history": [
-        {
-          "date": "2026-11-09",
-          "value": 5.26
-        },
-        {
-          "date": "2026-11-10",
-          "value": 5.35
-        },
-        {
-          "date": "2026-11-12",
-          "value": 5.43
-        },
-        {
-          "date": "2026-11-13",
-          "value": 5.47
-        },
-        {
-          "date": "2026-11-16",
-          "value": 5.46
-        },
-        {
-          "date": "2026-11-17",
-          "value": 5.46
-        },
-        {
-          "date": "2026-11-18",
-          "value": 5.41
-        },
-        {
-          "date": "2026-11-19",
-          "value": 5.4
-        },
-        {
-          "date": "2026-11-20",
-          "value": 5.31
-        },
-        {
-          "date": "2026-11-23",
-          "value": 5.29
-        },
-        {
-          "date": "2026-11-24",
-          "value": 5.3
-        },
-        {
-          "date": "2026-11-25",
-          "value": 5.24
-        },
-        {
-          "date": "2026-11-27",
-          "value": 5.33
-        },
-        {
-          "date": "2026-11-30",
-          "value": 5.31
-        },
-        {
-          "date": "2026-12-01",
-          "value": 5.41
-        },
-        {
-          "date": "2026-12-02",
-          "value": 5.42
-        },
-        {
-          "date": "2026-12-03",
-          "value": 5.42
-        },
-        {
-          "date": "2026-12-04",
-          "value": 5.37
-        },
-        {
-          "date": "2026-12-07",
-          "value": 5.37
-        },
-        {
-          "date": "2026-12-08",
-          "value": 5.38
-        },
-        {
-          "date": "2026-12-09",
-          "value": 5.31
-        },
-        {
-          "date": "2026-12-10",
-          "value": 5.3
-        },
-        {
-          "date": "2026-12-11",
-          "value": 5.26
-        },
-        {
-          "date": "2026-12-14",
-          "value": 5.24
-        },
-        {
-          "date": "2026-12-15",
-          "value": 5.24
-        },
-        {
-          "date": "2026-12-16",
-          "value": 5.3
-        },
-        {
-          "date": "2026-12-17",
-          "value": 5.38
-        },
-        {
-          "date": "2026-12-18",
-          "value": 5.37
-        },
-        {
-          "date": "2026-12-21",
-          "value": 5.41
-        },
-        {
-          "date": "2026-12-22",
-          "value": 5.41
-        }
-      ],
-      "details": {},
-      "raw_sha256": "4b66f0cd7c650b42cf6ca581080ed148f1a11d19a9d74da442416ef444457eaf"
+      "delta": null,
+      "history": [],
+      "note": "本次取得失敗；不以舊值冒充最新。"
     },
     {
       "id": "us10",
       "label": "美債 10 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": 5.02,
-      "observed_at": "2026-12-22",
-      "session": "美國交易日日終參考殖利率",
+      "value": null,
+      "observed_at": null,
+      "fetched_at": "2026-12-23T18:00:01+08:00",
+      "session": null,
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
-      "status": "ready",
+      "status": "error",
       "quality": "direct",
-      "age_days": 1,
-      "max_age_days": 4,
-      "delta": 0.0,
-      "change_kind": "bp",
-      "previous_date": "2026-12-21",
-      "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
-      "history": [
-        {
-          "date": "2026-11-09",
-          "value": 4.88
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.98
-        },
-        {
-          "date": "2026-11-12",
-          "value": 5.1
-        },
-        {
-          "date": "2026-11-13",
-          "value": 5.15
-        },
-        {
-          "date": "2026-11-16",
-          "value": 5.12
-        },
-        {
-          "date": "2026-11-17",
-          "value": 5.1
-        },
-        {
-          "date": "2026-11-18",
-          "value": 5.07
-        },
-        {
-          "date": "2026-11-19",
-          "value": 5.04
-        },
-        {
-          "date": "2026-11-20",
-          "value": 4.92
-        },
-        {
-          "date": "2026-11-23",
-          "value": 4.92
-        },
-        {
-          "date": "2026-11-24",
-          "value": 4.91
-        },
-        {
-          "date": "2026-11-25",
-          "value": 4.85
-        },
-        {
-          "date": "2026-11-27",
-          "value": 4.94
-        },
-        {
-          "date": "2026-11-30",
-          "value": 4.93
-        },
-        {
-          "date": "2026-12-01",
-          "value": 5.06
-        },
-        {
-          "date": "2026-12-02",
-          "value": 5.07
-        },
-        {
-          "date": "2026-12-03",
-          "value": 5.08
-        },
-        {
-          "date": "2026-12-04",
-          "value": 5.01
-        },
-        {
-          "date": "2026-12-07",
-          "value": 5.01
-        },
-        {
-          "date": "2026-12-08",
-          "value": 5.01
-        },
-        {
-          "date": "2026-12-09",
-          "value": 4.92
-        },
-        {
-          "date": "2026-12-10",
-          "value": 4.93
-        },
-        {
-          "date": "2026-12-11",
-          "value": 4.88
-        },
-        {
-          "date": "2026-12-14",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-15",
-          "value": 4.84
-        },
-        {
-          "date": "2026-12-16",
-          "value": 4.9
-        },
-        {
-          "date": "2026-12-17",
-          "value": 4.99
-        },
-        {
-          "date": "2026-12-18",
-          "value": 4.98
-        },
-        {
-          "date": "2026-12-21",
-          "value": 5.02
-        },
-        {
-          "date": "2026-12-22",
-          "value": 5.02
-        }
-      ],
-      "details": {},
-      "raw_sha256": "4b66f0cd7c650b42cf6ca581080ed148f1a11d19a9d74da442416ef444457eaf"
+      "delta": null,
+      "history": [],
+      "note": "本次取得失敗；不以舊值冒充最新。"
     },
     {
       "id": "us5",
       "label": "美債 5 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": 4.86,
-      "observed_at": "2026-12-22",
-      "session": "美國交易日日終參考殖利率",
+      "value": null,
+      "observed_at": null,
+      "fetched_at": "2026-12-23T18:00:01+08:00",
+      "session": null,
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
-      "status": "ready",
+      "status": "error",
       "quality": "direct",
-      "age_days": 1,
-      "max_age_days": 4,
-      "delta": 0.0,
-      "change_kind": "bp",
-      "previous_date": "2026-12-21",
-      "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
-      "history": [
-        {
-          "date": "2026-11-09",
-          "value": 4.67
-        },
-        {
-          "date": "2026-11-10",
-          "value": 4.81
-        },
-        {
-          "date": "2026-11-12",
-          "value": 4.95
-        },
-        {
-          "date": "2026-11-13",
-          "value": 4.98
-        },
-        {
-          "date": "2026-11-16",
-          "value": 4.93
-        },
-        {
-          "date": "2026-11-17",
-          "value": 4.9
-        },
-        {
-          "date": "2026-11-18",
-          "value": 4.89
-        },
-        {
-          "date": "2026-11-19",
-          "value": 4.86
-        },
-        {
-          "date": "2026-11-20",
-          "value": 4.71
-        },
-        {
-          "date": "2026-11-23",
-          "value": 4.74
-        },
-        {
-          "date": "2026-11-24",
-          "value": 4.69
-        },
-        {
-          "date": "2026-11-25",
-          "value": 4.65
-        },
-        {
-          "date": "2026-11-27",
-          "value": 4.74
-        },
-        {
-          "date": "2026-11-30",
-          "value": 4.76
-        },
-        {
-          "date": "2026-12-01",
-          "value": 4.89
-        },
-        {
-          "date": "2026-12-02",
-          "value": 4.91
-        },
-        {
-          "date": "2026-12-03",
-          "value": 4.92
-        },
-        {
-          "date": "2026-12-04",
-          "value": 4.85
-        },
-        {
-          "date": "2026-12-07",
-          "value": 4.84
-        },
-        {
-          "date": "2026-12-08",
-          "value": 4.85
-        },
-        {
-          "date": "2026-12-09",
-          "value": 4.78
-        },
-        {
-          "date": "2026-12-10",
-          "value": 4.78
-        },
-        {
-          "date": "2026-12-11",
-          "value": 4.73
-        },
-        {
-          "date": "2026-12-14",
-          "value": 4.7
-        },
-        {
-          "date": "2026-12-15",
-          "value": 4.66
-        },
-        {
-          "date": "2026-12-16",
-          "value": 4.73
-        },
-        {
-          "date": "2026-12-17",
-          "value": 4.82
-        },
-        {
-          "date": "2026-12-18",
-          "value": 4.82
-        },
-        {
-          "date": "2026-12-21",
-          "value": 4.86
-        },
-        {
-          "date": "2026-12-22",
-          "value": 4.86
-        }
-      ],
-      "details": {},
-      "raw_sha256": "4b66f0cd7c650b42cf6ca581080ed148f1a11d19a9d74da442416ef444457eaf"
+      "delta": null,
+      "history": [],
+      "note": "本次取得失敗；不以舊值冒充最新。"
     },
     {
       "id": "vix",
       "label": "VIX 恐慌指數",
       "group": "global",
       "unit": "指數",
-      "value": 17.0,
-      "observed_at": "2026-12-21",
+      "value": 17.35,
+      "observed_at": "2026-12-22",
       "session": "美國交易日日終",
       "source_id": "vix",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:01+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 1,
       "max_age_days": 4,
-      "delta": -2.2426682001150167,
+      "delta": 2.0588235294117796,
       "change_kind": "percent",
-      "previous_date": "2026-12-18",
+      "previous_date": "2026-12-21",
       "note": "Cboe VIX 收盤，非 VIX 期貨。",
       "history": [
-        {
-          "date": "2026-11-10",
-          "value": 19.46
-        },
         {
           "date": "2026-11-11",
           "value": 17.49
@@ -576,10 +191,14 @@
         {
           "date": "2026-12-21",
           "value": 17.0
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.35
         }
       ],
       "details": {},
-      "raw_sha256": "22b5c71763c0b6041999d890933e04fa9b3765d39f158c2f6a7bcf3ade7d47ad"
+      "raw_sha256": "eee6753fa0f8f8d9e3263b55ac61e1a9eacc149b01f64a06e77d9e72a401462c"
     },
     {
       "id": "brent",
@@ -591,7 +210,7 @@
       "session": "EIA 日資料；發布延遲",
       "source_id": "brent",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
       "age_days": 8,
@@ -730,17 +349,17 @@
       "label": "黃金現貨參考價",
       "group": "global",
       "unit": "USD / oz",
-      "value": 3607.320068,
+      "value": 3604.350098,
       "observed_at": "2026-12-23",
-      "session": "第三方 XAU/USD · 2026-12-22T23:59:37+00:00",
+      "session": "第三方 XAU/USD · 2026-12-23T09:59:38+00:00",
       "source_id": "goldapi",
       "source_url": "https://api.gold-api.com/price/XAU",
-      "fetched_at": "2026-12-23T08:00:06+08:00",
+      "fetched_at": "2026-12-23T18:00:07+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 0,
       "max_age_days": 2,
-      "delta": 0.5283739768205953,
+      "delta": 0.44560720003568033,
       "change_kind": "percent",
       "previous_date": "2026-12-22",
       "note": "Gold API 免費第三方報價，非 LBMA 定盤價；上游來源未逐筆公開，需與券商報價覆核。日變化是本系統每日取樣差，不是交易所官方收盤漲跌。",
@@ -863,16 +482,16 @@
         },
         {
           "date": "2026-12-23",
-          "value": 3607.320068
+          "value": 3604.350098
         }
       ],
       "details": {
-        "source_timestamp": "2026-12-22T23:59:37+00:00",
+        "source_timestamp": "2026-12-23T09:59:38+00:00",
         "provider": "gold-api.com",
         "terms_url": "https://gold-api.com/terms",
         "quote_kind": "third_party_indicative_spot"
       },
-      "raw_sha256": "e1f0feb2ed0bd7d2e480d26796887c0abe89f390d8bd62dda24c6a99fc6ab3b9"
+      "raw_sha256": "a70aedada22afb1eec0fb513eff0eb764d701572f7cdead3a7657d501da5c028"
     },
     {
       "id": "foreign_long",
@@ -884,7 +503,7 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1000,7 +619,7 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1116,7 +735,7 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1232,7 +851,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1376,7 +995,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1520,7 +1139,7 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1664,7 +1283,7 @@
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1749,7 +1368,7 @@
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1834,7 +1453,7 @@
       "session": "盤後 · 歸屬交易日 2026-12-22",
       "source_id": "night",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -1867,7 +1486,7 @@
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 1,
@@ -2011,7 +1630,7 @@
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 1,
@@ -2150,25 +1769,21 @@
       "label": "外資現貨買賣超",
       "group": "taiwan",
       "unit": "億元",
-      "value": -158.10879436,
-      "observed_at": "2026-12-22",
+      "value": 103.8953807,
+      "observed_at": "2026-12-23",
       "session": "上市市場收盤 · 不含外資自營商",
       "source_id": "spot",
       "source_url": "https://www.twse.com.tw/fund/BFI82U?response=json",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 1,
+      "age_days": 0,
       "max_age_days": 4,
-      "delta": -663.69545636,
+      "delta": 262.00417505999997,
       "change_kind": "absolute",
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-22",
       "note": "單日淨買賣金額（億元），僅上市市場；不等同上市櫃合計。",
       "history": [
-        {
-          "date": "2026-11-11",
-          "value": -7.66443336
-        },
         {
           "date": "2026-11-12",
           "value": -6.84503883
@@ -2284,10 +1899,14 @@
         {
           "date": "2026-12-22",
           "value": -158.10879436
+        },
+        {
+          "date": "2026-12-23",
+          "value": 103.8953807
         }
       ],
       "details": {},
-      "raw_sha256": "e7816bdc748c22509261b459a34205f2c0246838908e194ea138ec1f829c425b"
+      "raw_sha256": "04e402109d43f7dc71740e4b2491b0e8fbeea0c3bb9ab52966fbfc45214e2ddb"
     },
     {
       "id": "lending_balance",
@@ -2299,7 +1918,7 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2499,7 +2118,7 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2699,7 +2318,7 @@
       "session": "上市櫃借券日終餘額",
       "source_id": "borrowing",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT72U?response=json",
-      "fetched_at": "2026-12-23T08:00:03+08:00",
+      "fetched_at": "2026-12-23T18:00:04+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
@@ -2921,7 +2540,7 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:03+08:00",
       "status": "stale",
       "quality": "direct",
       "age_days": 23,
@@ -3065,7 +2684,7 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-23T08:00:02+08:00",
+      "fetched_at": "2026-12-23T18:00:03+08:00",
       "status": "stale",
       "quality": "direct",
       "age_days": 23,
@@ -3209,7 +2828,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-23T08:00:01+08:00",
+      "fetched_at": "2026-12-23T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
       "age_days": 5,
@@ -3352,7 +2971,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-23T08:00:01+08:00",
+      "fetched_at": "2026-12-23T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
       "age_days": 5,
@@ -3495,7 +3114,7 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-23T08:00:01+08:00",
+      "fetched_at": "2026-12-23T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
       "age_days": 5,
@@ -3635,7 +3254,7 @@
       "unit": "USD / tonne",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-23T08:00:01+08:00",
+      "fetched_at": "2026-12-23T18:00:01+08:00",
       "session": null,
       "source_id": "copper",
       "source_url": "https://www.lme.com/market-data/market-data-licensing",
@@ -3652,7 +3271,7 @@
       "unit": "指數",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-23T08:00:01+08:00",
+      "fetched_at": "2026-12-23T18:00:01+08:00",
       "session": null,
       "source_id": "dxy",
       "source_url": "https://www.ice.com/fixed-income-data-services/index-solutions/currency-indices",
@@ -3670,10 +3289,10 @@
       "coverage": "5Y / 10Y / 30Y 殖利率",
       "channel": "XML",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "status": "ready",
-      "error": null,
-      "sha256": "4b66f0cd7c650b42cf6ca581080ed148f1a11d19a9d74da442416ef444457eaf",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "status": "error",
+      "error": "URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
+      "sha256": null,
+      "fetched_at": "2026-12-23T18:00:01+08:00"
     },
     {
       "id": "ecb",
@@ -3684,7 +3303,7 @@
       "status": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
       "sha256": null,
-      "fetched_at": "2026-12-23T08:00:01+08:00"
+      "fetched_at": "2026-12-23T18:00:01+08:00"
     },
     {
       "id": "vix",
@@ -3694,8 +3313,8 @@
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "status": "ready",
       "error": null,
-      "sha256": "22b5c71763c0b6041999d890933e04fa9b3765d39f158c2f6a7bcf3ade7d47ad",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "sha256": "eee6753fa0f8f8d9e3263b55ac61e1a9eacc149b01f64a06e77d9e72a401462c",
+      "fetched_at": "2026-12-23T18:00:01+08:00"
     },
     {
       "id": "brent",
@@ -3706,7 +3325,7 @@
       "status": "stale",
       "error": null,
       "sha256": "b16b23733576dc65c71df36efd207561e9fdab89d0a0041780a59be987b4ba66",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "goldapi",
@@ -3716,8 +3335,8 @@
       "url": "https://api.gold-api.com/price/XAU",
       "status": "ready",
       "error": null,
-      "sha256": "e1f0feb2ed0bd7d2e480d26796887c0abe89f390d8bd62dda24c6a99fc6ab3b9",
-      "fetched_at": "2026-12-23T08:00:06+08:00"
+      "sha256": "a70aedada22afb1eec0fb513eff0eb764d701572f7cdead3a7657d501da5c028",
+      "fetched_at": "2026-12-23T18:00:07+08:00"
     },
     {
       "id": "foreign",
@@ -3728,7 +3347,7 @@
       "status": "ready",
       "error": null,
       "sha256": "1474174c977eaac8e3228e2bf833df1609d8864fa8a9cfcecfcf1f5dfeec1fc4",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "pcr",
@@ -3739,7 +3358,7 @@
       "status": "ready",
       "error": null,
       "sha256": "851027c41ab5e6da7c9da07cc0147cfb0f8f5e4c9be2490ee500b89e4a075d7e",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "calls",
@@ -3750,7 +3369,7 @@
       "status": "ready",
       "error": null,
       "sha256": "19dd4e3bd9eefd4a976e97bdab049243ff153c12de716dd43d43a630c6943c83",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "night",
@@ -3761,7 +3380,7 @@
       "status": "ready",
       "error": null,
       "sha256": "ef4bc10405f98af2e8d8eced838fc84d08e8fe43c2c4c4ad685bd721590c57df",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "fx",
@@ -3772,7 +3391,7 @@
       "status": "ready",
       "error": null,
       "sha256": "374ba50a50511cd4b09249322a816d3dee7995a1ce60d01d444232ca7d2c8a20",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "spot",
@@ -3782,8 +3401,8 @@
       "url": "https://www.twse.com.tw/fund/BFI82U?response=json",
       "status": "ready",
       "error": null,
-      "sha256": "e7816bdc748c22509261b459a34205f2c0246838908e194ea138ec1f829c425b",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "sha256": "04e402109d43f7dc71740e4b2491b0e8fbeea0c3bb9ab52966fbfc45214e2ddb",
+      "fetched_at": "2026-12-23T18:00:02+08:00"
     },
     {
       "id": "lending",
@@ -3794,7 +3413,7 @@
       "status": "ready",
       "error": null,
       "sha256": "a392844c6b7c0b4a8bba7d68f721e67c0a5aa4036d240174962af2dc1968f772",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:03+08:00"
     },
     {
       "id": "borrowing",
@@ -3805,7 +3424,7 @@
       "status": "ready",
       "error": null,
       "sha256": "11f90541dc22003f4fd5f516ca989c0a728f44ad2d84aef170a03b65f2f0652e",
-      "fetched_at": "2026-12-23T08:00:03+08:00"
+      "fetched_at": "2026-12-23T18:00:04+08:00"
     },
     {
       "id": "hibor",
@@ -3816,7 +3435,7 @@
       "status": "stale",
       "error": null,
       "sha256": "fa9d362df47583566f82968a41f8fd6511b79de37452ddeb40202102696cf7ee",
-      "fetched_at": "2026-12-23T08:00:02+08:00"
+      "fetched_at": "2026-12-23T18:00:03+08:00"
     },
     {
       "id": "fedfx",
@@ -3826,7 +3445,7 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
       "status": "stale",
       "sha256": "02bd4a70373952d896f1ca7672e1afed33dd5f0f6de0deaa89d683b4a31fcc9a",
-      "fetched_at": "2026-12-23T08:01:08+08:00"
+      "fetched_at": "2026-12-23T18:01:13+08:00"
     },
     {
       "id": "copper",
@@ -3850,11 +3469,11 @@
       "coverage": "戰爭、制裁、關稅、選舉與央行事件",
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20conflict%20OR%20sanctions%20OR%20tariff%20OR%20election%20OR%20central%20bank)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "rows": 0,
-      "sha256": null,
-      "fetched_at": "2026-12-23T08:00:01+08:00"
+      "status": "ready",
+      "error": null,
+      "rows": 12,
+      "sha256": "884088c2e379947437b9f4305deb67e1cd094b154eb548b1e44df3c6526ebf8a",
+      "fetched_at": "2026-12-23T18:00:26+08:00"
     },
     {
       "id": "commodities_news",
@@ -3866,10 +3485,155 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "rows": 0,
       "sha256": null,
-      "fetched_at": "2026-12-23T08:00:01+08:00"
+      "fetched_at": "2026-12-23T18:00:01+08:00"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "2742fb1d37f50680",
+      "category": "政經與衝突",
+      "title": "À ses côtés à Marseille , Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann | LCP",
+      "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+      "domain": "lcp.fr",
+      "source_country": "France",
+      "language": "French",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "70a02040bf03d3c3",
+      "category": "政經與衝突",
+      "title": "Operao contra PCC mira braço direito de Marcola e lavagem de dinheiro em SP",
+      "url": "https://istoe.com.br/operacao-pegasus-pcc-braco-direito-marcola-sao-paulo",
+      "domain": "istoe.com.br",
+      "source_country": "Brazil",
+      "language": "Portuguese",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "8f34991e321baa07",
+      "category": "政經與衝突",
+      "title": "حقیقی زندگی کی سنڈریلا : ایک غریب لڑکی سویڈن کی شہزادی کیسے بنی ؟",
+      "url": "https://www.bbc.com/urdu/articles/cq2e8evmg7dyo",
+      "domain": "bbc.com",
+      "source_country": "United Kingdom",
+      "language": "Urdu",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "e418e4909682da5a",
+      "category": "政經與衝突",
+      "title": "İsrailin Gazze Şeridindeki Soykırım Savaşında Can Kaybı 74 Bin 956 ya Yükseldi",
+      "url": "https://sana.sy/tr/middle-east/2341108/",
+      "domain": "sana.sy",
+      "source_country": "Syria",
+      "language": "Turkish",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "822f0d936de66419",
+      "category": "政經與衝突",
+      "title": "意甲主席 ： 大会氛围平和成熟 ， 2027年将有许多新举措",
+      "url": "https://www.163.com/dy/article/LEQ1HCA50549BAP0.html",
+      "domain": "163.com",
+      "source_country": "China",
+      "language": "Chinese",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "d52ae0aa2cffa86a",
+      "category": "政經與衝突",
+      "title": "Два человека сгорели при пожаре в доме в Ульяновской области",
+      "url": "https://www.vesti.ru/ns/dva-cheloveka-sgoreli-pri-pozhare-v-dome-v-ulyanovskoj-oblasti",
+      "domain": "vesti.ru",
+      "source_country": "Russia",
+      "language": "Russian",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "bf878f36738c3185",
+      "category": "政經與衝突",
+      "title": "La Armada entrega en Caravaca más de 5 . 000 kilos de alimentos para Cáritas",
+      "url": "https://www.laverdad.es/murcia/caravaca/armada-entrega-5000-kilos-alimentos-caritas-20261222160917-nt.html",
+      "domain": "laverdad.es",
+      "source_country": "Spain",
+      "language": "Spanish",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "2143acb4c85fb199",
+      "category": "政經與衝突",
+      "title": "Labour Department J & K hosts 2 - Day Training of Trainers Programme on New Labour Codes",
+      "url": "https://scoopnews.in/labour-department-j-k-hosts-2-day-training-trainers-programme-new-labour-codes/",
+      "domain": "scoopnews.in",
+      "source_country": "India",
+      "language": "English",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "b1b9fe6cdbfb486e",
+      "category": "政經與衝突",
+      "title": "US December consumer confidence 92 . 2 vs 102 . 0 expected",
+      "url": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+      "domain": "investinglive.com",
+      "source_country": "",
+      "language": "English",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "c1919a9d33d83a4f",
+      "category": "政經與衝突",
+      "title": "Will Shonbrun : NSPM - 7 – Trump Poison Pill - Sonoma Valley Sun",
+      "url": "https://sonomasun.com/2026/12/22/will-shonbrun-nspm-7-trumps-poison-pill/",
+      "domain": "sonomasun.com",
+      "source_country": "United States",
+      "language": "English",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "7e2846a6b0e9ed0f",
+      "category": "政經與衝突",
+      "title": "Nuevo retraso en la firma del convenio de las residencias de Gipuzkoa : los sindicatos denuncian el bloqueo de la patronal",
+      "url": "https://www.diariovasco.com/gipuzkoa/nuevo-retraso-firma-convenio-residencias-gipuzkoa-sindicatos-20261222184351-nt.html",
+      "domain": "diariovasco.com",
+      "source_country": "Spain",
+      "language": "Spanish",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    },
+    {
+      "id": "1dfa81d11112ce84",
+      "category": "政經與衝突",
+      "title": "Chris Hemsworth New Action Thriller Officially Gets Prime Video Release Date With First Look",
+      "url": "https://collider.com/chris-hemsworth-action-thriller-subversion-first-look/",
+      "domain": "collider.com",
+      "source_country": "United States",
+      "language": "English",
+      "observed_at": "2026-12-22",
+      "fetched_at": "2026-12-23T18:00:26+08:00",
+      "source_id": "geopolitics"
+    }
+  ],
   "strategies": [
     {
       "id": "momentum",
@@ -4454,7 +4218,7 @@
     "來源擷取成功不等於有當日資料；過期資料不納入當日判斷。"
   ],
   "equity": {
-    "generated_at": "2026-12-23T08:00:01+08:00",
+    "generated_at": "2026-12-23T18:00:01+08:00",
     "observed_at": "2026-12-22",
     "stock_count": 1378,
     "strategies": [
