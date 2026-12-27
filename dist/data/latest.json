@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-26T18:00:01+08:00",
+  "generated_at": "2026-12-27T18:00:01+08:00",
   "timezone": "Asia/Taipei",
   "mode": "verified_snapshot",
-  "snapshot_id": "20261226T180001",
+  "snapshot_id": "20261227T180001",
   "metrics": [
     {
       "id": "us30",
@@ -15,10 +15,10 @@
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-26T18:00:03+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 0.9999999999999787,
       "change_kind": "bp",
@@ -159,10 +159,10 @@
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-26T18:00:03+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 0.9999999999999787,
       "change_kind": "bp",
@@ -303,10 +303,10 @@
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-26T18:00:03+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -0.9999999999999787,
       "change_kind": "bp",
@@ -447,10 +447,10 @@
       "session": "美國交易日日終",
       "source_id": "vix",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -5.484693877551017,
       "change_kind": "percent",
@@ -591,10 +591,10 @@
       "session": "EIA 日資料；發布延遲",
       "source_id": "brent",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 4,
+      "age_days": 5,
       "max_age_days": 7,
       "delta": 1.1303119226171,
       "change_kind": "percent",
@@ -731,24 +731,20 @@
       "group": "global",
       "unit": "USD / oz",
       "value": 3636.98999,
-      "observed_at": "2026-12-26",
-      "session": "第三方 XAU/USD · 2026-12-26T09:59:44+00:00",
+      "observed_at": "2026-12-27",
+      "session": "第三方 XAU/USD · 2026-12-27T09:59:46+00:00",
       "source_id": "goldapi",
       "source_url": "https://api.gold-api.com/price/XAU",
-      "fetched_at": "2026-12-26T18:00:08+08:00",
+      "fetched_at": "2026-12-27T18:00:05+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 0,
       "max_age_days": 2,
       "delta": 0.0,
       "change_kind": "percent",
-      "previous_date": "2026-12-25",
+      "previous_date": "2026-12-26",
       "note": "Gold API 免費第三方報價，非 LBMA 定盤價；上游來源未逐筆公開，需與券商報價覆核。日變化是本系統每日取樣差，不是交易所官方收盤漲跌。",
       "history": [
-        {
-          "date": "2026-11-27",
-          "value": 3678.100098
-        },
         {
           "date": "2026-11-28",
           "value": 3650.0
@@ -864,15 +860,19 @@
         {
           "date": "2026-12-26",
           "value": 3636.98999
+        },
+        {
+          "date": "2026-12-27",
+          "value": 3636.98999
         }
       ],
       "details": {
-        "source_timestamp": "2026-12-26T09:59:44+00:00",
+        "source_timestamp": "2026-12-27T09:59:46+00:00",
         "provider": "gold-api.com",
         "terms_url": "https://gold-api.com/terms",
         "quote_kind": "third_party_indicative_spot"
       },
-      "raw_sha256": "18ddf95b3f97b20f659307d41163c8b4be4713384d0f38974351beac094d56e7"
+      "raw_sha256": "2ca3a236c4e86e765e4c0e0bc40d9248c7bbe18ed495a36ef4c56c8caa4f8b7b"
     },
     {
       "id": "foreign_long",
@@ -884,10 +884,10 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -308.0,
       "change_kind": "absolute",
@@ -1008,10 +1008,10 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 573.0,
       "change_kind": "absolute",
@@ -1132,10 +1132,10 @@
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -881.0,
       "change_kind": "absolute",
@@ -1256,10 +1256,10 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 14.490000000000002,
       "change_kind": "absolute",
@@ -1400,10 +1400,10 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 23670.0,
       "change_kind": "absolute",
@@ -1544,10 +1544,10 @@
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 24703.0,
       "change_kind": "absolute",
@@ -1688,10 +1688,10 @@
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -251.0,
       "change_kind": "absolute",
@@ -1781,10 +1781,10 @@
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 1.0,
       "change_kind": "absolute",
@@ -1874,10 +1874,10 @@
       "session": "盤後 · 歸屬交易日 2026-12-24",
       "source_id": "night",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 2.14,
       "change_kind": "percent",
@@ -1907,10 +1907,10 @@
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -0.16014019821125602,
       "change_kind": "percent",
@@ -2051,10 +2051,10 @@
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -0.003827751196172624,
       "change_kind": "percent",
@@ -2195,10 +2195,10 @@
       "session": "上市市場收盤 · 不含外資自營商",
       "source_id": "spot",
       "source_url": "https://www.twse.com.tw/fund/BFI82U?response=json",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 148.623663,
       "change_kind": "absolute",
@@ -2339,10 +2339,10 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -0.5467431899999724,
       "change_kind": "absolute",
@@ -2539,10 +2539,10 @@
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-26T18:00:02+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": -0.34184000000000003,
       "change_kind": "absolute",
@@ -2739,10 +2739,10 @@
       "session": "上市櫃借券日終餘額",
       "source_id": "borrowing",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT72U?response=json",
-      "fetched_at": "2026-12-26T18:00:03+08:00",
+      "fetched_at": "2026-12-27T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 4,
       "delta": 1.0547599999999875,
       "change_kind": "absolute",
@@ -2961,10 +2961,10 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-26T18:00:03+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
-      "age_days": 26,
+      "age_days": 27,
       "max_age_days": 4,
       "delta": 38.035,
       "change_kind": "bp",
@@ -3105,10 +3105,10 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-26T18:00:03+08:00",
+      "fetched_at": "2026-12-27T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
-      "age_days": 26,
+      "age_days": 27,
       "max_age_days": 4,
       "delta": 14.22699999999999,
       "change_kind": "bp",
@@ -3249,10 +3249,10 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-26T18:00:01+08:00",
+      "fetched_at": "2026-12-27T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
-      "age_days": 8,
+      "age_days": 9,
       "max_age_days": 4,
       "delta": -0.18668906935499496,
       "change_kind": "percent",
@@ -3392,10 +3392,10 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-26T18:00:01+08:00",
+      "fetched_at": "2026-12-27T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
-      "age_days": 8,
+      "age_days": 9,
       "max_age_days": 4,
       "delta": 0.0185597624350331,
       "change_kind": "percent",
@@ -3535,10 +3535,10 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-26T18:00:01+08:00",
+      "fetched_at": "2026-12-27T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
-      "age_days": 8,
+      "age_days": 9,
       "max_age_days": 4,
       "delta": -0.19498690164325705,
       "change_kind": "percent",
@@ -3675,7 +3675,7 @@
       "unit": "USD / tonne",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-26T18:00:01+08:00",
+      "fetched_at": "2026-12-27T18:00:01+08:00",
       "session": null,
       "source_id": "copper",
       "source_url": "https://www.lme.com/market-data/market-data-licensing",
@@ -3692,7 +3692,7 @@
       "unit": "指數",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-26T18:00:01+08:00",
+      "fetched_at": "2026-12-27T18:00:01+08:00",
       "session": null,
       "source_id": "dxy",
       "source_url": "https://www.ice.com/fixed-income-data-services/index-solutions/currency-indices",
@@ -3713,7 +3713,7 @@
       "status": "ready",
       "error": null,
       "sha256": "30bfdcd34953656835b0cf72fbd16035722f52b12dda36d2c40851dd8d3c0815",
-      "fetched_at": "2026-12-26T18:00:03+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "ecb",
@@ -3724,7 +3724,7 @@
       "status": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
       "sha256": null,
-      "fetched_at": "2026-12-26T18:00:01+08:00"
+      "fetched_at": "2026-12-27T18:00:01+08:00"
     },
     {
       "id": "vix",
@@ -3735,7 +3735,7 @@
       "status": "ready",
       "error": null,
       "sha256": "2613ceff9a2d3158d7a2ef0eb60f8202ae67e410cad627e13de19005b4d42354",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "brent",
@@ -3746,7 +3746,7 @@
       "status": "ready",
       "error": null,
       "sha256": "a56b706ca276adbeb2203cbe712d4d02fb69c78c33bb1300b2194c6b4091ca39",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "goldapi",
@@ -3756,8 +3756,8 @@
       "url": "https://api.gold-api.com/price/XAU",
       "status": "ready",
       "error": null,
-      "sha256": "18ddf95b3f97b20f659307d41163c8b4be4713384d0f38974351beac094d56e7",
-      "fetched_at": "2026-12-26T18:00:08+08:00"
+      "sha256": "2ca3a236c4e86e765e4c0e0bc40d9248c7bbe18ed495a36ef4c56c8caa4f8b7b",
+      "fetched_at": "2026-12-27T18:00:05+08:00"
     },
     {
       "id": "foreign",
@@ -3768,7 +3768,7 @@
       "status": "ready",
       "error": null,
       "sha256": "8ea81ba731f32c248f2e905ee556953726c9d664d63f859fd038e303370f10c5",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "pcr",
@@ -3779,7 +3779,7 @@
       "status": "ready",
       "error": null,
       "sha256": "841fe45792e26ae12e0971d6cc62e557d2ad0b741610cbed833d6b9a4daaadf0",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "calls",
@@ -3790,7 +3790,7 @@
       "status": "ready",
       "error": null,
       "sha256": "f4bc9aef8004230fd13f5af5cd02424487e077e91b8b2eb9434ef86911d10984",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "night",
@@ -3801,7 +3801,7 @@
       "status": "ready",
       "error": null,
       "sha256": "247cc469651d632b58c7a58088c525a6fc431501b58b339a47ee948a9dd63fa2",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "fx",
@@ -3812,7 +3812,7 @@
       "status": "ready",
       "error": null,
       "sha256": "832ecdcda1365e1b4206d8da079e5fffae432f8d009e6382a4461545e15a4e9e",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "spot",
@@ -3823,7 +3823,7 @@
       "status": "ready",
       "error": null,
       "sha256": "8dc08b0914528503116dbacff05404be26be9074d9014e2e5b98f29379898d20",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "lending",
@@ -3834,7 +3834,7 @@
       "status": "ready",
       "error": null,
       "sha256": "1833bee4d6bcc40fda8d88b60ad7119907583724e7117e8f7da36fc8b8b8641c",
-      "fetched_at": "2026-12-26T18:00:02+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "borrowing",
@@ -3845,7 +3845,7 @@
       "status": "ready",
       "error": null,
       "sha256": "86e84727d23ce2b8b8fdf09fa43699650644fefda6f6c662f57529c80276426f",
-      "fetched_at": "2026-12-26T18:00:03+08:00"
+      "fetched_at": "2026-12-27T18:00:03+08:00"
     },
     {
       "id": "hibor",
@@ -3856,7 +3856,7 @@
       "status": "stale",
       "error": null,
       "sha256": "fa9d362df47583566f82968a41f8fd6511b79de37452ddeb40202102696cf7ee",
-      "fetched_at": "2026-12-26T18:00:03+08:00"
+      "fetched_at": "2026-12-27T18:00:02+08:00"
     },
     {
       "id": "fedfx",
@@ -3866,7 +3866,7 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
       "status": "stale",
       "sha256": "02bd4a70373952d896f1ca7672e1afed33dd5f0f6de0deaa89d683b4a31fcc9a",
-      "fetched_at": "2026-12-26T18:01:01+08:00"
+      "fetched_at": "2026-12-27T18:01:14+08:00"
     },
     {
       "id": "copper",
@@ -3894,7 +3894,7 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "rows": 0,
       "sha256": null,
-      "fetched_at": "2026-12-26T18:00:01+08:00"
+      "fetched_at": "2026-12-27T18:00:01+08:00"
     },
     {
       "id": "commodities_news",
@@ -3902,14 +3902,159 @@
       "coverage": "黃金、銅、原油與供應鏈事件",
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(gold%20OR%20copper%20OR%20oil%20OR%20commodity)%20(supply%20OR%20demand%20OR%20mine%20OR%20shipping)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "rows": 0,
-      "sha256": null,
-      "fetched_at": "2026-12-26T18:00:01+08:00"
+      "status": "ready",
+      "error": null,
+      "rows": 12,
+      "sha256": "a277d703e5edd723b923c883061669864a4b0721b70a890daaf74bf42c1a1949",
+      "fetched_at": "2026-12-27T18:01:13+08:00"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "93e37b38af09a78c",
+      "category": "原物料與供應鏈",
+      "title": "El Niño Global Toll : Floods Force Evacuations as Extreme Heat Claims Lives – Sri Lanka Guardian",
+      "url": "https://slguardian.org/el-ninos-global-toll-floods-force-evacuations-as-extreme-heat-claims-lives/",
+      "domain": "slguardian.org",
+      "source_country": "Sri Lanka",
+      "language": "English",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "d83f8a458ef6c9d6",
+      "category": "原物料與供應鏈",
+      "title": "Ucraïna amplia el front de guerra a linterior del territori rus",
+      "url": "https://www.elperiodico.cat/internacional/20261227/ucraina-amplia-front-guerra-l-137848396",
+      "domain": "elperiodico.cat",
+      "source_country": "Spain",
+      "language": "Catalan",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "e2df5273ad23a974",
+      "category": "原物料與供應鏈",
+      "title": "2026營收再創新高 台北君悅2027三大營運策略搶先看 | 旅遊 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1962358",
+      "domain": "setn.com",
+      "source_country": "Taiwan",
+      "language": "Chinese",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "949e641c1750fe65",
+      "category": "原物料與供應鏈",
+      "title": "Stefano Pancari , la rockstar della sicurezza sul lavoro",
+      "url": "https://www.ecodibergamo.it/stories/eppen/extra/altro/stefano-pancari-la-rockstar-della-sicurezza-sul-lavoro-o_4022759_11/",
+      "domain": "ecodibergamo.it",
+      "source_country": "Italy",
+      "language": "Italian",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "a149708a96da345e",
+      "category": "原物料與供應鏈",
+      "title": "KOMENT – Kuba përjashton dorëzimin ndaj SHBA - së , ndërsa një anije luftarake vërehet pranë bregdetit të saj",
+      "url": "https://ata.gov.al/2026/12/27/koment-kuba-perjashton-dorezimin-ndaj-shba-se-ndersa-nje-anije-luftarake-verehet-prane-bregdetit-te-saj/",
+      "domain": "ata.gov.al",
+      "source_country": "Albania",
+      "language": "Albanian",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "3dab35a0c0a44f7d",
+      "category": "原物料與供應鏈",
+      "title": "​洛江区村 （ 社区 ） 集中开展任期承诺事项专题会商 - 本网原创",
+      "url": "http://qz.fjsen.com/2026-12/26/content_32306221.htm",
+      "domain": "qz.fjsen.com",
+      "source_country": "China",
+      "language": "Chinese",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "def14263990e6e7a",
+      "category": "原物料與供應鏈",
+      "title": "El gas argentino",
+      "url": "https://www.elpais.com.uy/opinion/columnistas/el-gas-argentino",
+      "domain": "elpais.com.uy",
+      "source_country": "Uruguay",
+      "language": "Spanish",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "0a88f124cfa5f2f4",
+      "category": "原物料與供應鏈",
+      "title": "Dukung Kelancaran Konser BTS di GBK , PLN Siapkan Pasokan 1 . 500 kVA",
+      "url": "https://koran-jakarta.com/2026-12-27/dukung-kelancaran-konser-bts-di-gbk-pln-siapkan-pasokan-1500-kva",
+      "domain": "koran-jakarta.com",
+      "source_country": "Indonesia",
+      "language": "Indonesian",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "099f96048d54112c",
+      "category": "原物料與供應鏈",
+      "title": "В Запорожье еврейская община провела эвакуацию семей и пожилых граждан",
+      "url": "https://mignews.com/news/ukraine/habad-i-ernu-spasayut-evrejskie-semi-i-pozhilyh-lyudej-iz-zaporozhya.html",
+      "domain": "mignews.com",
+      "source_country": "",
+      "language": "Russian",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "16157e0838c13a16",
+      "category": "原物料與供應鏈",
+      "title": "主動式ETF本周加碼股前十名 「 電子占六檔 」 這檔獲1 . 2萬張加碼最多 | 存股族愛ETF | 股市",
+      "url": "https://udn.com/news/story/123006/9964794",
+      "domain": "udn.com",
+      "source_country": "Taiwan",
+      "language": "Chinese",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "80111dfcbaff6008",
+      "category": "原物料與供應鏈",
+      "title": "Máximo Empleo Mexicano",
+      "url": "https://laverdad.com.mx/2026/12/maximo-empleo-mexicano/",
+      "domain": "laverdad.com.mx",
+      "source_country": "Mexico",
+      "language": "Spanish",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    },
+    {
+      "id": "5ceacfa1fab7ebcd",
+      "category": "原物料與供應鏈",
+      "title": "El efecto pedigüeño y otros trucos para que compres de más en el súper",
+      "url": "https://www.canarias7.es/vivir/tendencias/efecto-pedigueno-trucos-compres-super-20261227195214-ntrc.html",
+      "domain": "canarias7.es",
+      "source_country": "Spain",
+      "language": "Spanish",
+      "observed_at": "2026-12-27",
+      "fetched_at": "2026-12-27T18:01:13+08:00",
+      "source_id": "commodities_news"
+    }
+  ],
   "strategies": [
     {
       "id": "momentum",
@@ -4494,7 +4639,7 @@
     "來源擷取成功不等於有當日資料；過期資料不納入當日判斷。"
   ],
   "equity": {
-    "generated_at": "2026-12-26T18:00:01+08:00",
+    "generated_at": "2026-12-27T18:00:01+08:00",
     "observed_at": "2026-12-24",
     "stock_count": 1380,
     "strategies": [
