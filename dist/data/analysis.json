@@ -3,74 +3,63 @@
     "international_capital": "Neutral",
     "taiwan_capital": "Bearish",
     "systemic_risk": "Medium",
-    "one_line": "美債殖利率上行與外資期貨淨空部位擴大構成壓力，但現貨買超與夜盤漲幅顯示多空分歧，系統性風險中等。"
+    "one_line": "美債殖利率維持高位且VIX回落，但外資期貨淨空倉增加與現貨轉賣超，顯示台股短期承壓。"
   },
   "short_term": {
-    "direction": "Neutral",
-    "base_scenario": "美債殖利率維持高位，外資期貨空單持續，台股在現貨買超與期貨空單的拉鋸中震盪。",
-    "risk_scenario": "若美債30年殖利率突破5.5%且外資期貨淨空部位進一步擴大，台股可能承壓回調。",
-    "bullish_trigger": "若外資期貨淨空部位轉為淨多，且現貨買超持續超過200億元，則短期可能翻多。",
-    "bearish_trigger": "若VIX指數突破20且外資現貨轉為賣超，則風險升級。"
+    "direction": "Bearish",
+    "base_scenario": "外資期貨淨空倉擴大至-101,994口，現貨單日賣超164.41億元，市場情緒偏向防守。",
+    "risk_scenario": "若美債10年殖利率突破5.10%或VIX回升至20以上，台股可能進一步承壓。",
+    "bullish_trigger": "若外資期貨淨空倉減少超過5,000口且現貨轉買超，則短期壓力緩解。",
+    "bearish_trigger": "若外資期貨淨空倉繼續擴大且現貨賣超超過200億元，則短期下跌風險升高。"
   },
   "medium_term": {
     "direction": "Neutral",
-    "base_scenario": "美債殖利率趨勢向上，外資期貨空單佔比高，台股中期面臨估值壓力，但現貨資金流入提供支撐。",
-    "risk_scenario": "若美債殖利率持續上行至5.5%以上，且外資期貨淨空部位維持在10萬口以上，台股中期可能承壓。",
-    "bullish_trigger": "若美債殖利率回落至5.0%以下，且外資期貨淨空部位縮減至9萬口以下，則中期可能翻多。",
-    "bearish_trigger": "若美債殖利率突破5.5%且外資期貨淨空部位超過11萬口，則風險升級。"
+    "base_scenario": "美債殖利率穩定在5.0%-5.5%區間，台股在區間震盪，等待政策或財報催化。",
+    "risk_scenario": "若全球通膨數據高於預期導致美債殖利率上升，台股中期估值承壓。",
+    "bullish_trigger": "若美債10年殖利率回落至5.0%以下且外資期貨轉多，則中期趨勢轉強。",
+    "bearish_trigger": "若美債30年殖利率突破5.5%且外資持續賣超，則中期趨勢轉弱。"
   },
   "evidence": [
     {
-      "metric_id": "us30",
+      "metric_id": "us10",
       "observed_at": "2026-12-29",
-      "value": 5.46,
-      "interpretation": "美債30年殖利率5.46%，較前一日上升2bp，顯示長期利率壓力上升，對高估值個股構成壓力。"
+      "value": 5.07,
+      "interpretation": "美債10年殖利率5.07%，較前一日上升3bp，顯示全球利率環境仍偏緊，對台股估值構成壓力。"
     },
     {
       "metric_id": "foreign_net",
       "observed_at": "2026-12-29",
       "value": -101994.0,
-      "interpretation": "外資台指期貨淨未平倉為-101,994口，較前一日減少3,362口，顯示外資期貨空單佔比高，但淨空部位略有縮減。"
+      "interpretation": "外資台指期貨淨未平倉為-101,994口，較前一日減少3,362口（淨空倉增加），顯示外資期貨部位偏空。"
     },
     {
       "metric_id": "spot",
-      "observed_at": "2026-12-29",
-      "value": 224.44260643,
-      "interpretation": "外資現貨買賣超為224.44億元，較前一日增加207.38億元，顯示外資現貨買超，與期貨空單形成分歧。"
+      "observed_at": "2026-12-30",
+      "value": -164.40980663,
+      "interpretation": "外資現貨單日賣超164.41億元，較前一日減少388.85億元（由買超轉賣超），顯示現貨市場外資資金流出。"
     },
     {
       "metric_id": "vix",
-      "observed_at": "2026-12-28",
-      "value": 15.43,
-      "interpretation": "VIX指數15.43，較前一日上升4.12%，顯示市場波動率上升，但仍在相對低位。"
+      "observed_at": "2026-12-29",
+      "value": 15.55,
+      "interpretation": "VIX指數15.55，較前一日上升0.78%，但仍處於相對低位，顯示市場恐慌情緒未顯著上升。"
     }
   ],
-  "event_risks": [
-    {
-      "event_id": "910b3d3b0af7714b",
-      "impact": "若該事件標題經確認，中國2027年國補政策可能影響消費品需求，對台股消費類個股有潛在影響。",
-      "horizon": "中期",
-      "transmission": "中國消費政策→消費品需求→台股消費類個股"
-    },
-    {
-      "event_id": "5785b6c71bf54d7d",
-      "impact": "若該事件標題經確認，古巴鈷礦儲量引發美國興趣，可能影響全球鈷礦供應鏈，對台股電池類個股有潛在影響。",
-      "horizon": "中期",
-      "transmission": "鈷礦供應鏈→電池成本→台股電池類個股"
-    }
-  ],
+  "event_risks": [],
   "divergences": [
-    "美債殖利率數據為2026-12-29，VIX數據為2026-12-28，兩者日期不同，無法嚴格作同日比較。",
-    "外資期貨淨空部位與現貨買超方向相反，顯示多空分歧，不能單因子推導個股買賣。"
+    "美債殖利率數據為2026-12-29，而外資現貨買賣超為2026-12-30，兩者非同日數據，無法嚴格作同日比較。",
+    "Brent原油數據為2026-12-22，已過期（stale），不作為當日證據。",
+    "HIBOR數據為2026-11-30，已過期（stale），不作為當日證據。"
   ],
   "missing_data": [
-    "LME三個月銅與ICE DXY數據缺失，無法評估大宗商品與美元指數對台股的影響。",
-    "HIBOR數據過期，無法評估香港港元流動性對台股的影響。"
+    "LME三個月銅數據缺失（license_required）。",
+    "ICE美元指數DXY數據缺失（license_required）。",
+    "無事件資料，無法評估特定事件風險。"
   ],
   "stocks": [],
   "model": "qwen3.8-27b",
-  "generated_at": "2026-12-30T08:04:13+08:00",
-  "snapshot_id": "20261230T080001",
+  "generated_at": "2026-12-30T18:03:05+08:00",
+  "snapshot_id": "20261230T180001",
   "validation": "Evidence values/dates/IDs matched; qualitative reasoning requires human review.",
   "review_flags": [
     "模型提出數值觸發門檻，但未標示回測依據；僅作待驗證假設。"
