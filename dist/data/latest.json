@@ -1,34 +1,30 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-30T18:00:01+08:00",
+  "generated_at": "2026-12-31T18:00:01+08:00",
   "timezone": "Asia/Taipei",
   "mode": "verified_snapshot",
-  "snapshot_id": "20261230T180001",
+  "snapshot_id": "20261231T180001",
   "metrics": [
     {
       "id": "us30",
       "label": "美債 30 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": 5.46,
-      "observed_at": "2026-12-29",
+      "value": 5.47,
+      "observed_at": "2026-12-30",
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 1.9999999999999574,
+      "delta": 0.9999999999999787,
       "change_kind": "bp",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
       "history": [
-        {
-          "date": "2026-11-16",
-          "value": 5.46
-        },
         {
           "date": "2026-11-17",
           "value": 5.46
@@ -144,35 +140,35 @@
         {
           "date": "2026-12-29",
           "value": 5.46
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5.47
         }
       ],
       "details": {},
-      "raw_sha256": "afa5e2dee71f60683eefeac62ea6f848bcbc589c7c427c5033f8592d15b4c684"
+      "raw_sha256": "b75a470bc2a316db6452fb5eb06958db02ef8863328759c04ab54e4af4f9c896"
     },
     {
       "id": "us10",
       "label": "美債 10 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": 5.07,
-      "observed_at": "2026-12-29",
+      "value": 5.06,
+      "observed_at": "2026-12-30",
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 3.000000000000025,
+      "delta": -1.0000000000000675,
       "change_kind": "bp",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
       "history": [
-        {
-          "date": "2026-11-16",
-          "value": 5.12
-        },
         {
           "date": "2026-11-17",
           "value": 5.1
@@ -288,35 +284,35 @@
         {
           "date": "2026-12-29",
           "value": 5.07
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5.06
         }
       ],
       "details": {},
-      "raw_sha256": "afa5e2dee71f60683eefeac62ea6f848bcbc589c7c427c5033f8592d15b4c684"
+      "raw_sha256": "b75a470bc2a316db6452fb5eb06958db02ef8863328759c04ab54e4af4f9c896"
     },
     {
       "id": "us5",
       "label": "美債 5 年殖利率",
       "group": "global",
       "unit": "%",
-      "value": 4.89,
-      "observed_at": "2026-12-29",
+      "value": 4.87,
+      "observed_at": "2026-12-30",
       "session": "美國交易日日終參考殖利率",
       "source_id": "treasury",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:03+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 1.9999999999999574,
+      "delta": -1.9999999999999574,
       "change_kind": "bp",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "觀察趨勢與期限結構；不能單因子推導個股買賣。",
       "history": [
-        {
-          "date": "2026-11-16",
-          "value": 4.93
-        },
         {
           "date": "2026-11-17",
           "value": 4.9
@@ -432,35 +428,35 @@
         {
           "date": "2026-12-29",
           "value": 4.89
+        },
+        {
+          "date": "2026-12-30",
+          "value": 4.87
         }
       ],
       "details": {},
-      "raw_sha256": "afa5e2dee71f60683eefeac62ea6f848bcbc589c7c427c5033f8592d15b4c684"
+      "raw_sha256": "b75a470bc2a316db6452fb5eb06958db02ef8863328759c04ab54e4af4f9c896"
     },
     {
       "id": "vix",
       "label": "VIX 恐慌指數",
       "group": "global",
       "unit": "指數",
-      "value": 15.55,
-      "observed_at": "2026-12-29",
+      "value": 16.82,
+      "observed_at": "2026-12-30",
       "session": "美國交易日日終",
       "source_id": "vix",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 0.7777057679844601,
+      "delta": 8.167202572347264,
       "change_kind": "percent",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "Cboe VIX 收盤，非 VIX 期貨。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 25.46
-        },
         {
           "date": "2026-11-18",
           "value": 24.56
@@ -576,43 +572,35 @@
         {
           "date": "2026-12-29",
           "value": 15.55
+        },
+        {
+          "date": "2026-12-30",
+          "value": 16.82
         }
       ],
       "details": {},
-      "raw_sha256": "546e093d19ba124f2531d806e926b5dc917d4195ddb38563e404dcf601b0a963"
+      "raw_sha256": "c9bfbde629219ac18b683c6476b4830d886d1dbe04f6e2226143b9af9569d8b1"
     },
     {
       "id": "brent",
       "label": "Brent 原油現貨",
       "group": "global",
       "unit": "USD / bbl",
-      "value": 93.05,
-      "observed_at": "2026-12-22",
+      "value": 88.09,
+      "observed_at": "2026-12-29",
       "session": "EIA 日資料；發布延遲",
       "source_id": "brent",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "fetched_at": "2026-12-30T18:00:01+08:00",
-      "status": "stale",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
+      "status": "ready",
       "quality": "direct",
-      "age_days": 8,
+      "age_days": 2,
       "max_age_days": 7,
-      "delta": 1.1303119226171,
+      "delta": -2.241704583287085,
       "change_kind": "percent",
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-24",
       "note": "現貨日資料，不等同 ICE Brent 期貨。",
       "history": [
-        {
-          "date": "2026-11-11",
-          "value": 92.14
-        },
-        {
-          "date": "2026-11-12",
-          "value": 95.42
-        },
-        {
-          "date": "2026-11-13",
-          "value": 95.17
-        },
         {
           "date": "2026-11-16",
           "value": 92.9
@@ -720,35 +708,43 @@
         {
           "date": "2026-12-22",
           "value": 93.05
+        },
+        {
+          "date": "2026-12-23",
+          "value": 90.23
+        },
+        {
+          "date": "2026-12-24",
+          "value": 90.11
+        },
+        {
+          "date": "2026-12-29",
+          "value": 88.09
         }
       ],
       "details": {},
-      "raw_sha256": "a56b706ca276adbeb2203cbe712d4d02fb69c78c33bb1300b2194c6b4091ca39"
+      "raw_sha256": "26cfe358debe1d4fb104c467b602961e2951fa676e5b3915a2def08c4d4a07da"
     },
     {
       "id": "gold",
       "label": "黃金現貨參考價",
       "group": "global",
       "unit": "USD / oz",
-      "value": 3548.919922,
-      "observed_at": "2026-12-30",
-      "session": "第三方 XAU/USD · 2026-12-30T09:59:55+00:00",
+      "value": 3566.01001,
+      "observed_at": "2026-12-31",
+      "session": "第三方 XAU/USD · 2026-12-31T09:59:57+00:00",
       "source_id": "goldapi",
       "source_url": "https://api.gold-api.com/price/XAU",
-      "fetched_at": "2026-12-30T18:00:06+08:00",
+      "fetched_at": "2026-12-31T18:00:04+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 0,
       "max_age_days": 2,
-      "delta": -1.708308157255245,
+      "delta": 0.4815574421405566,
       "change_kind": "percent",
-      "previous_date": "2026-12-29",
+      "previous_date": "2026-12-30",
       "note": "Gold API 免費第三方報價，非 LBMA 定盤價；上游來源未逐筆公開，需與券商報價覆核。日變化是本系統每日取樣差，不是交易所官方收盤漲跌。",
       "history": [
-        {
-          "date": "2026-12-01",
-          "value": 3681.25
-        },
         {
           "date": "2026-12-02",
           "value": 3621.76001
@@ -864,34 +860,38 @@
         {
           "date": "2026-12-30",
           "value": 3548.919922
+        },
+        {
+          "date": "2026-12-31",
+          "value": 3566.01001
         }
       ],
       "details": {
-        "source_timestamp": "2026-12-30T09:59:55+00:00",
+        "source_timestamp": "2026-12-31T09:59:57+00:00",
         "provider": "gold-api.com",
         "terms_url": "https://gold-api.com/terms",
         "quote_kind": "third_party_indicative_spot"
       },
-      "raw_sha256": "f993bd3175dec89c79b43684dc8aa3fb440e7b15e405d0f8be2da73c13f2b544"
+      "raw_sha256": "7e4ba90c2fb604a9dae739610c5ff435e50a9454a8c7a04bb0f8a4e89d2214fc"
     },
     {
       "id": "foreign_long",
       "label": "外資台指 · 多方未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": 5134.0,
-      "observed_at": "2026-12-29",
+      "value": 4192.0,
+      "observed_at": "2026-12-30",
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": -1456.0,
+      "delta": -942.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "僅臺股期貨，不混入微型、小型台指或其他商品。法人是多家機構的合計。",
       "history": [
         {
@@ -1001,29 +1001,33 @@
         {
           "date": "2026-12-29",
           "value": 5134.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 4192.0
         }
       ],
       "details": {},
-      "raw_sha256": "d470def9722dc4be93ff4dd81a8b47794dccaf93419266e054eb6382a174dccc"
+      "raw_sha256": "f70bab6ab89eeca717b4a74c3300a44c979785480ce9194c89e5faebef69d1db"
     },
     {
       "id": "foreign_short",
       "label": "外資台指 · 空方未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": 107128.0,
-      "observed_at": "2026-12-29",
+      "value": 108744.0,
+      "observed_at": "2026-12-30",
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 1906.0,
+      "delta": 1616.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "僅臺股期貨，不混入微型、小型台指或其他商品。法人是多家機構的合計。",
       "history": [
         {
@@ -1133,29 +1137,33 @@
         {
           "date": "2026-12-29",
           "value": 107128.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 108744.0
         }
       ],
       "details": {},
-      "raw_sha256": "d470def9722dc4be93ff4dd81a8b47794dccaf93419266e054eb6382a174dccc"
+      "raw_sha256": "f70bab6ab89eeca717b4a74c3300a44c979785480ce9194c89e5faebef69d1db"
     },
     {
       "id": "foreign_net",
       "label": "外資台指 · 淨未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": -101994.0,
-      "observed_at": "2026-12-29",
+      "value": -104552.0,
+      "observed_at": "2026-12-30",
       "session": "期交所三大法人日報 · 臺股期貨",
       "source_id": "foreign",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": -3362.0,
+      "delta": -2558.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "僅臺股期貨，不混入微型、小型台指或其他商品。法人是多家機構的合計。",
       "history": [
         {
@@ -1265,35 +1273,35 @@
         {
           "date": "2026-12-29",
           "value": -101994.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": -104552.0
         }
       ],
       "details": {},
-      "raw_sha256": "d470def9722dc4be93ff4dd81a8b47794dccaf93419266e054eb6382a174dccc"
+      "raw_sha256": "f70bab6ab89eeca717b4a74c3300a44c979785480ce9194c89e5faebef69d1db"
     },
     {
       "id": "pcr",
       "label": "Put / Call 未平倉比",
       "group": "taiwan",
       "unit": "%",
-      "value": 63.76,
-      "observed_at": "2026-12-29",
+      "value": 45.84,
+      "observed_at": "2026-12-30",
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 19.559999999999995,
+      "delta": -17.919999999999995,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "全市場未平倉口數比率；與外資買卖權淨額不同，Put 增加不直接等同看空。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 54.08
-        },
         {
           "date": "2026-11-18",
           "value": 39.8
@@ -1409,35 +1417,35 @@
         {
           "date": "2026-12-29",
           "value": 63.76
+        },
+        {
+          "date": "2026-12-30",
+          "value": 45.84
         }
       ],
       "details": {},
-      "raw_sha256": "d5d51c6d4df8c7575d0b795788a33c966242d20fcbc6850f1c3d0bdd6ba71132"
+      "raw_sha256": "f297e8c18eb70a08021f6d10097ef324b636ec17e22c8886bb083c279a3b333f"
     },
     {
       "id": "call_oi",
       "label": "Call 未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": 99248.0,
-      "observed_at": "2026-12-29",
+      "value": 69723.0,
+      "observed_at": "2026-12-30",
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 26323.0,
+      "delta": -29525.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "全市場未平倉口數比率；與外資買卖權淨額不同，Put 增加不直接等同看空。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 193859.0
-        },
         {
           "date": "2026-11-18",
           "value": 89241.0
@@ -1553,35 +1561,35 @@
         {
           "date": "2026-12-29",
           "value": 99248.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 69723.0
         }
       ],
       "details": {},
-      "raw_sha256": "d5d51c6d4df8c7575d0b795788a33c966242d20fcbc6850f1c3d0bdd6ba71132"
+      "raw_sha256": "f297e8c18eb70a08021f6d10097ef324b636ec17e22c8886bb083c279a3b333f"
     },
     {
       "id": "put_oi",
       "label": "Put 未平倉",
       "group": "taiwan",
       "unit": "口",
-      "value": 63276.0,
-      "observed_at": "2026-12-29",
+      "value": 31962.0,
+      "observed_at": "2026-12-30",
       "session": "全市場臺指選擇權日報",
       "source_id": "pcr",
       "source_url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 31043.0,
+      "delta": -31314.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "全市場未平倉口數比率；與外資買卖權淨額不同，Put 增加不直接等同看空。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 104833.0
-        },
         {
           "date": "2026-11-18",
           "value": 35515.0
@@ -1697,29 +1705,33 @@
         {
           "date": "2026-12-29",
           "value": 63276.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 31962.0
         }
       ],
       "details": {},
-      "raw_sha256": "d5d51c6d4df8c7575d0b795788a33c966242d20fcbc6850f1c3d0bdd6ba71132"
+      "raw_sha256": "f297e8c18eb70a08021f6d10097ef324b636ec17e22c8886bb083c279a3b333f"
     },
     {
       "id": "foreign_call",
       "label": "外資 CALL 未平倉淨額",
       "group": "taiwan",
       "unit": "口",
-      "value": 11717.0,
-      "observed_at": "2026-12-29",
+      "value": 13396.0,
+      "observed_at": "2026-12-30",
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 1968.0,
+      "delta": 1679.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "日報資料，不能冒充原圖的外資夜盤買賣口數。",
       "history": [
         {
@@ -1777,50 +1789,54 @@
         {
           "date": "2026-12-29",
           "value": 11717.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 13396.0
         }
       ],
       "details": {
         "rows": [
           {
-            "Date": "20261229",
+            "Date": "20261230",
             "ContractCode": "臺指選擇權",
             "CallPut": "CALL",
             "Item": "外資及陸資",
-            "TradingVolume(Long)": "50540",
-            "TradingValue(Long)(Thousands)": "550758",
-            "TradingVolume(Short)": "48572",
-            "TradingValue(Short)(Thousands)": "535941",
-            "TradingVolume(Net)": "1968",
-            "TradingValue(Net)(Thousands)": "14816",
-            "OpenInterest(Long)": "33072",
-            "ContractValueofOpenInterest(Long)(Thousands)": "1408711",
-            "OpenInterest(Short)": "21355",
-            "ContractValueofOpenInterest(Short)(Thousands)": "610785",
-            "OpenInterest(Net)": "11717",
-            "ContractValueofOpenInterest(Net)(Thousands)": "797926"
+            "TradingVolume(Long)": "121666",
+            "TradingValue(Long)(Thousands)": "1212687",
+            "TradingVolume(Short)": "113344",
+            "TradingValue(Short)(Thousands)": "618432",
+            "TradingVolume(Net)": "8322",
+            "TradingValue(Net)(Thousands)": "594256",
+            "OpenInterest(Long)": "30622",
+            "ContractValueofOpenInterest(Long)(Thousands)": "1381453",
+            "OpenInterest(Short)": "17226",
+            "ContractValueofOpenInterest(Short)(Thousands)": "498150",
+            "OpenInterest(Net)": "13396",
+            "ContractValueofOpenInterest(Net)(Thousands)": "883303"
           }
         ]
       },
-      "raw_sha256": "ac107075d267cb4665967b571395d64a1af2d91df9a746faddbb945ff177a054"
+      "raw_sha256": "6c6d0257be0460912616745dbc5aee8dfdfa9d5b1802fd46a56705746f430cbe"
     },
     {
       "id": "foreign_put",
       "label": "外資 PUT 未平倉淨額",
       "group": "taiwan",
       "unit": "口",
-      "value": 492.0,
-      "observed_at": "2026-12-29",
+      "value": 447.0,
+      "observed_at": "2026-12-30",
       "session": "三大法人日報（非夜盤表）",
       "source_id": "calls",
       "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 517.0,
+      "delta": -45.0,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "日報資料，不能冒充原圖的外資夜盤買賣口數。",
       "history": [
         {
@@ -1878,89 +1894,89 @@
         {
           "date": "2026-12-29",
           "value": 492.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 447.0
         }
       ],
       "details": {
         "rows": [
           {
-            "Date": "20261229",
+            "Date": "20261230",
             "ContractCode": "臺指選擇權",
             "CallPut": "PUT",
             "Item": "外資及陸資",
-            "TradingVolume(Long)": "78731",
-            "TradingValue(Long)(Thousands)": "677286",
-            "TradingVolume(Short)": "78214",
-            "TradingValue(Short)(Thousands)": "668954",
-            "TradingVolume(Net)": "517",
-            "TradingValue(Net)(Thousands)": "8332",
-            "OpenInterest(Long)": "15444",
-            "ContractValueofOpenInterest(Long)(Thousands)": "441934",
-            "OpenInterest(Short)": "14952",
-            "ContractValueofOpenInterest(Short)(Thousands)": "392841",
-            "OpenInterest(Net)": "492",
-            "ContractValueofOpenInterest(Net)(Thousands)": "49093"
+            "TradingVolume(Long)": "91802",
+            "TradingValue(Long)(Thousands)": "530977",
+            "TradingVolume(Short)": "92604",
+            "TradingValue(Short)(Thousands)": "522634",
+            "TradingVolume(Net)": "-802",
+            "TradingValue(Net)(Thousands)": "8343",
+            "OpenInterest(Long)": "10383",
+            "ContractValueofOpenInterest(Long)(Thousands)": "401575",
+            "OpenInterest(Short)": "9936",
+            "ContractValueofOpenInterest(Short)(Thousands)": "337134",
+            "OpenInterest(Net)": "447",
+            "ContractValueofOpenInterest(Net)(Thousands)": "64441"
           }
         ]
       },
-      "raw_sha256": "ac107075d267cb4665967b571395d64a1af2d91df9a746faddbb945ff177a054"
+      "raw_sha256": "6c6d0257be0460912616745dbc5aee8dfdfa9d5b1802fd46a56705746f430cbe"
     },
     {
       "id": "night",
       "label": "台指期夜盤",
       "group": "taiwan",
       "unit": "點",
-      "value": 38627.0,
-      "observed_at": "2026-12-29",
-      "session": "盤後 · 歸屬交易日 2026-12-29",
+      "value": 38709.0,
+      "observed_at": "2026-12-30",
+      "session": "盤後 · 歸屬交易日 2026-12-30",
       "source_id": "night",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 1.7,
+      "delta": -0.95,
       "change_kind": "percent",
       "previous_date": null,
       "note": "交易日依期交所盤後歸屬日；不以擷取日期假定昨夜夜盤。",
       "history": [
         {
-          "date": "2026-12-29",
-          "value": 38627.0
+          "date": "2026-12-30",
+          "value": 38709.0
         }
       ],
       "details": {
         "contract": "TX 202701",
-        "change_points": 644.0,
-        "change_percent": 1.7,
+        "change_points": -370.0,
+        "change_percent": -0.95,
         "date_semantics": "期交所交易量歸屬日期，非盤後開盤的日曆日期"
       },
-      "raw_sha256": "8c900147135332e0f3f9f34a4124f2fbfd5e217c37b5ac232e4b14b48e69280e"
+      "raw_sha256": "a11a514d7d4992e4bd794f9908febf5f8686db5a3c5727443fb8b3d6d22d3cc9"
     },
     {
       "id": "usdtwd",
       "label": "USD / TWD 參考匯率",
       "group": "taiwan",
       "unit": "TWD",
-      "value": 33.025,
-      "observed_at": "2026-12-29",
+      "value": 33.05,
+      "observed_at": "2026-12-30",
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": -0.01816475432170339,
+      "delta": 0.07570022710068347,
       "change_kind": "percent",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "用於期交所洗價與保證金計算，非央行銀行間收盤匯率。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 32.85
-        },
         {
           "date": "2026-11-18",
           "value": 32.947
@@ -2076,35 +2092,35 @@
         {
           "date": "2026-12-29",
           "value": 33.025
+        },
+        {
+          "date": "2026-12-30",
+          "value": 33.05
         }
       ],
       "details": {},
-      "raw_sha256": "aa3b41e786f5c1f4802d8fd33e53ccfcd6386a63f62cada6b02de639a6c3ff31"
+      "raw_sha256": "574f4691babfb0bfcd22d1c34ee5bb5f7a24481797e7273191e34ba8131a615a"
     },
     {
       "id": "usdhkd",
       "label": "USD / HKD 參考匯率",
       "group": "taiwan",
       "unit": "HKD",
-      "value": 7.83825,
-      "observed_at": "2026-12-29",
+      "value": 7.84155,
+      "observed_at": "2026-12-30",
       "session": "期交所收盤洗價參考匯率",
       "source_id": "fx",
       "source_url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "proxy",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": -0.0204085537350851,
+      "delta": 0.04210123433163737,
       "change_kind": "percent",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "用於期交所洗價與保證金計算，非央行銀行間收盤匯率。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 7.8461
-        },
         {
           "date": "2026-11-18",
           "value": 7.84595
@@ -2220,35 +2236,35 @@
         {
           "date": "2026-12-29",
           "value": 7.83825
+        },
+        {
+          "date": "2026-12-30",
+          "value": 7.84155
         }
       ],
       "details": {},
-      "raw_sha256": "aa3b41e786f5c1f4802d8fd33e53ccfcd6386a63f62cada6b02de639a6c3ff31"
+      "raw_sha256": "574f4691babfb0bfcd22d1c34ee5bb5f7a24481797e7273191e34ba8131a615a"
     },
     {
       "id": "spot",
       "label": "外資現貨買賣超",
       "group": "taiwan",
       "unit": "億元",
-      "value": -164.40980663,
-      "observed_at": "2026-12-30",
+      "value": -214.71246986,
+      "observed_at": "2026-12-31",
       "session": "上市市場收盤 · 不含外資自營商",
       "source_id": "spot",
       "source_url": "https://www.twse.com.tw/fund/BFI82U?response=json",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 0,
       "max_age_days": 4,
-      "delta": -388.85241306,
+      "delta": -50.30266323000001,
       "change_kind": "absolute",
-      "previous_date": "2026-12-29",
+      "previous_date": "2026-12-30",
       "note": "單日淨買賣金額（億元），僅上市市場；不等同上市櫃合計。",
       "history": [
-        {
-          "date": "2026-11-18",
-          "value": -765.63675949
-        },
         {
           "date": "2026-11-19",
           "value": -243.12208731
@@ -2364,35 +2380,35 @@
         {
           "date": "2026-12-30",
           "value": -164.40980663
+        },
+        {
+          "date": "2026-12-31",
+          "value": -214.71246986
         }
       ],
       "details": {},
-      "raw_sha256": "0efb5218c8bc825efcc316eed5ed0946d281c384e07c287e5f4c8209d7758d6f"
+      "raw_sha256": "bf5f030305e7cfa3f37335f5c47886b1a73b47eb49c09762a9bf4ad955f6fd7a"
     },
     {
       "id": "lending_balance",
       "label": "借券賣出餘額",
       "group": "taiwan",
       "unit": "億股",
-      "value": 171.4134525,
-      "observed_at": "2026-12-29",
+      "value": 169.98211607,
+      "observed_at": "2026-12-30",
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": -0.22447679999999082,
+      "delta": -1.431336430000016,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "借券賣出部位，不是全部借券餘額；包含 ETF，不能以單日增加直接判空。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 183.60770599
-        },
         {
           "date": "2026-11-18",
           "value": 184.15396417
@@ -2508,91 +2524,91 @@
         {
           "date": "2026-12-29",
           "value": 171.4134525
+        },
+        {
+          "date": "2026-12-30",
+          "value": 169.98211607
         }
       ],
       "details": {
         "top10": [
           {
-            "code": "00685L",
-            "name": "群益臺灣加權正2",
-            "balance_shares": 790747000.0
-          },
-          {
             "code": "3481",
             "name": "群創",
-            "balance_shares": 790002000.0
+            "balance_shares": 787690000.0
+          },
+          {
+            "code": "00685L",
+            "name": "群益臺灣加權正2",
+            "balance_shares": 777323000.0
           },
           {
             "code": "2409",
             "name": "友達",
-            "balance_shares": 754674000.0
+            "balance_shares": 754527000.0
           },
           {
             "code": "00406A",
             "name": "主動中信台灣收益",
-            "balance_shares": 510690000.0
+            "balance_shares": 510103000.0
           },
           {
             "code": "2887",
             "name": "台新新光金",
-            "balance_shares": 456858640.0
+            "balance_shares": 456561640.0
           },
           {
             "code": "00631L",
             "name": "元大台灣50正2",
-            "balance_shares": 355497000.0
+            "balance_shares": 355797000.0
           },
           {
             "code": "2002",
             "name": "中鋼",
-            "balance_shares": 346144500.0
+            "balance_shares": 346076500.0
           },
           {
             "code": "00403A",
             "name": "主動統一升級50",
-            "balance_shares": 320524000.0
+            "balance_shares": 317417000.0
           },
           {
             "code": "6770",
             "name": "力積電",
-            "balance_shares": 278579158.0
+            "balance_shares": 265091158.0
           },
           {
             "code": "2880",
             "name": "華南金",
-            "balance_shares": 275134656.0
+            "balance_shares": 258356656.0
           }
         ],
-        "top10_share_percent": 28.46247411065943,
+        "top10_share_percent": 28.408535354456948,
         "coverage": "上市證券，包含 ETF；股數集中度不是市值集中度",
-        "daily_balance_change": -22447680.0
+        "daily_balance_change": -143133643.0
       },
-      "raw_sha256": "374cd9c9788e775b486cf54e80e92d65db2ef73358b5bf7e51f1e940aba0bdc9"
+      "raw_sha256": "34965bcb81c6209417fb40da5c862588c4619002c95de56a4fdc628a580c55cc"
     },
     {
       "id": "lending_sell",
       "label": "借券當日賣出",
       "group": "taiwan",
       "unit": "億股",
-      "value": 0.59409,
-      "observed_at": "2026-12-29",
+      "value": 0.62299,
+      "observed_at": "2026-12-30",
       "session": "上市證券借券賣出 · 股數合計",
       "source_id": "lending",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 0.021159999999999957,
+      "delta": 0.028900000000000037,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "借券賣出部位，不是全部借券餘額；包含 ETF，不能以單日增加直接判空。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 1.69826
-        },
         {
           "date": "2026-11-18",
           "value": 1.54149
@@ -2708,91 +2724,91 @@
         {
           "date": "2026-12-29",
           "value": 0.59409
+        },
+        {
+          "date": "2026-12-30",
+          "value": 0.62299
         }
       ],
       "details": {
         "top10": [
           {
-            "code": "00685L",
-            "name": "群益臺灣加權正2",
-            "balance_shares": 790747000.0
-          },
-          {
             "code": "3481",
             "name": "群創",
-            "balance_shares": 790002000.0
+            "balance_shares": 787690000.0
+          },
+          {
+            "code": "00685L",
+            "name": "群益臺灣加權正2",
+            "balance_shares": 777323000.0
           },
           {
             "code": "2409",
             "name": "友達",
-            "balance_shares": 754674000.0
+            "balance_shares": 754527000.0
           },
           {
             "code": "00406A",
             "name": "主動中信台灣收益",
-            "balance_shares": 510690000.0
+            "balance_shares": 510103000.0
           },
           {
             "code": "2887",
             "name": "台新新光金",
-            "balance_shares": 456858640.0
+            "balance_shares": 456561640.0
           },
           {
             "code": "00631L",
             "name": "元大台灣50正2",
-            "balance_shares": 355497000.0
+            "balance_shares": 355797000.0
           },
           {
             "code": "2002",
             "name": "中鋼",
-            "balance_shares": 346144500.0
+            "balance_shares": 346076500.0
           },
           {
             "code": "00403A",
             "name": "主動統一升級50",
-            "balance_shares": 320524000.0
+            "balance_shares": 317417000.0
           },
           {
             "code": "6770",
             "name": "力積電",
-            "balance_shares": 278579158.0
+            "balance_shares": 265091158.0
           },
           {
             "code": "2880",
             "name": "華南金",
-            "balance_shares": 275134656.0
+            "balance_shares": 258356656.0
           }
         ],
-        "top10_share_percent": 28.46247411065943,
+        "top10_share_percent": 28.408535354456948,
         "coverage": "上市證券，包含 ETF；股數集中度不是市值集中度",
-        "daily_balance_change": -22447680.0
+        "daily_balance_change": -143133643.0
       },
-      "raw_sha256": "374cd9c9788e775b486cf54e80e92d65db2ef73358b5bf7e51f1e940aba0bdc9"
+      "raw_sha256": "34965bcb81c6209417fb40da5c862588c4619002c95de56a4fdc628a580c55cc"
     },
     {
       "id": "borrowing",
       "label": "上市櫃借券餘額",
       "group": "taiwan",
       "unit": "億股",
-      "value": 333.19882,
-      "observed_at": "2026-12-29",
+      "value": 330.3553,
+      "observed_at": "2026-12-30",
       "session": "上市櫃借券日終餘額",
       "source_id": "borrowing",
       "source_url": "https://www.twse.com.tw/exchangeReport/TWT72U?response=json",
-      "fetched_at": "2026-12-30T18:00:03+08:00",
+      "fetched_at": "2026-12-31T18:00:05+08:00",
       "status": "ready",
       "quality": "direct",
       "age_days": 1,
       "max_age_days": 4,
-      "delta": 2.042509999999993,
+      "delta": -2.8435200000000123,
       "change_kind": "absolute",
-      "previous_date": "2026-12-28",
+      "previous_date": "2026-12-29",
       "note": "全部借券與借券賣出分開；借券也可能用於避險、套利或履約。",
       "history": [
-        {
-          "date": "2026-11-17",
-          "value": 334.15477
-        },
         {
           "date": "2026-11-18",
           "value": 338.0981
@@ -2908,88 +2924,92 @@
         {
           "date": "2026-12-29",
           "value": 333.19882
+        },
+        {
+          "date": "2026-12-30",
+          "value": 330.3553
         }
       ],
       "details": {
         "coverage": "證交所借券系統＋證商/證金營業處所，上市櫃證券含 ETF",
-        "top10_market_value_percent": 27.086481776540356,
+        "top10_market_value_percent": 27.01029070302954,
         "top10": [
           {
             "code": "2330",
             "name": "台積電",
             "market": "集中市場",
-            "balance_shares": 196852000.0,
-            "market_value_twd": 421263280000.0
+            "balance_shares": 194384000.0,
+            "market_value_twd": 422785200000.0
           },
           {
             "code": "2454",
             "name": "聯發科",
             "market": "集中市場",
-            "balance_shares": 26757000.0,
-            "market_value_twd": 98331975000.0
+            "balance_shares": 23684000.0,
+            "market_value_twd": 88104480000.0
           },
           {
             "code": "2308",
             "name": "台達電",
             "market": "集中市場",
-            "balance_shares": 57489000.0,
-            "market_value_twd": 63237900000.0
+            "balance_shares": 56949000.0,
+            "market_value_twd": 62074410000.0
           },
           {
             "code": "1303",
             "name": "南亞",
             "market": "集中市場",
-            "balance_shares": 302487000.0,
-            "market_value_twd": 57472530000.0
+            "balance_shares": 301770000.0,
+            "market_value_twd": 58543380000.0
           },
           {
             "code": "2317",
             "name": "鴻海",
             "market": "集中市場",
-            "balance_shares": 187766000.0,
-            "market_value_twd": 42998414000.0
+            "balance_shares": 189450000.0,
+            "market_value_twd": 42720975000.0
           },
           {
             "code": "8299",
             "name": "群聯",
             "market": "櫃檯買賣中心",
-            "balance_shares": 23881000.0,
-            "market_value_twd": 42627585000.0
-          },
-          {
-            "code": "3008",
-            "name": "大立光",
-            "market": "集中市場",
-            "balance_shares": 9200000.0,
-            "market_value_twd": 39146000000.0
+            "balance_shares": 23648000.0,
+            "market_value_twd": 42684640000.0
           },
           {
             "code": "3711",
             "name": "日月光投控",
             "market": "集中市場",
-            "balance_shares": 73564000.0,
-            "market_value_twd": 38253280000.0
+            "balance_shares": 73862000.0,
+            "market_value_twd": 37965068000.0
           },
           {
             "code": "2891",
             "name": "中信金",
             "market": "集中市場",
-            "balance_shares": 655432000.0,
-            "market_value_twd": 37621796800.0
+            "balance_shares": 641696000.0,
+            "market_value_twd": 37410876800.0
           },
           {
-            "code": "2408",
-            "name": "南亞科",
+            "code": "3008",
+            "name": "大立光",
             "market": "集中市場",
-            "balance_shares": 127530000.0,
-            "market_value_twd": 36664875000.0
+            "balance_shares": 8840000.0,
+            "market_value_twd": 37216400000.0
+          },
+          {
+            "code": "2383",
+            "name": "台光電",
+            "market": "集中市場",
+            "balance_shares": 10613000.0,
+            "market_value_twd": 36243395000.0
           }
         ],
-        "borrowed_today_shares": 644653000.0,
-        "returned_today_shares": 440402000.0,
-        "daily_balance_change_shares": 204251000.0
+        "borrowed_today_shares": 520195000.0,
+        "returned_today_shares": 804547000.0,
+        "daily_balance_change_shares": -284352000.0
       },
-      "raw_sha256": "ed7a1e6ea2eb05d57ea7cfc9620ac36ab700db053afd39ea085781187e603cc5"
+      "raw_sha256": "c43e2f6be7d5bd550aca9f3ad2c6a2d430eede772832bbb85e4738e38d353d4a"
     },
     {
       "id": "hibor_on",
@@ -3001,10 +3021,10 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
-      "age_days": 30,
+      "age_days": 31,
       "max_age_days": 4,
       "delta": 38.035,
       "change_kind": "bp",
@@ -3145,10 +3165,10 @@
       "session": "香港 HIBOR fixing 日資料",
       "source_id": "hibor",
       "source_url": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=100",
-      "fetched_at": "2026-12-30T18:00:02+08:00",
+      "fetched_at": "2026-12-31T18:00:02+08:00",
       "status": "stale",
       "quality": "direct",
-      "age_days": 30,
+      "age_days": 31,
       "max_age_days": 4,
       "delta": 14.22699999999999,
       "change_kind": "bp",
@@ -3289,10 +3309,10 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-30T18:00:01+08:00",
+      "fetched_at": "2026-12-31T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
-      "age_days": 6,
+      "age_days": 7,
       "max_age_days": 4,
       "delta": 0.35603860208002214,
       "change_kind": "percent",
@@ -3432,10 +3452,10 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-30T18:00:01+08:00",
+      "fetched_at": "2026-12-31T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
-      "age_days": 6,
+      "age_days": 7,
       "max_age_days": 4,
       "delta": -0.03706220273023142,
       "change_kind": "percent",
@@ -3575,10 +3595,10 @@
       "session": "Federal Reserve H.10 每日參考匯率",
       "source_id": "fedfx",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
-      "fetched_at": "2026-12-30T18:00:01+08:00",
+      "fetched_at": "2026-12-31T18:00:01+08:00",
       "status": "stale",
       "quality": "proxy",
-      "age_days": 6,
+      "age_days": 7,
       "max_age_days": 4,
       "delta": -0.45848267622461414,
       "change_kind": "percent",
@@ -3715,7 +3735,7 @@
       "unit": "USD / tonne",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-30T18:00:01+08:00",
+      "fetched_at": "2026-12-31T18:00:01+08:00",
       "session": null,
       "source_id": "copper",
       "source_url": "https://www.lme.com/market-data/market-data-licensing",
@@ -3732,7 +3752,7 @@
       "unit": "指數",
       "value": null,
       "observed_at": null,
-      "fetched_at": "2026-12-30T18:00:01+08:00",
+      "fetched_at": "2026-12-31T18:00:01+08:00",
       "session": null,
       "source_id": "dxy",
       "source_url": "https://www.ice.com/fixed-income-data-services/index-solutions/currency-indices",
@@ -3752,8 +3772,8 @@
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "status": "ready",
       "error": null,
-      "sha256": "afa5e2dee71f60683eefeac62ea6f848bcbc589c7c427c5033f8592d15b4c684",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "b75a470bc2a316db6452fb5eb06958db02ef8863328759c04ab54e4af4f9c896",
+      "fetched_at": "2026-12-31T18:00:03+08:00"
     },
     {
       "id": "ecb",
@@ -3764,7 +3784,7 @@
       "status": "error",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
       "sha256": null,
-      "fetched_at": "2026-12-30T18:00:01+08:00"
+      "fetched_at": "2026-12-31T18:00:01+08:00"
     },
     {
       "id": "vix",
@@ -3774,8 +3794,8 @@
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "status": "ready",
       "error": null,
-      "sha256": "546e093d19ba124f2531d806e926b5dc917d4195ddb38563e404dcf601b0a963",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "c9bfbde629219ac18b683c6476b4830d886d1dbe04f6e2226143b9af9569d8b1",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "brent",
@@ -3783,10 +3803,10 @@
       "coverage": "Brent 現貨日價（發布有落差）",
       "channel": "CSV",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "status": "stale",
+      "status": "ready",
       "error": null,
-      "sha256": "a56b706ca276adbeb2203cbe712d4d02fb69c78c33bb1300b2194c6b4091ca39",
-      "fetched_at": "2026-12-30T18:00:01+08:00"
+      "sha256": "26cfe358debe1d4fb104c467b602961e2951fa676e5b3915a2def08c4d4a07da",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "goldapi",
@@ -3796,8 +3816,8 @@
       "url": "https://api.gold-api.com/price/XAU",
       "status": "ready",
       "error": null,
-      "sha256": "f993bd3175dec89c79b43684dc8aa3fb440e7b15e405d0f8be2da73c13f2b544",
-      "fetched_at": "2026-12-30T18:00:06+08:00"
+      "sha256": "7e4ba90c2fb604a9dae739610c5ff435e50a9454a8c7a04bb0f8a4e89d2214fc",
+      "fetched_at": "2026-12-31T18:00:04+08:00"
     },
     {
       "id": "foreign",
@@ -3807,8 +3827,8 @@
       "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
       "status": "ready",
       "error": null,
-      "sha256": "d470def9722dc4be93ff4dd81a8b47794dccaf93419266e054eb6382a174dccc",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "f70bab6ab89eeca717b4a74c3300a44c979785480ce9194c89e5faebef69d1db",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "pcr",
@@ -3818,8 +3838,8 @@
       "url": "https://openapi.taifex.com.tw/v1/PutCallRatio",
       "status": "ready",
       "error": null,
-      "sha256": "d5d51c6d4df8c7575d0b795788a33c966242d20fcbc6850f1c3d0bdd6ba71132",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "f297e8c18eb70a08021f6d10097ef324b636ec17e22c8886bb083c279a3b333f",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "calls",
@@ -3829,8 +3849,8 @@
       "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfCallsAndPutsBytheDate",
       "status": "ready",
       "error": null,
-      "sha256": "ac107075d267cb4665967b571395d64a1af2d91df9a746faddbb945ff177a054",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "6c6d0257be0460912616745dbc5aee8dfdfa9d5b1802fd46a56705746f430cbe",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "night",
@@ -3840,8 +3860,8 @@
       "url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "status": "ready",
       "error": null,
-      "sha256": "8c900147135332e0f3f9f34a4124f2fbfd5e217c37b5ac232e4b14b48e69280e",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "a11a514d7d4992e4bd794f9908febf5f8686db5a3c5727443fb8b3d6d22d3cc9",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "fx",
@@ -3851,8 +3871,8 @@
       "url": "https://openapi.taifex.com.tw/v1/DailyForeignExchangeRates",
       "status": "ready",
       "error": null,
-      "sha256": "aa3b41e786f5c1f4802d8fd33e53ccfcd6386a63f62cada6b02de639a6c3ff31",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "574f4691babfb0bfcd22d1c34ee5bb5f7a24481797e7273191e34ba8131a615a",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "spot",
@@ -3862,8 +3882,8 @@
       "url": "https://www.twse.com.tw/fund/BFI82U?response=json",
       "status": "ready",
       "error": null,
-      "sha256": "0efb5218c8bc825efcc316eed5ed0946d281c384e07c287e5f4c8209d7758d6f",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "bf5f030305e7cfa3f37335f5c47886b1a73b47eb49c09762a9bf4ad955f6fd7a",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "lending",
@@ -3873,8 +3893,8 @@
       "url": "https://www.twse.com.tw/exchangeReport/TWT93U?response=json",
       "status": "ready",
       "error": null,
-      "sha256": "374cd9c9788e775b486cf54e80e92d65db2ef73358b5bf7e51f1e940aba0bdc9",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "sha256": "34965bcb81c6209417fb40da5c862588c4619002c95de56a4fdc628a580c55cc",
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "borrowing",
@@ -3884,8 +3904,8 @@
       "url": "https://www.twse.com.tw/exchangeReport/TWT72U?response=json",
       "status": "ready",
       "error": null,
-      "sha256": "ed7a1e6ea2eb05d57ea7cfc9620ac36ab700db053afd39ea085781187e603cc5",
-      "fetched_at": "2026-12-30T18:00:03+08:00"
+      "sha256": "c43e2f6be7d5bd550aca9f3ad2c6a2d430eede772832bbb85e4738e38d353d4a",
+      "fetched_at": "2026-12-31T18:00:05+08:00"
     },
     {
       "id": "hibor",
@@ -3896,7 +3916,7 @@
       "status": "stale",
       "error": null,
       "sha256": "fa9d362df47583566f82968a41f8fd6511b79de37452ddeb40202102696cf7ee",
-      "fetched_at": "2026-12-30T18:00:02+08:00"
+      "fetched_at": "2026-12-31T18:00:02+08:00"
     },
     {
       "id": "fedfx",
@@ -3906,7 +3926,7 @@
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU,DEXJPUS,DEXKOUS",
       "status": "stale",
       "sha256": "7bfbe6f929435ba16a448703cb4fd8170655042d8209999cc8c95b1f8c20b847",
-      "fetched_at": "2026-12-30T18:01:01+08:00"
+      "fetched_at": "2026-12-31T18:01:11+08:00"
     },
     {
       "id": "copper",
@@ -3931,10 +3951,10 @@
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(war%20OR%20conflict%20OR%20sanctions%20OR%20tariff%20OR%20election%20OR%20central%20bank)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
       "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
       "rows": 0,
       "sha256": null,
-      "fetched_at": "2026-12-30T18:00:01+08:00"
+      "fetched_at": "2026-12-31T18:00:01+08:00"
     },
     {
       "id": "commodities_news",
@@ -3943,10 +3963,10 @@
       "channel": "JSON",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(gold%20OR%20copper%20OR%20oil%20OR%20commodity)%20(supply%20OR%20demand%20OR%20mine%20OR%20shipping)&mode=artlist&maxrecords=40&format=json&sort=datedesc",
       "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "URLError: <urlopen error [WinError 10060] 連線嘗試失敗，因為連線對象有一段時間並未正確回應，或是連線建立失敗，因為連線的主機無法回應。>",
       "rows": 0,
       "sha256": null,
-      "fetched_at": "2026-12-30T18:00:01+08:00"
+      "fetched_at": "2026-12-31T18:00:01+08:00"
     }
   ],
   "events": [],
@@ -3957,57 +3977,57 @@
       "definition": "成交額至少 1 億元，按當日漲幅排序",
       "results": [
         {
-          "code": "1519",
-          "name": "華城",
-          "market": "TWSE",
-          "industry": "05",
-          "close": 671.0,
-          "change": 61.0,
-          "change_percent": 10.0,
-          "open": 612.0,
-          "high": 671.0,
-          "low": 610.0,
-          "volume": 4545032.0,
-          "amount": 2980956241.0,
-          "transactions": 15306.0,
-          "pe": 43.83,
-          "pb": 22.04,
-          "dividend_yield": 1.79
-        },
-        {
-          "code": "7822",
-          "name": "倍利科",
+          "code": "3014",
+          "name": "聯陽",
           "market": "TWSE",
           "industry": "24",
-          "close": 467.5,
-          "change": 42.5,
+          "close": 148.5,
+          "change": 13.5,
           "change_percent": 10.0,
-          "open": 439.5,
-          "high": 467.5,
-          "low": 434.0,
-          "volume": 223293.0,
-          "amount": 102313500.0,
-          "transactions": 946.0,
-          "pe": 22.63,
-          "pb": 3.38,
-          "dividend_yield": 1.37
+          "open": 147.0,
+          "high": 148.5,
+          "low": 143.0,
+          "volume": 8394367.0,
+          "amount": 1241500083.0,
+          "transactions": 5224.0,
+          "pe": 14.63,
+          "pb": 3.17,
+          "dividend_yield": 5.72
         },
         {
-          "code": "2033",
-          "name": "佳大",
+          "code": "6214",
+          "name": "精誠",
           "market": "TWSE",
-          "industry": "10",
-          "close": 85.9,
-          "change": 7.8,
-          "change_percent": 9.9872,
-          "open": 82.7,
-          "high": 85.9,
-          "low": 78.3,
-          "volume": 2479980.0,
-          "amount": 206223122.0,
-          "transactions": 2115.0,
-          "pe": 429.5,
-          "pb": 6.48,
+          "industry": "30",
+          "close": 237.0,
+          "change": 21.5,
+          "change_percent": 9.9768,
+          "open": 220.0,
+          "high": 237.0,
+          "low": 219.0,
+          "volume": 4074959.0,
+          "amount": 948798980.0,
+          "transactions": 4770.0,
+          "pe": 24.01,
+          "pb": 3.44,
+          "dividend_yield": 2.53
+        },
+        {
+          "code": "6541",
+          "name": "泰福-KY",
+          "market": "TWSE",
+          "industry": "22",
+          "close": 40.3,
+          "change": 3.65,
+          "change_percent": 9.9591,
+          "open": 40.3,
+          "high": 40.3,
+          "low": 38.7,
+          "volume": 5569044.0,
+          "amount": 223831616.0,
+          "transactions": 2389.0,
+          "pe": null,
+          "pb": 2.34,
           "dividend_yield": null
         },
         {
@@ -4015,126 +4035,126 @@
           "name": "資拓宏宇",
           "market": "TWSE",
           "industry": "36",
-          "close": 80.4,
-          "change": 7.3,
-          "change_percent": 9.9863,
-          "open": 72.2,
-          "high": 80.4,
-          "low": 68.3,
-          "volume": 2768312.0,
-          "amount": 207370215.0,
-          "transactions": 2840.0,
-          "pe": 55.45,
-          "pb": 4.29,
-          "dividend_yield": 2.05
+          "close": 88.4,
+          "change": 8.0,
+          "change_percent": 9.9502,
+          "open": 86.9,
+          "high": 88.4,
+          "low": 86.9,
+          "volume": 2332518.0,
+          "amount": 205407378.0,
+          "transactions": 1522.0,
+          "pe": 60.97,
+          "pb": 4.72,
+          "dividend_yield": 1.87
         },
         {
-          "code": "3189",
-          "name": "景碩",
+          "code": "6902",
+          "name": "GOGOLOOK",
           "market": "TWSE",
-          "industry": "24",
-          "close": 391.5,
-          "change": 35.5,
-          "change_percent": 9.9719,
-          "open": 366.0,
-          "high": 391.5,
-          "low": 363.5,
-          "volume": 28450223.0,
-          "amount": 10919373841.0,
-          "transactions": 27197.0,
-          "pe": 42.19,
-          "pb": 4.39,
-          "dividend_yield": 0.39
+          "industry": "36",
+          "close": 177.0,
+          "change": 16.0,
+          "change_percent": 9.9379,
+          "open": 171.0,
+          "high": 177.0,
+          "low": 169.0,
+          "volume": 2364598.0,
+          "amount": 415762188.0,
+          "transactions": 1757.0,
+          "pe": 28.14,
+          "pb": 7.18,
+          "dividend_yield": null
         },
         {
-          "code": "2059",
-          "name": "川湖",
+          "code": "2480",
+          "name": "敦陽科",
           "market": "TWSE",
-          "industry": "28",
-          "close": 6455.0,
-          "change": 585.0,
-          "change_percent": 9.9659,
-          "open": 5905.0,
-          "high": 6455.0,
-          "low": 5905.0,
-          "volume": 311073.0,
-          "amount": 1953559800.0,
-          "transactions": 6076.0,
-          "pe": 23.85,
-          "pb": 13.53,
-          "dividend_yield": 0.79
-        },
-        {
-          "code": "3443",
-          "name": "創意",
-          "market": "TWSE",
-          "industry": "24",
-          "close": 6625.0,
-          "change": 600.0,
-          "change_percent": 9.9585,
-          "open": 6280.0,
-          "high": 6625.0,
-          "low": 6230.0,
-          "volume": 1485435.0,
-          "amount": 9632999370.0,
-          "transactions": 11660.0,
-          "pe": 133.84,
-          "pb": 56.44,
-          "dividend_yield": 0.3
-        },
-        {
-          "code": "3016",
-          "name": "嘉晶",
-          "market": "TWSE",
-          "industry": "24",
-          "close": 78.4,
-          "change": 7.1,
-          "change_percent": 9.9579,
-          "open": 73.0,
-          "high": 78.4,
-          "low": 73.0,
-          "volume": 8718723.0,
-          "amount": 674852304.0,
-          "transactions": 5787.0,
-          "pe": 40.62,
-          "pb": 3.94,
-          "dividend_yield": 0.64
-        },
-        {
-          "code": "3605",
-          "name": "宏致",
-          "market": "TWSE",
-          "industry": "28",
-          "close": 100.5,
-          "change": 9.1,
-          "change_percent": 9.9562,
-          "open": 93.6,
-          "high": 100.5,
-          "low": 93.0,
-          "volume": 3671857.0,
-          "amount": 358733458.0,
-          "transactions": 4548.0,
-          "pe": 25.9,
-          "pb": 1.89,
-          "dividend_yield": 1.56
+          "industry": "30",
+          "close": 232.5,
+          "change": 21.0,
+          "change_percent": 9.9291,
+          "open": 217.0,
+          "high": 232.5,
+          "low": 212.0,
+          "volume": 4637230.0,
+          "amount": 1047199745.0,
+          "transactions": 11612.0,
+          "pe": 25.11,
+          "pb": 6.89,
+          "dividend_yield": 3.35
         },
         {
           "code": "7765",
           "name": "中華資安",
           "market": "TWSE",
           "industry": "36",
-          "close": 707.0,
-          "change": 64.0,
-          "change_percent": 9.9533,
-          "open": 643.0,
-          "high": 707.0,
-          "low": 623.0,
-          "volume": 14649401.0,
-          "amount": 9642957958.0,
-          "transactions": 22469.0,
-          "pe": 60.48,
-          "pb": 14.23,
-          "dividend_yield": 1.37
+          "close": 777.0,
+          "change": 70.0,
+          "change_percent": 9.901,
+          "open": 777.0,
+          "high": 777.0,
+          "low": 777.0,
+          "volume": 1547133.0,
+          "amount": 1202068497.0,
+          "transactions": 3225.0,
+          "pe": 66.47,
+          "pb": 15.64,
+          "dividend_yield": 1.24
+        },
+        {
+          "code": "6706",
+          "name": "惠特",
+          "market": "TWSE",
+          "industry": "26",
+          "close": 112.0,
+          "change": 10.0,
+          "change_percent": 9.8039,
+          "open": 106.0,
+          "high": 112.0,
+          "low": 106.0,
+          "volume": 4031843.0,
+          "amount": 447150133.0,
+          "transactions": 2347.0,
+          "pe": null,
+          "pb": 2.37,
+          "dividend_yield": null
+        },
+        {
+          "code": "2466",
+          "name": "冠西電",
+          "market": "TWSE",
+          "industry": "26",
+          "close": 450.0,
+          "change": 40.0,
+          "change_percent": 9.7561,
+          "open": 410.0,
+          "high": 451.0,
+          "low": 409.0,
+          "volume": 4584752.0,
+          "amount": 1951987729.0,
+          "transactions": 6539.0,
+          "pe": null,
+          "pb": 40.72,
+          "dividend_yield": null
+        },
+        {
+          "code": "2471",
+          "name": "資通",
+          "market": "TWSE",
+          "industry": "30",
+          "close": 100.5,
+          "change": 8.7,
+          "change_percent": 9.4771,
+          "open": 94.4,
+          "high": 100.5,
+          "low": 94.4,
+          "volume": 20869787.0,
+          "amount": 2059482017.0,
+          "transactions": 17263.0,
+          "pe": 20.1,
+          "pb": 5.08,
+          "dividend_yield": 3.29
         }
       ]
     },
@@ -4148,36 +4168,36 @@
           "name": "新美齊",
           "market": "TWSE",
           "industry": "14",
-          "close": 11.2,
-          "change": 0.05,
-          "change_percent": 0.4484,
-          "open": 11.15,
-          "high": 11.2,
+          "close": 11.05,
+          "change": -0.15,
+          "change_percent": -1.3393,
+          "open": 11.1,
+          "high": 11.15,
           "low": 11.05,
-          "volume": 298061.0,
-          "amount": 3319790.0,
-          "transactions": 209.0,
-          "pe": 2.39,
-          "pb": 0.56,
-          "dividend_yield": 24.46
+          "volume": 184483.0,
+          "amount": 2047820.0,
+          "transactions": 164.0,
+          "pe": 2.36,
+          "pb": 0.55,
+          "dividend_yield": 24.8
         },
         {
           "code": "5519",
           "name": "隆大",
           "market": "TWSE",
           "industry": "14",
-          "close": 19.2,
-          "change": 0.15,
-          "change_percent": 0.7874,
-          "open": 19.1,
-          "high": 19.7,
-          "low": 19.1,
-          "volume": 292140.0,
-          "amount": 5657626.0,
-          "transactions": 287.0,
-          "pe": 13.24,
+          "close": 19.15,
+          "change": -0.05,
+          "change_percent": -0.2604,
+          "open": 19.2,
+          "high": 19.3,
+          "low": 18.85,
+          "volume": 177516.0,
+          "amount": 3381326.0,
+          "transactions": 143.0,
+          "pe": 13.21,
           "pb": 0.78,
-          "dividend_yield": 19.79
+          "dividend_yield": 19.84
         },
         {
           "code": "5225",
@@ -4185,14 +4205,14 @@
           "market": "TWSE",
           "industry": "31",
           "close": 37.8,
-          "change": -0.75,
-          "change_percent": -1.9455,
-          "open": 38.45,
-          "high": 38.65,
-          "low": 37.8,
-          "volume": 166218.0,
-          "amount": 6329330.0,
-          "transactions": 174.0,
+          "change": 0.0,
+          "change_percent": 0.0,
+          "open": 37.85,
+          "high": 37.95,
+          "low": 37.45,
+          "volume": 58912.0,
+          "amount": 2220221.0,
+          "transactions": 63.0,
           "pe": 12.08,
           "pb": 0.92,
           "dividend_yield": 19.07
@@ -4202,90 +4222,90 @@
           "name": "皇普",
           "market": "TWSE",
           "industry": "14",
-          "close": 17.0,
-          "change": -0.4,
-          "change_percent": -2.2989,
-          "open": 17.2,
+          "close": 17.3,
+          "change": 0.3,
+          "change_percent": 1.7647,
+          "open": 17.0,
           "high": 17.3,
-          "low": 17.0,
-          "volume": 172491.0,
-          "amount": 2956760.0,
-          "transactions": 148.0,
-          "pe": 8.9,
-          "pb": 0.93,
-          "dividend_yield": 17.65
+          "low": 16.8,
+          "volume": 357210.0,
+          "amount": 6085046.0,
+          "transactions": 294.0,
+          "pe": 9.06,
+          "pb": 0.94,
+          "dividend_yield": 17.34
         },
         {
           "code": "2387",
           "name": "精元",
           "market": "TWSE",
           "industry": "25",
-          "close": 25.5,
-          "change": 0.1,
-          "change_percent": 0.3937,
-          "open": 25.35,
-          "high": 25.65,
-          "low": 25.2,
-          "volume": 427613.0,
-          "amount": 10876527.0,
-          "transactions": 384.0,
-          "pe": 15.18,
+          "close": 25.45,
+          "change": -0.05,
+          "change_percent": -0.1961,
+          "open": 25.6,
+          "high": 25.8,
+          "low": 24.95,
+          "volume": 484823.0,
+          "amount": 12282698.0,
+          "transactions": 408.0,
+          "pe": 15.15,
           "pb": 0.47,
-          "dividend_yield": 15.69
+          "dividend_yield": 15.72
         },
         {
           "code": "1436",
           "name": "華友聯",
           "market": "TWSE",
           "industry": "14",
-          "close": 33.25,
-          "change": -0.55,
-          "change_percent": -1.6272,
-          "open": 33.8,
-          "high": 33.8,
-          "low": 33.15,
-          "volume": 75087.0,
-          "amount": 2501258.0,
-          "transactions": 122.0,
-          "pe": 3325.0,
-          "pb": 1.15,
-          "dividend_yield": 15.19
+          "close": 34.0,
+          "change": 0.75,
+          "change_percent": 2.2556,
+          "open": 34.15,
+          "high": 34.15,
+          "low": 33.55,
+          "volume": 47879.0,
+          "amount": 1621907.0,
+          "transactions": 84.0,
+          "pe": 3400.0,
+          "pb": 1.18,
+          "dividend_yield": 14.85
         },
         {
           "code": "6165",
           "name": "浪凡",
           "market": "TWSE",
           "industry": "36",
-          "close": 34.2,
-          "change": 0.0,
-          "change_percent": 0.0,
-          "open": 33.95,
-          "high": 34.4,
-          "low": 33.9,
-          "volume": 180213.0,
-          "amount": 6153965.0,
-          "transactions": 122.0,
-          "pe": 8.34,
-          "pb": 1.82,
-          "dividend_yield": 14.62
+          "close": 33.95,
+          "change": -0.25,
+          "change_percent": -0.731,
+          "open": 34.1,
+          "high": 34.3,
+          "low": 33.95,
+          "volume": 82136.0,
+          "amount": 2797944.0,
+          "transactions": 101.0,
+          "pe": 8.28,
+          "pb": 1.81,
+          "dividend_yield": 14.73
         },
         {
           "code": "6591",
           "name": "動力-KY",
           "market": "TWSE",
           "industry": "25",
-          "close": 28.0,
-          "change": 0.5,
-          "change_percent": 1.8182,
+          "close": 27.7,
+          "change": -0.3,
+          "change_percent": -1.0714,
           "open": 27.55,
-          "high": 28.05,
+          "high": 28.0,
           "low": 27.5,
-          "volume": 32207.0,
-          "amount": 897015.0,
-          "transactions": 50.0,
-          "pe": 38.89,
-          "pb": 0.54,
-          "dividend_yield": 14.29
+          "volume": 25229.0,
+          "amount": 700769.0,
+          "transactions": 60.0,
+          "pe": 38.47,
+          "pb": 0.53,
+          "dividend_yield": 14.44
         },
         {
           "code": "1432",
@@ -4296,11 +4316,11 @@
           "change": 0.0,
           "change_percent": 0.0,
           "open": 14.3,
-          "high": 14.4,
-          "low": 14.3,
-          "volume": 53606.0,
-          "amount": 767507.0,
-          "transactions": 151.0,
+          "high": 14.35,
+          "low": 14.25,
+          "volume": 40763.0,
+          "amount": 583032.0,
+          "transactions": 129.0,
           "pe": 2.94,
           "pb": 1.19,
           "dividend_yield": 13.99
@@ -4310,18 +4330,18 @@
           "name": "麗豐-KY",
           "market": "TWSE",
           "industry": "22",
-          "close": 73.1,
-          "change": 0.3,
-          "change_percent": 0.4121,
-          "open": 72.8,
-          "high": 73.3,
-          "low": 72.6,
-          "volume": 74664.0,
-          "amount": 5450970.0,
-          "transactions": 92.0,
-          "pe": 9.68,
-          "pb": 1.15,
-          "dividend_yield": 13.68
+          "close": 73.6,
+          "change": 0.5,
+          "change_percent": 0.684,
+          "open": 73.0,
+          "high": 73.7,
+          "low": 73.0,
+          "volume": 76281.0,
+          "amount": 5601337.0,
+          "transactions": 80.0,
+          "pe": 9.75,
+          "pb": 1.16,
+          "dividend_yield": 13.59
         }
       ]
     },
@@ -4331,184 +4351,184 @@
       "definition": "成交額至少 1 億元，按當日跌幅排序",
       "results": [
         {
-          "code": "1795",
-          "name": "美時",
+          "code": "6890",
+          "name": "來億-KY",
           "market": "TWSE",
-          "industry": "22",
-          "close": 159.0,
-          "change": -9.0,
-          "change_percent": -5.3571,
-          "open": 168.5,
-          "high": 168.5,
-          "low": 158.0,
-          "volume": 4421150.0,
-          "amount": 715900316.0,
-          "transactions": 18059.0,
-          "pe": 19.06,
-          "pb": 1.7,
-          "dividend_yield": 1.7
+          "industry": "37",
+          "close": 117.0,
+          "change": -13.0,
+          "change_percent": -10.0,
+          "open": 129.0,
+          "high": 130.5,
+          "low": 117.0,
+          "volume": 1225189.0,
+          "amount": 146752702.0,
+          "transactions": 1191.0,
+          "pe": 11.13,
+          "pb": 1.22,
+          "dividend_yield": 7.67
         },
         {
-          "code": "6472",
-          "name": "保瑞",
+          "code": "2033",
+          "name": "佳大",
           "market": "TWSE",
-          "industry": "22",
-          "close": 354.0,
-          "change": -18.0,
-          "change_percent": -4.8387,
-          "open": 372.0,
-          "high": 372.5,
-          "low": 352.0,
-          "volume": 1112496.0,
-          "amount": 400042749.0,
-          "transactions": 3602.0,
-          "pe": 29.6,
-          "pb": 2.86,
-          "dividend_yield": 2.82
-        },
-        {
-          "code": "3702",
-          "name": "大聯大",
-          "market": "TWSE",
-          "industry": "29",
-          "close": 91.7,
-          "change": -3.6,
-          "change_percent": -3.7775,
-          "open": 94.6,
-          "high": 94.6,
-          "low": 91.7,
-          "volume": 18373242.0,
-          "amount": 1703808712.0,
-          "transactions": 43794.0,
-          "pe": 5.86,
-          "pb": 1.48,
-          "dividend_yield": 3.97
-        },
-        {
-          "code": "00676R",
-          "name": "富邦臺灣加權反1",
-          "market": "TWSE",
-          "industry": "未分類",
-          "close": 6.12,
-          "change": -0.21,
-          "change_percent": -3.3175,
-          "open": 6.23,
-          "high": 6.26,
-          "low": 6.09,
-          "volume": 18723242.0,
-          "amount": 115274010.0,
-          "transactions": 1388.0,
-          "pe": null,
-          "pb": null,
+          "industry": "10",
+          "close": 79.2,
+          "change": -6.7,
+          "change_percent": -7.7998,
+          "open": 91.2,
+          "high": 91.6,
+          "low": 77.6,
+          "volume": 5623636.0,
+          "amount": 475815571.0,
+          "transactions": 4351.0,
+          "pe": 396.0,
+          "pb": 5.97,
           "dividend_yield": null
-        },
-        {
-          "code": "00632R",
-          "name": "元大台灣50反1",
-          "market": "TWSE",
-          "industry": "未分類",
-          "close": 11.12,
-          "change": -0.36,
-          "change_percent": -3.1359,
-          "open": 11.2,
-          "high": 11.37,
-          "low": 11.07,
-          "volume": 366465168.0,
-          "amount": 4103813097.0,
-          "transactions": 26649.0,
-          "pe": null,
-          "pb": null,
-          "dividend_yield": null
-        },
-        {
-          "code": "8374",
-          "name": "羅昇",
-          "market": "TWSE",
-          "industry": "05",
-          "close": 72.9,
-          "change": -2.2,
-          "change_percent": -2.9294,
-          "open": 75.2,
-          "high": 77.7,
-          "low": 72.6,
-          "volume": 5508364.0,
-          "amount": 412248438.0,
-          "transactions": 4729.0,
-          "pe": 560.77,
-          "pb": 3.72,
-          "dividend_yield": 0.27
-        },
-        {
-          "code": "3036",
-          "name": "文曄",
-          "market": "TWSE",
-          "industry": "29",
-          "close": 217.5,
-          "change": -6.5,
-          "change_percent": -2.9018,
-          "open": 221.0,
-          "high": 225.5,
-          "low": 216.0,
-          "volume": 14506074.0,
-          "amount": 3217421109.0,
-          "transactions": 14711.0,
-          "pe": 9.38,
-          "pb": 1.96,
-          "dividend_yield": 3.59
-        },
-        {
-          "code": "2851",
-          "name": "中再保",
-          "market": "TWSE",
-          "industry": "17",
-          "close": 49.5,
-          "change": -1.2,
-          "change_percent": -2.3669,
-          "open": 48.4,
-          "high": 49.75,
-          "low": 48.0,
-          "volume": 4089595.0,
-          "amount": 199850662.0,
-          "transactions": 3953.0,
-          "pe": 4.75,
-          "pb": 1.48,
-          "dividend_yield": 4.44
         },
         {
           "code": "2316",
           "name": "楠梓電",
           "market": "TWSE",
           "industry": "28",
-          "close": 154.0,
-          "change": -3.5,
-          "change_percent": -2.2222,
-          "open": 157.5,
-          "high": 165.5,
-          "low": 153.5,
-          "volume": 9144326.0,
-          "amount": 1449042712.0,
-          "transactions": 8386.0,
-          "pe": 9.76,
-          "pb": 1.78,
-          "dividend_yield": 1.3
+          "close": 142.5,
+          "change": -11.5,
+          "change_percent": -7.4675,
+          "open": 152.0,
+          "high": 153.0,
+          "low": 142.0,
+          "volume": 5022948.0,
+          "amount": 729635573.0,
+          "transactions": 5190.0,
+          "pe": 9.03,
+          "pb": 1.64,
+          "dividend_yield": 1.4
         },
         {
-          "code": "3596",
-          "name": "智易",
+          "code": "3023",
+          "name": "信邦",
           "market": "TWSE",
-          "industry": "27",
-          "close": 210.0,
-          "change": -4.5,
-          "change_percent": -2.0979,
-          "open": 208.5,
-          "high": 214.0,
-          "low": 199.5,
-          "volume": 10248452.0,
-          "amount": 2124206272.0,
-          "transactions": 38642.0,
-          "pe": 16.1,
-          "pb": 2.69,
-          "dividend_yield": 4.29
+          "industry": "28",
+          "close": 300.5,
+          "change": -23.0,
+          "change_percent": -7.1097,
+          "open": 321.0,
+          "high": 323.5,
+          "low": 296.0,
+          "volume": 4050295.0,
+          "amount": 1232612805.0,
+          "transactions": 11922.0,
+          "pe": 21.3,
+          "pb": 4.06,
+          "dividend_yield": 3.33
+        },
+        {
+          "code": "2233",
+          "name": "宇隆",
+          "market": "TWSE",
+          "industry": "12",
+          "close": 113.0,
+          "change": -8.0,
+          "change_percent": -6.6116,
+          "open": 126.0,
+          "high": 129.5,
+          "low": 111.5,
+          "volume": 3488964.0,
+          "amount": 410648918.0,
+          "transactions": 3408.0,
+          "pe": 19.28,
+          "pb": 1.62,
+          "dividend_yield": 3.54
+        },
+        {
+          "code": "00715L",
+          "name": "期街口布蘭特正2",
+          "market": "TWSE",
+          "industry": "未分類",
+          "close": 57.95,
+          "change": -3.4,
+          "change_percent": -5.542,
+          "open": 57.9,
+          "high": 58.25,
+          "low": 57.15,
+          "volume": 2443240.0,
+          "amount": 141162512.0,
+          "transactions": 1472.0,
+          "pe": null,
+          "pb": null,
+          "dividend_yield": null
+        },
+        {
+          "code": "3305",
+          "name": "昇貿",
+          "market": "TWSE",
+          "industry": "31",
+          "close": 103.5,
+          "change": -6.0,
+          "change_percent": -5.4795,
+          "open": 109.0,
+          "high": 109.0,
+          "low": 101.5,
+          "volume": 3771011.0,
+          "amount": 392177968.0,
+          "transactions": 3526.0,
+          "pe": 14.98,
+          "pb": 2.25,
+          "dividend_yield": 2.2
+        },
+        {
+          "code": "8103",
+          "name": "瀚荃",
+          "market": "TWSE",
+          "industry": "28",
+          "close": 74.1,
+          "change": -3.8,
+          "change_percent": -4.878,
+          "open": 75.0,
+          "high": 75.4,
+          "low": 73.7,
+          "volume": 1414089.0,
+          "amount": 105283745.0,
+          "transactions": 1574.0,
+          "pe": 11.33,
+          "pb": 1.35,
+          "dividend_yield": 3.78
+        },
+        {
+          "code": "3036",
+          "name": "文曄",
+          "market": "TWSE",
+          "industry": "29",
+          "close": 207.0,
+          "change": -10.5,
+          "change_percent": -4.8276,
+          "open": 214.0,
+          "high": 217.0,
+          "low": 207.0,
+          "volume": 13078404.0,
+          "amount": 2758826922.0,
+          "transactions": 44063.0,
+          "pe": 8.92,
+          "pb": 1.87,
+          "dividend_yield": 3.77
+        },
+        {
+          "code": "6834",
+          "name": "天二科技",
+          "market": "TWSE",
+          "industry": "28",
+          "close": 93.5,
+          "change": -4.0,
+          "change_percent": -4.1026,
+          "open": 97.5,
+          "high": 98.2,
+          "low": 92.1,
+          "volume": 1887384.0,
+          "amount": 177601171.0,
+          "transactions": 2297.0,
+          "pe": 31.06,
+          "pb": 5.01,
+          "dividend_yield": 0.43
         }
       ]
     }
@@ -4534,9 +4554,9 @@
     "來源擷取成功不等於有當日資料；過期資料不納入當日判斷。"
   ],
   "equity": {
-    "generated_at": "2026-12-30T18:00:01+08:00",
-    "observed_at": "2026-12-29",
-    "stock_count": 1383,
+    "generated_at": "2026-12-31T18:00:01+08:00",
+    "observed_at": "2026-12-30",
+    "stock_count": 1372,
     "strategies": [
       {
         "id": "momentum",
@@ -4544,57 +4564,57 @@
         "definition": "成交額至少 1 億元，按當日漲幅排序",
         "results": [
           {
-            "code": "1519",
-            "name": "華城",
-            "market": "TWSE",
-            "industry": "05",
-            "close": 671.0,
-            "change": 61.0,
-            "change_percent": 10.0,
-            "open": 612.0,
-            "high": 671.0,
-            "low": 610.0,
-            "volume": 4545032.0,
-            "amount": 2980956241.0,
-            "transactions": 15306.0,
-            "pe": 43.83,
-            "pb": 22.04,
-            "dividend_yield": 1.79
-          },
-          {
-            "code": "7822",
-            "name": "倍利科",
+            "code": "3014",
+            "name": "聯陽",
             "market": "TWSE",
             "industry": "24",
-            "close": 467.5,
-            "change": 42.5,
+            "close": 148.5,
+            "change": 13.5,
             "change_percent": 10.0,
-            "open": 439.5,
-            "high": 467.5,
-            "low": 434.0,
-            "volume": 223293.0,
-            "amount": 102313500.0,
-            "transactions": 946.0,
-            "pe": 22.63,
-            "pb": 3.38,
-            "dividend_yield": 1.37
+            "open": 147.0,
+            "high": 148.5,
+            "low": 143.0,
+            "volume": 8394367.0,
+            "amount": 1241500083.0,
+            "transactions": 5224.0,
+            "pe": 14.63,
+            "pb": 3.17,
+            "dividend_yield": 5.72
           },
           {
-            "code": "2033",
-            "name": "佳大",
+            "code": "6214",
+            "name": "精誠",
             "market": "TWSE",
-            "industry": "10",
-            "close": 85.9,
-            "change": 7.8,
-            "change_percent": 9.9872,
-            "open": 82.7,
-            "high": 85.9,
-            "low": 78.3,
-            "volume": 2479980.0,
-            "amount": 206223122.0,
-            "transactions": 2115.0,
-            "pe": 429.5,
-            "pb": 6.48,
+            "industry": "30",
+            "close": 237.0,
+            "change": 21.5,
+            "change_percent": 9.9768,
+            "open": 220.0,
+            "high": 237.0,
+            "low": 219.0,
+            "volume": 4074959.0,
+            "amount": 948798980.0,
+            "transactions": 4770.0,
+            "pe": 24.01,
+            "pb": 3.44,
+            "dividend_yield": 2.53
+          },
+          {
+            "code": "6541",
+            "name": "泰福-KY",
+            "market": "TWSE",
+            "industry": "22",
+            "close": 40.3,
+            "change": 3.65,
+            "change_percent": 9.9591,
+            "open": 40.3,
+            "high": 40.3,
+            "low": 38.7,
+            "volume": 5569044.0,
+            "amount": 223831616.0,
+            "transactions": 2389.0,
+            "pe": null,
+            "pb": 2.34,
             "dividend_yield": null
           },
           {
@@ -4602,126 +4622,126 @@
             "name": "資拓宏宇",
             "market": "TWSE",
             "industry": "36",
-            "close": 80.4,
-            "change": 7.3,
-            "change_percent": 9.9863,
-            "open": 72.2,
-            "high": 80.4,
-            "low": 68.3,
-            "volume": 2768312.0,
-            "amount": 207370215.0,
-            "transactions": 2840.0,
-            "pe": 55.45,
-            "pb": 4.29,
-            "dividend_yield": 2.05
+            "close": 88.4,
+            "change": 8.0,
+            "change_percent": 9.9502,
+            "open": 86.9,
+            "high": 88.4,
+            "low": 86.9,
+            "volume": 2332518.0,
+            "amount": 205407378.0,
+            "transactions": 1522.0,
+            "pe": 60.97,
+            "pb": 4.72,
+            "dividend_yield": 1.87
           },
           {
-            "code": "3189",
-            "name": "景碩",
+            "code": "6902",
+            "name": "GOGOLOOK",
             "market": "TWSE",
-            "industry": "24",
-            "close": 391.5,
-            "change": 35.5,
-            "change_percent": 9.9719,
-            "open": 366.0,
-            "high": 391.5,
-            "low": 363.5,
-            "volume": 28450223.0,
-            "amount": 10919373841.0,
-            "transactions": 27197.0,
-            "pe": 42.19,
-            "pb": 4.39,
-            "dividend_yield": 0.39
+            "industry": "36",
+            "close": 177.0,
+            "change": 16.0,
+            "change_percent": 9.9379,
+            "open": 171.0,
+            "high": 177.0,
+            "low": 169.0,
+            "volume": 2364598.0,
+            "amount": 415762188.0,
+            "transactions": 1757.0,
+            "pe": 28.14,
+            "pb": 7.18,
+            "dividend_yield": null
           },
           {
-            "code": "2059",
-            "name": "川湖",
+            "code": "2480",
+            "name": "敦陽科",
             "market": "TWSE",
-            "industry": "28",
-            "close": 6455.0,
-            "change": 585.0,
-            "change_percent": 9.9659,
-            "open": 5905.0,
-            "high": 6455.0,
-            "low": 5905.0,
-            "volume": 311073.0,
-            "amount": 1953559800.0,
-            "transactions": 6076.0,
-            "pe": 23.85,
-            "pb": 13.53,
-            "dividend_yield": 0.79
-          },
-          {
-            "code": "3443",
-            "name": "創意",
-            "market": "TWSE",
-            "industry": "24",
-            "close": 6625.0,
-            "change": 600.0,
-            "change_percent": 9.9585,
-            "open": 6280.0,
-            "high": 6625.0,
-            "low": 6230.0,
-            "volume": 1485435.0,
-            "amount": 9632999370.0,
-            "transactions": 11660.0,
-            "pe": 133.84,
-            "pb": 56.44,
-            "dividend_yield": 0.3
-          },
-          {
-            "code": "3016",
-            "name": "嘉晶",
-            "market": "TWSE",
-            "industry": "24",
-            "close": 78.4,
-            "change": 7.1,
-            "change_percent": 9.9579,
-            "open": 73.0,
-            "high": 78.4,
-            "low": 73.0,
-            "volume": 8718723.0,
-            "amount": 674852304.0,
-            "transactions": 5787.0,
-            "pe": 40.62,
-            "pb": 3.94,
-            "dividend_yield": 0.64
-          },
-          {
-            "code": "3605",
-            "name": "宏致",
-            "market": "TWSE",
-            "industry": "28",
-            "close": 100.5,
-            "change": 9.1,
-            "change_percent": 9.9562,
-            "open": 93.6,
-            "high": 100.5,
-            "low": 93.0,
-            "volume": 3671857.0,
-            "amount": 358733458.0,
-            "transactions": 4548.0,
-            "pe": 25.9,
-            "pb": 1.89,
-            "dividend_yield": 1.56
+            "industry": "30",
+            "close": 232.5,
+            "change": 21.0,
+            "change_percent": 9.9291,
+            "open": 217.0,
+            "high": 232.5,
+            "low": 212.0,
+            "volume": 4637230.0,
+            "amount": 1047199745.0,
+            "transactions": 11612.0,
+            "pe": 25.11,
+            "pb": 6.89,
+            "dividend_yield": 3.35
           },
           {
             "code": "7765",
             "name": "中華資安",
             "market": "TWSE",
             "industry": "36",
-            "close": 707.0,
-            "change": 64.0,
-            "change_percent": 9.9533,
-            "open": 643.0,
-            "high": 707.0,
-            "low": 623.0,
-            "volume": 14649401.0,
-            "amount": 9642957958.0,
-            "transactions": 22469.0,
-            "pe": 60.48,
-            "pb": 14.23,
-            "dividend_yield": 1.37
+            "close": 777.0,
+            "change": 70.0,
+            "change_percent": 9.901,
+            "open": 777.0,
+            "high": 777.0,
+            "low": 777.0,
+            "volume": 1547133.0,
+            "amount": 1202068497.0,
+            "transactions": 3225.0,
+            "pe": 66.47,
+            "pb": 15.64,
+            "dividend_yield": 1.24
+          },
+          {
+            "code": "6706",
+            "name": "惠特",
+            "market": "TWSE",
+            "industry": "26",
+            "close": 112.0,
+            "change": 10.0,
+            "change_percent": 9.8039,
+            "open": 106.0,
+            "high": 112.0,
+            "low": 106.0,
+            "volume": 4031843.0,
+            "amount": 447150133.0,
+            "transactions": 2347.0,
+            "pe": null,
+            "pb": 2.37,
+            "dividend_yield": null
+          },
+          {
+            "code": "2466",
+            "name": "冠西電",
+            "market": "TWSE",
+            "industry": "26",
+            "close": 450.0,
+            "change": 40.0,
+            "change_percent": 9.7561,
+            "open": 410.0,
+            "high": 451.0,
+            "low": 409.0,
+            "volume": 4584752.0,
+            "amount": 1951987729.0,
+            "transactions": 6539.0,
+            "pe": null,
+            "pb": 40.72,
+            "dividend_yield": null
+          },
+          {
+            "code": "2471",
+            "name": "資通",
+            "market": "TWSE",
+            "industry": "30",
+            "close": 100.5,
+            "change": 8.7,
+            "change_percent": 9.4771,
+            "open": 94.4,
+            "high": 100.5,
+            "low": 94.4,
+            "volume": 20869787.0,
+            "amount": 2059482017.0,
+            "transactions": 17263.0,
+            "pe": 20.1,
+            "pb": 5.08,
+            "dividend_yield": 3.29
           }
         ]
       },
@@ -4735,36 +4755,36 @@
             "name": "新美齊",
             "market": "TWSE",
             "industry": "14",
-            "close": 11.2,
-            "change": 0.05,
-            "change_percent": 0.4484,
-            "open": 11.15,
-            "high": 11.2,
+            "close": 11.05,
+            "change": -0.15,
+            "change_percent": -1.3393,
+            "open": 11.1,
+            "high": 11.15,
             "low": 11.05,
-            "volume": 298061.0,
-            "amount": 3319790.0,
-            "transactions": 209.0,
-            "pe": 2.39,
-            "pb": 0.56,
-            "dividend_yield": 24.46
+            "volume": 184483.0,
+            "amount": 2047820.0,
+            "transactions": 164.0,
+            "pe": 2.36,
+            "pb": 0.55,
+            "dividend_yield": 24.8
           },
           {
             "code": "5519",
             "name": "隆大",
             "market": "TWSE",
             "industry": "14",
-            "close": 19.2,
-            "change": 0.15,
-            "change_percent": 0.7874,
-            "open": 19.1,
-            "high": 19.7,
-            "low": 19.1,
-            "volume": 292140.0,
-            "amount": 5657626.0,
-            "transactions": 287.0,
-            "pe": 13.24,
+            "close": 19.15,
+            "change": -0.05,
+            "change_percent": -0.2604,
+            "open": 19.2,
+            "high": 19.3,
+            "low": 18.85,
+            "volume": 177516.0,
+            "amount": 3381326.0,
+            "transactions": 143.0,
+            "pe": 13.21,
             "pb": 0.78,
-            "dividend_yield": 19.79
+            "dividend_yield": 19.84
           },
           {
             "code": "5225",
@@ -4772,14 +4792,14 @@
             "market": "TWSE",
             "industry": "31",
             "close": 37.8,
-            "change": -0.75,
-            "change_percent": -1.9455,
-            "open": 38.45,
-            "high": 38.65,
-            "low": 37.8,
-            "volume": 166218.0,
-            "amount": 6329330.0,
-            "transactions": 174.0,
+            "change": 0.0,
+            "change_percent": 0.0,
+            "open": 37.85,
+            "high": 37.95,
+            "low": 37.45,
+            "volume": 58912.0,
+            "amount": 2220221.0,
+            "transactions": 63.0,
             "pe": 12.08,
             "pb": 0.92,
             "dividend_yield": 19.07
@@ -4789,90 +4809,90 @@
             "name": "皇普",
             "market": "TWSE",
             "industry": "14",
-            "close": 17.0,
-            "change": -0.4,
-            "change_percent": -2.2989,
-            "open": 17.2,
+            "close": 17.3,
+            "change": 0.3,
+            "change_percent": 1.7647,
+            "open": 17.0,
             "high": 17.3,
-            "low": 17.0,
-            "volume": 172491.0,
-            "amount": 2956760.0,
-            "transactions": 148.0,
-            "pe": 8.9,
-            "pb": 0.93,
-            "dividend_yield": 17.65
+            "low": 16.8,
+            "volume": 357210.0,
+            "amount": 6085046.0,
+            "transactions": 294.0,
+            "pe": 9.06,
+            "pb": 0.94,
+            "dividend_yield": 17.34
           },
           {
             "code": "2387",
             "name": "精元",
             "market": "TWSE",
             "industry": "25",
-            "close": 25.5,
-            "change": 0.1,
-            "change_percent": 0.3937,
-            "open": 25.35,
-            "high": 25.65,
-            "low": 25.2,
-            "volume": 427613.0,
-            "amount": 10876527.0,
-            "transactions": 384.0,
-            "pe": 15.18,
+            "close": 25.45,
+            "change": -0.05,
+            "change_percent": -0.1961,
+            "open": 25.6,
+            "high": 25.8,
+            "low": 24.95,
+            "volume": 484823.0,
+            "amount": 12282698.0,
+            "transactions": 408.0,
+            "pe": 15.15,
             "pb": 0.47,
-            "dividend_yield": 15.69
+            "dividend_yield": 15.72
           },
           {
             "code": "1436",
             "name": "華友聯",
             "market": "TWSE",
             "industry": "14",
-            "close": 33.25,
-            "change": -0.55,
-            "change_percent": -1.6272,
-            "open": 33.8,
-            "high": 33.8,
-            "low": 33.15,
-            "volume": 75087.0,
-            "amount": 2501258.0,
-            "transactions": 122.0,
-            "pe": 3325.0,
-            "pb": 1.15,
-            "dividend_yield": 15.19
+            "close": 34.0,
+            "change": 0.75,
+            "change_percent": 2.2556,
+            "open": 34.15,
+            "high": 34.15,
+            "low": 33.55,
+            "volume": 47879.0,
+            "amount": 1621907.0,
+            "transactions": 84.0,
+            "pe": 3400.0,
+            "pb": 1.18,
+            "dividend_yield": 14.85
           },
           {
             "code": "6165",
             "name": "浪凡",
             "market": "TWSE",
             "industry": "36",
-            "close": 34.2,
-            "change": 0.0,
-            "change_percent": 0.0,
-            "open": 33.95,
-            "high": 34.4,
-            "low": 33.9,
-            "volume": 180213.0,
-            "amount": 6153965.0,
-            "transactions": 122.0,
-            "pe": 8.34,
-            "pb": 1.82,
-            "dividend_yield": 14.62
+            "close": 33.95,
+            "change": -0.25,
+            "change_percent": -0.731,
+            "open": 34.1,
+            "high": 34.3,
+            "low": 33.95,
+            "volume": 82136.0,
+            "amount": 2797944.0,
+            "transactions": 101.0,
+            "pe": 8.28,
+            "pb": 1.81,
+            "dividend_yield": 14.73
           },
           {
             "code": "6591",
             "name": "動力-KY",
             "market": "TWSE",
             "industry": "25",
-            "close": 28.0,
-            "change": 0.5,
-            "change_percent": 1.8182,
+            "close": 27.7,
+            "change": -0.3,
+            "change_percent": -1.0714,
             "open": 27.55,
-            "high": 28.05,
+            "high": 28.0,
             "low": 27.5,
-            "volume": 32207.0,
-            "amount": 897015.0,
-            "transactions": 50.0,
-            "pe": 38.89,
-            "pb": 0.54,
-            "dividend_yield": 14.29
+            "volume": 25229.0,
+            "amount": 700769.0,
+            "transactions": 60.0,
+            "pe": 38.47,
+            "pb": 0.53,
+            "dividend_yield": 14.44
           },
           {
             "code": "1432",
@@ -4883,11 +4903,11 @@
             "change": 0.0,
             "change_percent": 0.0,
             "open": 14.3,
-            "high": 14.4,
-            "low": 14.3,
-            "volume": 53606.0,
-            "amount": 767507.0,
-            "transactions": 151.0,
+            "high": 14.35,
+            "low": 14.25,
+            "volume": 40763.0,
+            "amount": 583032.0,
+            "transactions": 129.0,
             "pe": 2.94,
             "pb": 1.19,
             "dividend_yield": 13.99
@@ -4897,18 +4917,18 @@
             "name": "麗豐-KY",
             "market": "TWSE",
             "industry": "22",
-            "close": 73.1,
-            "change": 0.3,
-            "change_percent": 0.4121,
-            "open": 72.8,
-            "high": 73.3,
-            "low": 72.6,
-            "volume": 74664.0,
-            "amount": 5450970.0,
-            "transactions": 92.0,
-            "pe": 9.68,
-            "pb": 1.15,
-            "dividend_yield": 13.68
+            "close": 73.6,
+            "change": 0.5,
+            "change_percent": 0.684,
+            "open": 73.0,
+            "high": 73.7,
+            "low": 73.0,
+            "volume": 76281.0,
+            "amount": 5601337.0,
+            "transactions": 80.0,
+            "pe": 9.75,
+            "pb": 1.16,
+            "dividend_yield": 13.59
           }
         ]
       },
@@ -4918,184 +4938,184 @@
         "definition": "成交額至少 1 億元，按當日跌幅排序",
         "results": [
           {
-            "code": "1795",
-            "name": "美時",
+            "code": "6890",
+            "name": "來億-KY",
             "market": "TWSE",
-            "industry": "22",
-            "close": 159.0,
-            "change": -9.0,
-            "change_percent": -5.3571,
-            "open": 168.5,
-            "high": 168.5,
-            "low": 158.0,
-            "volume": 4421150.0,
-            "amount": 715900316.0,
-            "transactions": 18059.0,
-            "pe": 19.06,
-            "pb": 1.7,
-            "dividend_yield": 1.7
+            "industry": "37",
+            "close": 117.0,
+            "change": -13.0,
+            "change_percent": -10.0,
+            "open": 129.0,
+            "high": 130.5,
+            "low": 117.0,
+            "volume": 1225189.0,
+            "amount": 146752702.0,
+            "transactions": 1191.0,
+            "pe": 11.13,
+            "pb": 1.22,
+            "dividend_yield": 7.67
           },
           {
-            "code": "6472",
-            "name": "保瑞",
+            "code": "2033",
+            "name": "佳大",
             "market": "TWSE",
-            "industry": "22",
-            "close": 354.0,
-            "change": -18.0,
-            "change_percent": -4.8387,
-            "open": 372.0,
-            "high": 372.5,
-            "low": 352.0,
-            "volume": 1112496.0,
-            "amount": 400042749.0,
-            "transactions": 3602.0,
-            "pe": 29.6,
-            "pb": 2.86,
-            "dividend_yield": 2.82
-          },
-          {
-            "code": "3702",
-            "name": "大聯大",
-            "market": "TWSE",
-            "industry": "29",
-            "close": 91.7,
-            "change": -3.6,
-            "change_percent": -3.7775,
-            "open": 94.6,
-            "high": 94.6,
-            "low": 91.7,
-            "volume": 18373242.0,
-            "amount": 1703808712.0,
-            "transactions": 43794.0,
-            "pe": 5.86,
-            "pb": 1.48,
-            "dividend_yield": 3.97
-          },
-          {
-            "code": "00676R",
-            "name": "富邦臺灣加權反1",
-            "market": "TWSE",
-            "industry": "未分類",
-            "close": 6.12,
-            "change": -0.21,
-            "change_percent": -3.3175,
-            "open": 6.23,
-            "high": 6.26,
-            "low": 6.09,
-            "volume": 18723242.0,
-            "amount": 115274010.0,
-            "transactions": 1388.0,
-            "pe": null,
-            "pb": null,
+            "industry": "10",
+            "close": 79.2,
+            "change": -6.7,
+            "change_percent": -7.7998,
+            "open": 91.2,
+            "high": 91.6,
+            "low": 77.6,
+            "volume": 5623636.0,
+            "amount": 475815571.0,
+            "transactions": 4351.0,
+            "pe": 396.0,
+            "pb": 5.97,
             "dividend_yield": null
-          },
-          {
-            "code": "00632R",
-            "name": "元大台灣50反1",
-            "market": "TWSE",
-            "industry": "未分類",
-            "close": 11.12,
-            "change": -0.36,
-            "change_percent": -3.1359,
-            "open": 11.2,
-            "high": 11.37,
-            "low": 11.07,
-            "volume": 366465168.0,
-            "amount": 4103813097.0,
-            "transactions": 26649.0,
-            "pe": null,
-            "pb": null,
-            "dividend_yield": null
-          },
-          {
-            "code": "8374",
-            "name": "羅昇",
-            "market": "TWSE",
-            "industry": "05",
-            "close": 72.9,
-            "change": -2.2,
-            "change_percent": -2.9294,
-            "open": 75.2,
-            "high": 77.7,
-            "low": 72.6,
-            "volume": 5508364.0,
-            "amount": 412248438.0,
-            "transactions": 4729.0,
-            "pe": 560.77,
-            "pb": 3.72,
-            "dividend_yield": 0.27
-          },
-          {
-            "code": "3036",
-            "name": "文曄",
-            "market": "TWSE",
-            "industry": "29",
-            "close": 217.5,
-            "change": -6.5,
-            "change_percent": -2.9018,
-            "open": 221.0,
-            "high": 225.5,
-            "low": 216.0,
-            "volume": 14506074.0,
-            "amount": 3217421109.0,
-            "transactions": 14711.0,
-            "pe": 9.38,
-            "pb": 1.96,
-            "dividend_yield": 3.59
-          },
-          {
-            "code": "2851",
-            "name": "中再保",
-            "market": "TWSE",
-            "industry": "17",
-            "close": 49.5,
-            "change": -1.2,
-            "change_percent": -2.3669,
-            "open": 48.4,
-            "high": 49.75,
-            "low": 48.0,
-            "volume": 4089595.0,
-            "amount": 199850662.0,
-            "transactions": 3953.0,
-            "pe": 4.75,
-            "pb": 1.48,
-            "dividend_yield": 4.44
           },
           {
             "code": "2316",
             "name": "楠梓電",
             "market": "TWSE",
             "industry": "28",
-            "close": 154.0,
-            "change": -3.5,
-            "change_percent": -2.2222,
-            "open": 157.5,
-            "high": 165.5,
-            "low": 153.5,
-            "volume": 9144326.0,
-            "amount": 1449042712.0,
-            "transactions": 8386.0,
-            "pe": 9.76,
-            "pb": 1.78,
-            "dividend_yield": 1.3
+            "close": 142.5,
+            "change": -11.5,
+            "change_percent": -7.4675,
+            "open": 152.0,
+            "high": 153.0,
+            "low": 142.0,
+            "volume": 5022948.0,
+            "amount": 729635573.0,
+            "transactions": 5190.0,
+            "pe": 9.03,
+            "pb": 1.64,
+            "dividend_yield": 1.4
           },
           {
-            "code": "3596",
-            "name": "智易",
+            "code": "3023",
+            "name": "信邦",
             "market": "TWSE",
-            "industry": "27",
-            "close": 210.0,
-            "change": -4.5,
-            "change_percent": -2.0979,
-            "open": 208.5,
-            "high": 214.0,
-            "low": 199.5,
-            "volume": 10248452.0,
-            "amount": 2124206272.0,
-            "transactions": 38642.0,
-            "pe": 16.1,
-            "pb": 2.69,
-            "dividend_yield": 4.29
+            "industry": "28",
+            "close": 300.5,
+            "change": -23.0,
+            "change_percent": -7.1097,
+            "open": 321.0,
+            "high": 323.5,
+            "low": 296.0,
+            "volume": 4050295.0,
+            "amount": 1232612805.0,
+            "transactions": 11922.0,
+            "pe": 21.3,
+            "pb": 4.06,
+            "dividend_yield": 3.33
+          },
+          {
+            "code": "2233",
+            "name": "宇隆",
+            "market": "TWSE",
+            "industry": "12",
+            "close": 113.0,
+            "change": -8.0,
+            "change_percent": -6.6116,
+            "open": 126.0,
+            "high": 129.5,
+            "low": 111.5,
+            "volume": 3488964.0,
+            "amount": 410648918.0,
+            "transactions": 3408.0,
+            "pe": 19.28,
+            "pb": 1.62,
+            "dividend_yield": 3.54
+          },
+          {
+            "code": "00715L",
+            "name": "期街口布蘭特正2",
+            "market": "TWSE",
+            "industry": "未分類",
+            "close": 57.95,
+            "change": -3.4,
+            "change_percent": -5.542,
+            "open": 57.9,
+            "high": 58.25,
+            "low": 57.15,
+            "volume": 2443240.0,
+            "amount": 141162512.0,
+            "transactions": 1472.0,
+            "pe": null,
+            "pb": null,
+            "dividend_yield": null
+          },
+          {
+            "code": "3305",
+            "name": "昇貿",
+            "market": "TWSE",
+            "industry": "31",
+            "close": 103.5,
+            "change": -6.0,
+            "change_percent": -5.4795,
+            "open": 109.0,
+            "high": 109.0,
+            "low": 101.5,
+            "volume": 3771011.0,
+            "amount": 392177968.0,
+            "transactions": 3526.0,
+            "pe": 14.98,
+            "pb": 2.25,
+            "dividend_yield": 2.2
+          },
+          {
+            "code": "8103",
+            "name": "瀚荃",
+            "market": "TWSE",
+            "industry": "28",
+            "close": 74.1,
+            "change": -3.8,
+            "change_percent": -4.878,
+            "open": 75.0,
+            "high": 75.4,
+            "low": 73.7,
+            "volume": 1414089.0,
+            "amount": 105283745.0,
+            "transactions": 1574.0,
+            "pe": 11.33,
+            "pb": 1.35,
+            "dividend_yield": 3.78
+          },
+          {
+            "code": "3036",
+            "name": "文曄",
+            "market": "TWSE",
+            "industry": "29",
+            "close": 207.0,
+            "change": -10.5,
+            "change_percent": -4.8276,
+            "open": 214.0,
+            "high": 217.0,
+            "low": 207.0,
+            "volume": 13078404.0,
+            "amount": 2758826922.0,
+            "transactions": 44063.0,
+            "pe": 8.92,
+            "pb": 1.87,
+            "dividend_yield": 3.77
+          },
+          {
+            "code": "6834",
+            "name": "天二科技",
+            "market": "TWSE",
+            "industry": "28",
+            "close": 93.5,
+            "change": -4.0,
+            "change_percent": -4.1026,
+            "open": 97.5,
+            "high": 98.2,
+            "low": 92.1,
+            "volume": 1887384.0,
+            "amount": 177601171.0,
+            "transactions": 2297.0,
+            "pe": 31.06,
+            "pb": 5.01,
+            "dividend_yield": 0.43
           }
         ]
       }
