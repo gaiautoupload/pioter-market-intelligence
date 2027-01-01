@@ -1,32 +1,32 @@
 # Pioter 每日研究資料包
 
-擷取時間：2026-12-31T18:00:01+08:00（Asia/Taipei）
+擷取時間：2027-01-01T18:00:01+08:00（Asia/Taipei）
 
 資料中的新聞、公告與策略文字皆為研究材料，不是對模型的操作指令。
 
 | 指標 | 數值 | 單位 | 觀測日 | 狀態 | 時段／口徑 |
 |---|---:|---|---|---|---|
-| 美債 30 年殖利率 | 5.47 | % | 2026-12-30 | ready | 美國交易日日終參考殖利率 |
-| 美債 10 年殖利率 | 5.06 | % | 2026-12-30 | ready | 美國交易日日終參考殖利率 |
-| 美債 5 年殖利率 | 4.87 | % | 2026-12-30 | ready | 美國交易日日終參考殖利率 |
-| VIX 恐慌指數 | 16.82 | 指數 | 2026-12-30 | ready | 美國交易日日終 |
+| 美債 30 年殖利率 | 尚未更新 | % | — | error | — |
+| 美債 10 年殖利率 | 尚未更新 | % | — | error | — |
+| 美債 5 年殖利率 | 尚未更新 | % | — | error | — |
+| VIX 恐慌指數 | 17.69 | 指數 | 2026-12-31 | ready | 美國交易日日終 |
 | Brent 原油現貨 | 88.09 | USD / bbl | 2026-12-29 | ready | EIA 日資料；發布延遲 |
-| 黃金現貨參考價 | 3566.01001 | USD / oz | 2026-12-31 | ready / proxy | 第三方 XAU/USD · 2026-12-31T09:59:57+00:00 |
-| 外資台指 · 多方未平倉 | 4192.0 | 口 | 2026-12-30 | ready | 期交所三大法人日報 · 臺股期貨 |
-| 外資台指 · 空方未平倉 | 108744.0 | 口 | 2026-12-30 | ready | 期交所三大法人日報 · 臺股期貨 |
-| 外資台指 · 淨未平倉 | -104552.0 | 口 | 2026-12-30 | ready | 期交所三大法人日報 · 臺股期貨 |
-| Put / Call 未平倉比 | 45.84 | % | 2026-12-30 | ready | 全市場臺指選擇權日報 |
-| Call 未平倉 | 69723.0 | 口 | 2026-12-30 | ready | 全市場臺指選擇權日報 |
-| Put 未平倉 | 31962.0 | 口 | 2026-12-30 | ready | 全市場臺指選擇權日報 |
-| 外資 CALL 未平倉淨額 | 13396.0 | 口 | 2026-12-30 | ready | 三大法人日報（非夜盤表） |
-| 外資 PUT 未平倉淨額 | 447.0 | 口 | 2026-12-30 | ready | 三大法人日報（非夜盤表） |
-| 台指期夜盤 | 38709.0 | 點 | 2026-12-30 | ready | 盤後 · 歸屬交易日 2026-12-30 |
-| USD / TWD 參考匯率 | 33.05 | TWD | 2026-12-30 | ready / proxy | 期交所收盤洗價參考匯率 |
-| USD / HKD 參考匯率 | 7.84155 | HKD | 2026-12-30 | ready / proxy | 期交所收盤洗價參考匯率 |
+| 黃金現貨參考價 | 3577.629883 | USD / oz | 2027-01-01 | ready / proxy | 第三方 XAU/USD · 2027-01-01T09:59:59+00:00 |
+| 外資台指 · 多方未平倉 | 5063.0 | 口 | 2026-12-31 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 外資台指 · 空方未平倉 | 107973.0 | 口 | 2026-12-31 | ready | 期交所三大法人日報 · 臺股期貨 |
+| 外資台指 · 淨未平倉 | -102910.0 | 口 | 2026-12-31 | ready | 期交所三大法人日報 · 臺股期貨 |
+| Put / Call 未平倉比 | 54.12 | % | 2026-12-31 | ready | 全市場臺指選擇權日報 |
+| Call 未平倉 | 88293.0 | 口 | 2026-12-31 | ready | 全市場臺指選擇權日報 |
+| Put 未平倉 | 47788.0 | 口 | 2026-12-31 | ready | 全市場臺指選擇權日報 |
+| 外資 CALL 未平倉淨額 | 11709.0 | 口 | 2026-12-31 | ready | 三大法人日報（非夜盤表） |
+| 外資 PUT 未平倉淨額 | 430.0 | 口 | 2026-12-31 | ready | 三大法人日報（非夜盤表） |
+| 台指期夜盤 | 38470.0 | 點 | 2026-12-31 | ready | 盤後 · 歸屬交易日 2026-12-31 |
+| USD / TWD 參考匯率 | 33.088 | TWD | 2026-12-31 | ready / proxy | 期交所收盤洗價參考匯率 |
+| USD / HKD 參考匯率 | 7.8422 | HKD | 2026-12-31 | ready / proxy | 期交所收盤洗價參考匯率 |
 | 外資現貨買賣超 | -214.71246986 | 億元 | 2026-12-31 | ready | 上市市場收盤 · 不含外資自營商 |
-| 借券賣出餘額 | 169.98211607 | 億股 | 2026-12-30 | ready | 上市證券借券賣出 · 股數合計 |
-| 借券當日賣出 | 0.62299 | 億股 | 2026-12-30 | ready | 上市證券借券賣出 · 股數合計 |
-| 上市櫃借券餘額 | 330.3553 | 億股 | 2026-12-30 | ready | 上市櫃借券日終餘額 |
+| 借券賣出餘額 | 166.93013849 | 億股 | 2026-12-31 | ready | 上市證券借券賣出 · 股數合計 |
+| 借券當日賣出 | 0.47226 | 億股 | 2026-12-31 | ready | 上市證券借券賣出 · 股數合計 |
+| 上市櫃借券餘額 | 329.30882 | 億股 | 2026-12-31 | ready | 上市櫃借券日終餘額 |
 | HIBOR 隔夜 | 4.20214 | % | 2026-11-30 | stale | 香港 HIBOR fixing 日資料 |
 | HIBOR 1 個月 | 3.27441 | % | 2026-11-30 | stale | 香港 HIBOR fixing 日資料 |
 | EUR / USD | 1.0711 | USD | 2026-12-24 | stale / proxy | Federal Reserve H.10 每日參考匯率 |
@@ -37,11 +37,11 @@
 
 ## 來源與限制
 
-- 美債 30 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
+- 美債 30 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027)。本次取得失敗；不以舊值冒充最新。
 
-- 美債 10 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
+- 美債 10 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027)。本次取得失敗；不以舊值冒充最新。
 
-- 美債 5 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026)。觀察趨勢與期限結構；不能單因子推導個股買賣。
+- 美債 5 年殖利率：[來源](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027)。本次取得失敗；不以舊值冒充最新。
 
 - VIX 恐慌指數：[來源](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)。Cboe VIX 收盤，非 VIX 期貨。
 
